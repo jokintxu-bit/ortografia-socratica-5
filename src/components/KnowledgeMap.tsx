@@ -6,6 +6,8 @@ import {
   Award,
   BookOpen,
   Clock,
+  Compass,
+  HelpCircle,
   Lock,
   Quote,
   RefreshCw,
@@ -21,6 +23,8 @@ import { SABER_CATALOG } from "@/lib/pedagogy-data";
 import type { SaberModuleCatalog } from "@/types/pedagogy";
 
 const ICON_MAP = {
+  Compass,
+  HelpCircle,
   Sparkles,
   SpellCheck,
   Type,
@@ -30,7 +34,7 @@ const ICON_MAP = {
 };
 
 const ACTIVE_CARD_STYLES: Record<
-  "sky" | "emerald",
+  SaberModuleCatalog["accentColor"],
   {
     cardBg: string;
     badgeBg: string;
@@ -39,6 +43,24 @@ const ACTIVE_CARD_STYLES: Record<
     buttonBg: string;
   }
 > = {
+  amber: {
+    cardBg:
+      "border-amber-300 bg-gradient-to-br from-[#FFF6DC] via-white to-[#FFFBEB]",
+    badgeBg: "bg-amber-500 text-white",
+    iconBg: "bg-amber-500 text-white shadow-amber-200",
+    barBg: "bg-gradient-to-r from-amber-400 to-orange-500",
+    buttonBg:
+      "bg-amber-500 border-b-4 border-amber-700 hover:bg-amber-400 text-white active:border-b-0 active:translate-y-1",
+  },
+  rose: {
+    cardBg:
+      "border-rose-300 bg-gradient-to-br from-[#FFF0F3] via-white to-[#FFF5F7]",
+    badgeBg: "bg-rose-500 text-white",
+    iconBg: "bg-rose-500 text-white shadow-rose-200",
+    barBg: "bg-gradient-to-r from-rose-400 to-pink-500",
+    buttonBg:
+      "bg-rose-500 border-b-4 border-rose-700 hover:bg-rose-400 text-white active:border-b-0 active:translate-y-1",
+  },
   sky: {
     cardBg:
       "border-sky-300 bg-gradient-to-br from-[#EAF6FF] via-white to-[#F0F9FF]",
@@ -56,6 +78,24 @@ const ACTIVE_CARD_STYLES: Record<
     barBg: "bg-gradient-to-r from-emerald-400 to-teal-500",
     buttonBg:
       "bg-emerald-500 border-b-4 border-emerald-700 hover:bg-emerald-400 text-white active:border-b-0 active:translate-y-1",
+  },
+  violet: {
+    cardBg:
+      "border-violet-300 bg-gradient-to-br from-[#F5F3FF] via-white to-[#FAF5FF]",
+    badgeBg: "bg-violet-500 text-white",
+    iconBg: "bg-violet-500 text-white shadow-violet-200",
+    barBg: "bg-gradient-to-r from-violet-400 to-purple-500",
+    buttonBg:
+      "bg-violet-500 border-b-4 border-violet-700 hover:bg-violet-400 text-white active:border-b-0 active:translate-y-1",
+  },
+  indigo: {
+    cardBg:
+      "border-indigo-300 bg-gradient-to-br from-[#EEF2FF] via-white to-[#F5F7FF]",
+    badgeBg: "bg-indigo-500 text-white",
+    iconBg: "bg-indigo-500 text-white shadow-indigo-200",
+    barBg: "bg-gradient-to-r from-indigo-400 to-blue-500",
+    buttonBg:
+      "bg-indigo-500 border-b-4 border-indigo-700 hover:bg-indigo-400 text-white active:border-b-0 active:translate-y-1",
   },
 };
 
@@ -208,10 +248,7 @@ export function KnowledgeMap() {
           <div className="grid gap-6 md:grid-cols-2">
             {activeModules.map((mod) => {
               const Icon = ICON_MAP[mod.icon];
-              const styles =
-                mod.accentColor === "emerald"
-                  ? ACTIVE_CARD_STYLES.emerald
-                  : ACTIVE_CARD_STYLES.sky;
+              const styles = ACTIVE_CARD_STYLES[mod.accentColor];
               const prog = store.moduleProgress[mod.id];
               const completedCount = hydrated
                 ? prog?.completedChallengeIds.length ?? 0

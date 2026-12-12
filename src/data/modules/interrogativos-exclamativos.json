@@ -1,0 +1,750 @@
+[
+  {
+    "id": "ie-01",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "Qué",
+    "errorPattern": "Interrogativo directo (qué / que)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¿",
+      "sentenceAfter": "libro de aventuras estás leyendo esta semana?",
+      "options": ["Qué", "Que"],
+      "correctOption": "Qué"
+    },
+    "deducedRuleSummary": "¡Muy bien! En una pregunta directa entre signos de interrogación, «qué» tiene sentido interrogativo y siempre lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-01-s1",
+        "question": "Fíjate en el tono y los signos de la oración. ¿Qué está haciendo quien habla?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Está haciendo una pregunta directa",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Está uniendo dos frases sin preguntar nada",
+            "isCorrect": false,
+            "gentleHint": "Mira los signos «¿ ... ?» y cómo espera una respuesta sobre el libro."
+          }
+        ]
+      },
+      {
+        "id": "ie-01-s2",
+        "question": "Cuando palabras como qué, quién, cómo, cuándo, dónde o cuánto sirven para preguntar o exclamar, ¿llevan tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, los monosílabos nunca llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "Aunque sea corta, la palabra interrogativa «qué» lleva tilde para diferenciarse de «que»."
+          }
+        ]
+      },
+      {
+        "id": "ie-01-s3",
+        "question": "Entonces, ¿cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Qué",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Que",
+            "isCorrect": false,
+            "gentleHint": "Como está preguntando qué libro lees, necesita tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Que",
+      "correctWord": "Qué",
+      "tokens": [
+        { "text": "¿" },
+        { "text": "Que", "isErrorTarget": true, "correction": "Qué" },
+        { "text": "ingredientes" },
+        { "text": "necesitamos" },
+        { "text": "para" },
+        { "text": "hacer" },
+        { "text": "el" },
+        { "text": "bizcocho", "suffix": "?" }
+      ]
+    }
+  },
+  {
+    "id": "ie-02",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "quién",
+    "errorPattern": "Interrogativo indirecto (quién / quien)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "quien",
+      "correctWord": "quién",
+      "tokens": [
+        { "text": "Todavía" },
+        { "text": "no" },
+        { "text": "sabemos" },
+        { "text": "quien", "isErrorTarget": true, "correction": "quién" },
+        { "text": "ganó" },
+        { "text": "el" },
+        { "text": "concurso" },
+        { "text": "de" },
+        { "text": "relatos", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Aunque no lleve signos de interrogación, «no sabemos quién ganó» es una pregunta indirecta y también lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-02-s1",
+        "question": "Lee la frase con atención: «Todavía no sabemos ____ ganó». ¿Esconde una pregunta sobre una persona?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, equivale a preguntarse «¿Quién ganó?» (pregunta indirecta)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, no plantea ninguna duda ni pregunta",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en «no sabemos...»: hay una incógnita sobre qué persona ganó."
+          }
+        ]
+      },
+      {
+        "id": "ie-02-s2",
+        "question": "Las palabras interrogativas, ¿llevan tilde también en preguntas indirectas sin signos «¿?»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, llevan tilde tanto con signos «¿?» como sin ellos",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, solo llevan tilde si aparecen los signos «¿?»",
+            "isCorrect": false,
+            "gentleHint": "Con verbos como «saber», «preguntar» o «averiguar», las preguntas indirectas mantienen la tilde."
+          }
+        ]
+      },
+      {
+        "id": "ie-02-s3",
+        "question": "Entonces, ¿cómo debe escribirse en la oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "quién (con tilde en la vocal abierta «e»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "quien (sin tilde)",
+            "isCorrect": false,
+            "gentleHint": "Al expresar la pregunta indirecta sobre la persona ganadora, lleva tilde en la «e»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El profesor preguntó",
+      "sentenceAfter": "había traído la maqueta del sistema solar.",
+      "options": ["quién", "quien"],
+      "correctOption": "quién"
+    }
+  },
+  {
+    "id": "ie-03",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "Cómo",
+    "errorPattern": "Exclamativo directo (cómo / como)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¡",
+      "sentenceAfter": "ha crecido el roble del patio desde el curso pasado!",
+      "options": ["Cómo", "Como"],
+      "correctOption": "Cómo"
+    },
+    "deducedRuleSummary": "¡Estupendo! En una exclamación que expresa asombro o intensidad, «cómo» es exclamativo y lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-03-s1",
+        "question": "¿Qué expresa la frase entre los signos «¡ ... !»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una exclamación de sorpresa por lo mucho que ha crecido",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una comparación tranquila entre dos árboles",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en los signos de exclamación: expresa admiración o asombro."
+          }
+        ]
+      },
+      {
+        "id": "ie-03-s2",
+        "question": "Cuando «como» tiene valor exclamativo (suena con énfasis y fuerza), ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre lleva tilde cuando pregunta o exclama",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, es palabra llana acabada en vocal",
+            "isCorrect": false,
+            "gentleHint": "Aquí funciona la tilde enfática para distinguir la exclamación «cómo» de «como»."
+          }
+        ]
+      },
+      {
+        "id": "ie-03-s3",
+        "question": "Por tanto, ¿qué opción es la correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cómo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Como",
+            "isCorrect": false,
+            "gentleHint": "Necesita tilde por su sentido exclamativo."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Como",
+      "correctWord": "Cómo",
+      "tokens": [
+        { "text": "¡" },
+        { "text": "Como", "isErrorTarget": true, "correction": "Cómo" },
+        { "text": "brillan" },
+        { "text": "las" },
+        { "text": "estrellas" },
+        { "text": "esta" },
+        { "text": "noche" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "sierra", "suffix": "!" }
+      ]
+    }
+  },
+  {
+    "id": "ie-04",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "cuándo",
+    "errorPattern": "Interrogativo indirecto (cuándo / cuando)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "cuando",
+      "correctWord": "cuándo",
+      "tokens": [
+        { "text": "Pregúntale" },
+        { "text": "al" },
+        { "text": "entrenador" },
+        { "text": "cuando", "isErrorTarget": true, "correction": "cuándo" },
+        { "text": "empieza" },
+        { "text": "el" },
+        { "text": "partido" },
+        { "text": "del" },
+        { "text": "sábado", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Bien visto! «Pregúntale cuándo empieza» contiene una pregunta indirecta sobre el momento, así que «cuándo» lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-04-s1",
+        "question": "Fíjate en el verbo del inicio: «Pregúntale...». ¿Qué está pidiendo la frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Averiguar la hora o el día (una pregunta indirecta)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Explicar una condición",
+            "isCorrect": false,
+            "gentleHint": "Equivale a decir: Pregúntale «¿Cuándo empieza el partido?»."
+          }
+        ]
+      },
+      {
+        "id": "ie-04-s2",
+        "question": "Como pregunta por el momento (aunque no tenga signos «¿?»), ¿necesita tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva tilde por ser interrogativo indirecto",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, solo llevaría tilde si tuviera signos «¿?»",
+            "isCorrect": false,
+            "gentleHint": "Las preguntas indirectas siempre conservan la tilde."
+          }
+        ]
+      },
+      {
+        "id": "ie-04-s3",
+        "question": "En el diptongo «ua», ¿dónde se coloca la tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la vocal abierta «a»: cuándo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la vocal cerrada «u»: cúando",
+            "isCorrect": false,
+            "gentleHint": "En los diptongos la tilde va siempre sobre la vocal abierta."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Dime",
+      "sentenceAfter": "vendrás a recoger tus apuntes de Matemáticas.",
+      "options": ["cuándo", "cuando"],
+      "correctOption": "cuándo"
+    }
+  },
+  {
+    "id": "ie-05",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "Dónde",
+    "errorPattern": "Interrogativo directo (dónde / donde)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¿",
+      "sentenceAfter": "guardaste los prismáticos para la excursión?",
+      "options": ["Dónde", "Donde"],
+      "correctOption": "Dónde"
+    },
+    "deducedRuleSummary": "¡Exacto! En una pregunta sobre el lugar, «dónde» lleva tilde sobre la primera «o».",
+    "socraticTree": [
+      {
+        "id": "ie-05-s1",
+        "question": "¿Para qué se usa la palabra en esta oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Para preguntar directamente por un lugar",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Para afirmar que algo está guardado",
+            "isCorrect": false,
+            "gentleHint": "Observa los signos de interrogación: quiere saber el sitio exacto."
+          }
+        ]
+      },
+      {
+        "id": "ie-05-s2",
+        "question": "Cuando «donde» pregunta o exclama, ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva tilde en la primera «o»: Dónde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, porque es llana acabada en vocal",
+            "isCorrect": false,
+            "gentleHint": "Es una tilde especial para marcar que tiene sentido interrogativo."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Donde",
+      "correctWord": "Dónde",
+      "tokens": [
+        { "text": "¿" },
+        { "text": "Donde", "isErrorTarget": true, "correction": "Dónde" },
+        { "text": "nacen" },
+        { "text": "las" },
+        { "text": "aguas" },
+        { "text": "del" },
+        { "text": "río" },
+        { "text": "Nervión", "suffix": "?" }
+      ]
+    }
+  },
+  {
+    "id": "ie-06",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "Cuánto",
+    "errorPattern": "Exclamativo directo (cuánto / cuanto)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "Cuanto",
+      "correctWord": "Cuánto",
+      "tokens": [
+        { "text": "¡" },
+        { "text": "Cuanto", "isErrorTarget": true, "correction": "Cuánto" },
+        { "text": "tiempo" },
+        { "text": "ha" },
+        { "text": "pasado" },
+        { "text": "desde" },
+        { "text": "nuestra" },
+        { "text": "última" },
+        { "text": "acampada", "suffix": "!" }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! «¡Cuánto tiempo!» pondera con fuerza la cantidad de tiempo en una exclamación, por eso lleva tilde en la «a».",
+    "socraticTree": [
+      {
+        "id": "ie-06-s1",
+        "question": "¿Con qué intención se dice esta frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Para exclamar con énfasis la gran cantidad de tiempo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Para dar una orden",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en las exclamaciones: expresa emoción por el tiempo transcurrido."
+          }
+        ]
+      },
+      {
+        "id": "ie-06-s2",
+        "question": "Al ser un exclamativo, lleva tilde. En el diptongo «ua», ¿sobre qué vocal se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sobre la vocal abierta «a»: Cuánto",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sobre la vocal cerrada «u»: Cúanto",
+            "isCorrect": false,
+            "gentleHint": "La tilde de los diptongos siempre va sobre la vocal abierta (a, e, o)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¡",
+      "sentenceAfter": "hemos aprendido hoy en el planetario!",
+      "options": ["Cuánto", "Cuanto"],
+      "correctOption": "Cuánto"
+    }
+  },
+  {
+    "id": "ie-07",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "cuando",
+    "errorPattern": "Conector temporal sin tilde (contraste)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Avísame",
+      "sentenceAfter": "termines de repasar los ejercicios de ortografía.",
+      "options": ["cuando", "cuándo"],
+      "correctOption": "cuando"
+    },
+    "deducedRuleSummary": "¡Excelente criterio! Aquí «cuando» NO pregunta ni exclama: solo conecta el momento de avisar con terminar los ejercicios, así que va SIN tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-07-s1",
+        "question": "Lee la frase entera: «Avísame ____ termines de repasar». ¿Está preguntando algo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No pregunta ni exclama; solo indica el momento en que ocurrirá",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, hace una pregunta sobre la hora",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en que puedes cambiarlo por «en el momento en que termines», sin ninguna pregunta."
+          }
+        ]
+      },
+      {
+        "id": "ie-07-s2",
+        "question": "Si solo sirve para unir ideas y NO pregunta ni exclama, ¿debe llevar tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No lleva tilde: cuando",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, lleva tilde siempre",
+            "isCorrect": false,
+            "gentleHint": "Solo llevan tilde cuando preguntan o exclaman; como conector normal va sin tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "cuándo",
+      "correctWord": "cuando",
+      "tokens": [
+        { "text": "Saldremos" },
+        { "text": "al" },
+        { "text": "patio" },
+        { "text": "cuándo", "isErrorTarget": true, "correction": "cuando" },
+        { "text": "suene" },
+        { "text": "el" },
+        { "text": "timbre", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ie-08",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "donde",
+    "errorPattern": "Relativo de lugar sin tilde (contraste)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Visitamos el museo",
+      "sentenceAfter": "exponen fósiles marinos de hace millones de años.",
+      "options": ["donde", "dónde"],
+      "correctOption": "donde"
+    },
+    "deducedRuleSummary": "¡Muy bien! «El museo donde exponen fósiles» significa «en el cual exponen»; no hace ninguna pregunta, por lo que «donde» va SIN tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-08-s1",
+        "question": "Prueba a sustituir la palabra por «en el que»: «el museo en el que exponen fósiles». ¿Tiene sentido?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, solo aclara qué museo es, sin preguntar ni exclamar",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, la frase pregunta dónde está el museo",
+            "isCorrect": false,
+            "gentleHint": "Quien habla ya visitó el museo y te cuenta qué hay dentro; no está preguntando nada."
+          }
+        ]
+      },
+      {
+        "id": "ie-08-s2",
+        "question": "Al funcionar como relativo («en el que») y no como pregunta, ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "donde, sin tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "dónde, con tilde",
+            "isCorrect": false,
+            "gentleHint": "Sin sentido interrogativo ni exclamativo, «donde» se escribe sin tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "dónde",
+      "correctWord": "donde",
+      "tokens": [
+        { "text": "Ese" },
+        { "text": "es" },
+        { "text": "el" },
+        { "text": "pueblo" },
+        { "text": "dónde", "isErrorTarget": true, "correction": "donde" },
+        { "text": "nacieron" },
+        { "text": "mis" },
+        { "text": "abuelos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ie-09",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "qué",
+    "errorPattern": "Interrogativo indirecto (qué / que)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "que",
+      "correctWord": "qué",
+      "tokens": [
+        { "text": "El" },
+        { "text": "detective" },
+        { "text": "averiguó" },
+        { "text": "que", "isErrorTarget": true, "correction": "qué" },
+        { "text": "había" },
+        { "text": "ocurrido" },
+        { "text": "dentro" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "cueva", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Brillante! «Averiguó qué había ocurrido» responde a la pregunta implícita «¿Qué había ocurrido?», así que «qué» lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ie-09-s1",
+        "question": "Fíjate en el verbo «averiguó». ¿Qué misterio resolvió el detective?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Resolvió una pregunta indirecta («¿Qué había ocurrido?»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Solo enumeró dos objetos de la cueva",
+            "isCorrect": false,
+            "gentleHint": "Lee la frase: había un enigma que el detective investigó y descubrió."
+          }
+        ]
+      },
+      {
+        "id": "ie-09-s2",
+        "question": "Si equivale a la pregunta «¿Qué había ocurrido?», ¿lleva tilde aunque no aparezcan los signos «¿?»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva tilde: qué",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No lleva tilde: que",
+            "isCorrect": false,
+            "gentleHint": "Los interrogativos indirectos siempre llevan tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Explícanos",
+      "sentenceAfter": "significa esa palabra nueva del diccionario.",
+      "options": ["qué", "que"],
+      "correctOption": "qué"
+    }
+  },
+  {
+    "id": "ie-10",
+    "moduleId": "interrogativos-exclamativos",
+    "targetWord": "Cuántas",
+    "errorPattern": "Interrogativo directo con variación de género y número",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¿",
+      "sentenceAfter": "páginas tiene el atlas ilustrado de la biblioteca?",
+      "options": ["Cuántas", "Cuantas"],
+      "correctOption": "Cuántas"
+    },
+    "deducedRuleSummary": "¡Perfecto! «Cuántas» también es interrogativo aunque cambie a femenino plural; lleva tilde siempre en la vocal abierta «a».",
+    "socraticTree": [
+      {
+        "id": "ie-10-s1",
+        "question": "Observa que la frase pregunta por un número exacto de páginas. ¿Cambia la regla si «cuánto» está en femenino plural («cuántas»)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No cambia: sigue siendo interrogativo y lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí cambia: en plural pierde la tilde",
+            "isCorrect": false,
+            "gentleHint": "Igual que «quién/quiénes» o «cuál/cuáles», en plural siguen llevando tilde cuando preguntan."
+          }
+        ]
+      },
+      {
+        "id": "ie-10-s2",
+        "question": "En el diptongo «ua», ¿dónde colocamos la tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sobre la vocal abierta «a»: Cuántas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sobre la vocal cerrada «u»: Cúantas",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: en «ua» la tilde va sobre la «a»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Cuantas",
+      "correctWord": "Cuántas",
+      "tokens": [
+        { "text": "¿" },
+        { "text": "Cuantas", "isErrorTarget": true, "correction": "Cuántas" },
+        { "text": "provincias" },
+        { "text": "forman" },
+        { "text": "la" },
+        { "text": "comunidad" },
+        { "text": "autónoma", "suffix": "?" }
+      ]
+    }
+  }
+]
+

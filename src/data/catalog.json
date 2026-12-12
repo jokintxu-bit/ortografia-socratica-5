@@ -1,7 +1,33 @@
 [
   {
-    "id": "diptongos-hiatos",
+    "id": "acentuacion-base",
     "order": 1,
+    "title": "Acentuación Base y Sobreesdrújulas",
+    "subtitle": "Agudas, llanas, esdrújulas y sobreesdrújulas",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Reglas generales de acentuación",
+    "status": "active",
+    "icon": "Compass",
+    "accentColor": "amber",
+    "description": "Localiza la sílaba tónica y deduce cuándo llevan tilde las palabras agudas, llanas, esdrújulas y sobreesdrújulas.",
+    "badgeName": "Brújula de la Tónica",
+    "totalChallenges": 10
+  },
+  {
+    "id": "interrogativos-exclamativos",
+    "order": 2,
+    "title": "Interrogativos y Exclamativos",
+    "subtitle": "Uso de tilde en qué, quién, cómo, cuándo, dónde y cuánto",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Acentuación enfática y sentido",
+    "status": "active",
+    "icon": "HelpCircle",
+    "accentColor": "rose",
+    "description": "Distingue cuándo estas palabras preguntan o exclaman (directa o indirectamente) frente a cuando solo enlazan ideas.",
+    "badgeName": "Maestro de Preguntas",
+    "totalChallenges": 10
+  },
+  {
+    "id": "diptongos-hiatos",
+    "order": 3,
     "title": "Diptongos e Hiatos",
     "subtitle": "Acentuación de vocales en contacto",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Bloque Reflexión sobre la lengua",
@@ -14,7 +40,7 @@
   },
   {
     "id": "grafias-dudosas",
-    "order": 2,
+    "order": 4,
     "title": "Grafías Dudosas: B/V y G/J",
     "subtitle": "Formas verbales y vocabulario de 5.º",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Normas ortográficas de uso",
@@ -27,20 +53,20 @@
   },
   {
     "id": "tilde-diacritica",
-    "order": 3,
+    "order": 5,
     "title": "Tilde Diacrítica",
     "subtitle": "Monosílabos que cambian de significado",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Acentuación avanzada",
     "status": "coming_soon",
     "icon": "Type",
     "accentColor": "violet",
-    "description": "Aprende a distinguir tú/tu, él/el, mí/mi, sé/se y qué/que según su función.",
+    "description": "Aprende a distinguir tú/tu, él/el, mí/mi, sé/se, sí/si y té/te según su función en la oración.",
     "badgeName": "Maestro de Acentos",
     "totalChallenges": 8
   },
   {
     "id": "uso-h",
-    "order": 4,
+    "order": 6,
     "title": "Uso de H e H Intercalada",
     "subtitle": "Familias léxicas, prefijos y verbos clave",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Ortografía léxica",
@@ -53,7 +79,7 @@
   },
   {
     "id": "puntuacion",
-    "order": 5,
+    "order": 7,
     "title": "Signos de Puntuación",
     "subtitle": "Coma, punto y coma, y dos puntos",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Cohesión y sentido del texto",
@@ -66,7 +92,7 @@
   },
   {
     "id": "homofonas",
-    "order": 6,
+    "order": 8,
     "title": "Palabras Homófonas",
     "subtitle": "Suenan igual, pero se escriben distinto",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Vocabulario y significado",
@@ -78,4 +104,3 @@
     "totalChallenges": 8
   }
 ]
-

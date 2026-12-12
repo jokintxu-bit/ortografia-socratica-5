@@ -16,6 +16,22 @@ export const POINTS_REINFORCEMENT_SOCRATIC = 4;
 
 export function createInitialModuleProgress(): Record<SaberId, ModuleProgress> {
   return {
+    "acentuacion-base": {
+      masteryPoints: 0,
+      directHits: 0,
+      socraticHits: 0,
+      completedChallengeIds: [],
+      badgeEarned: false,
+      lastPracticedAt: null,
+    },
+    "interrogativos-exclamativos": {
+      masteryPoints: 0,
+      directHits: 0,
+      socraticHits: 0,
+      completedChallengeIds: [],
+      badgeEarned: false,
+      lastPracticedAt: null,
+    },
     "diptongos-hiatos": {
       masteryPoints: 0,
       directHits: 0,

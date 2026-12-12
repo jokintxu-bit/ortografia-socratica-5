@@ -1,4 +1,6 @@
 export type SaberId =
+  | "acentuacion-base"
+  | "interrogativos-exclamativos"
   | "diptongos-hiatos"
   | "grafias-dudosas"
   | "tilde-diacritica"
@@ -67,7 +69,15 @@ export interface SaberModuleCatalog {
   subtitle: string;
   curriculumRef: string;
   status: ModuleStatus;
-  icon: "Sparkles" | "SpellCheck" | "Type" | "BookOpen" | "Quote" | "Scale";
+  icon:
+    | "Compass"
+    | "HelpCircle"
+    | "Sparkles"
+    | "SpellCheck"
+    | "Type"
+    | "BookOpen"
+    | "Quote"
+    | "Scale";
   accentColor: "sky" | "emerald" | "violet" | "amber" | "rose" | "indigo";
   description: string;
   badgeName: string;
@@ -130,4 +140,3 @@ export interface ActiveSessionTask {
   challenge: ChallengeItem;
   isReinforcement: boolean;
 }
-
