@@ -1,0 +1,34 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Sustituye o añade los correos del profesorado autorizado
+    function isTeacher() {
+      return isSignedIn() &&
+        request.auth.token.email in [
+          'jokintxu@gmail.com'
+        ];
+    }
+
+    // Opcional: si quieres restringir a un dominio escolar concreto, añade:
+    // && request.auth.token.email.matches('.*@tudominio\\.org$')
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    match /students/{uid} {
+      // Cada alumno solo puede leer y guardar SU propio progreso
+      // El profesorado autorizado puede leer todos los alumnos para el Panel Docente
+      allow read: if isOwner(uid) || isTeacher();
+      allow create, update: if isOwner(uid)
+        && request.resource.data.schemaVersion is int
+        && request.resource.data.studentProfile.id == uid;
+      allow delete: if isTeacher();
+    }
+  }
+}
+

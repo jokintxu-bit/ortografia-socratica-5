@@ -6,9 +6,11 @@ import {
   Award,
   BookOpen,
   Clock,
+  Cloud,
   Compass,
   HelpCircle,
   Lock,
+  LogIn,
   Quote,
   RefreshCw,
   Scale,
@@ -16,9 +18,9 @@ import {
   SpellCheck,
   Type,
 } from "lucide-react";
+import { useAppSession } from "@/components/AppProviders";
 import { HeroExplorerIllustration } from "@/components/PlayfulIllustrations";
 import { WaveDivider } from "@/components/WaveDivider";
-import { useStudentProgress } from "@/hooks/useStudentProgress";
 import { SABER_CATALOG } from "@/lib/pedagogy-data";
 import type { SaberModuleCatalog } from "@/types/pedagogy";
 
@@ -136,7 +138,15 @@ const COMING_SOON_STYLES: Record<
 };
 
 export function KnowledgeMap() {
-  const { store, hydrated } = useStudentProgress();
+  const {
+    store,
+    hydrated,
+    firebaseConfigured,
+    user,
+    authError,
+    signInWithGoogle,
+    updateClassroom,
+  } = useAppSession();
 
   const activeModules = SABER_CATALOG.filter((m) => m.status === "active");
   const totalPoints = Object.values(store.moduleProgress).reduce(
@@ -202,6 +212,56 @@ export function KnowledgeMap() {
                   </div>
                 </div>
               </div>
+
+              {firebaseConfigured && !user && (
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-sky-300 bg-white/95 px-4 py-3 shadow-xs">
+                  <div className="flex items-center gap-2.5 text-xs font-bold text-slate-700 sm:text-sm">
+                    <Cloud className="h-5 w-5 shrink-0 text-sky-600" />
+                    <span>
+                      Inicia sesión con Google para guardar tus medallas y que
+                      tu profe vea tu progreso.
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => void signInWithGoogle()}
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-b-4 border-sky-700 bg-sky-500 px-4 py-2 text-xs font-extrabold text-white transition-all hover:bg-sky-400 active:translate-y-0.5 active:border-b-0"
+                  >
+                    <LogIn className="h-3.5 w-3.5" />
+                    <span>Entrar con Google</span>
+                  </button>
+                </div>
+              )}
+
+              {firebaseConfigured && user && (
+                <div className="mt-5 flex flex-wrap items-center gap-3 rounded-2xl border-2 border-emerald-200 bg-white/90 px-4 py-2.5 text-xs font-bold text-slate-700">
+                  <Cloud className="h-4 w-4 shrink-0 text-emerald-600" />
+                  <span>
+                    Hola,{" "}
+                    <strong className="text-slate-900">
+                      {store.studentProfile.displayName}
+                    </strong>
+                    . Tu grupo:
+                  </span>
+                  <select
+                    aria-label="Seleccionar grupo de clase"
+                    value={store.studentProfile.classroom ?? "5.º Primaria"}
+                    onChange={(e) => updateClassroom(e.target.value)}
+                    className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-extrabold text-slate-800 focus:border-sky-400 focus:outline-none"
+                  >
+                    <option value="5.º Primaria">5.º Primaria</option>
+                    <option value="5.º A">5.º A</option>
+                    <option value="5.º B">5.º B</option>
+                    <option value="5.º C">5.º C</option>
+                  </select>
+                </div>
+              )}
+
+              {authError && (
+                <div className="mt-3 rounded-2xl border border-amber-300 bg-amber-50 px-4 py-2.5 text-xs font-bold text-amber-950">
+                  {authError}
+                </div>
+              )}
 
               {hydrated && reinforcementCount > 0 && (
                 <div className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-2xl border-2 border-amber-300 bg-amber-100/80 px-4 py-2.5 text-sm font-bold text-amber-950">

@@ -122,6 +122,8 @@ export interface ModuleProgress {
 export interface StudentProfile {
   id: string;
   displayName: string;
+  email?: string;
+  classroom?: string;
   grade: "5.º Primaria";
 }
 
@@ -134,6 +136,7 @@ export interface StudentProgressStore {
   moduleProgress: Record<SaberId, ModuleProgress>;
   sessionLogs: AttemptLog[];
   reinforcementQueue: ReinforcementItem[];
+  updatedAt?: string;
 }
 
 export interface ActiveSessionTask {

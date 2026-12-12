@@ -5,18 +5,29 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Award,
+  Cloud,
   GraduationCap,
+  LogIn,
+  LogOut,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
+import { useAppSession } from "@/components/AppProviders";
 import { TutorOwlBadge } from "@/components/PlayfulIllustrations";
-import { useStudentProgress } from "@/hooks/useStudentProgress";
 import { assetPath } from "@/lib/assets";
 import { SABER_CATALOG } from "@/lib/pedagogy-data";
 
 export function AppHeader() {
   const pathname = usePathname();
-  const { store, hydrated } = useStudentProgress();
+  const {
+    store,
+    hydrated,
+    firebaseConfigured,
+    user,
+    syncStatus,
+    signInWithGoogle,
+    signOutUser,
+  } = useAppSession();
 
   const totalPoints = Object.values(store.moduleProgress).reduce(
     (sum, mod) => sum + mod.masteryPoints,
@@ -70,7 +81,7 @@ export function AppHeader() {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-2 sm:gap-2.5">
           {hydrated && (
             <div className="hidden items-center gap-2 lg:flex">
               <div
@@ -90,9 +101,44 @@ export function AppHeader() {
             </div>
           )}
 
+          {firebaseConfigured &&
+            (user ? (
+              <div className="flex items-center gap-1.5 rounded-full border-2 border-sky-200 bg-sky-50 px-3 py-1 text-xs font-extrabold text-sky-900">
+                <Cloud
+                  className={`h-3.5 w-3.5 ${
+                    syncStatus === "error"
+                      ? "text-amber-600"
+                      : syncStatus === "syncing"
+                        ? "animate-pulse text-sky-500"
+                        : "text-emerald-600"
+                  }`}
+                />
+                <span className="hidden max-w-[110px] truncate sm:inline">
+                  {user.displayName?.split(" ")[0] || "Conectado"}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void signOutUser()}
+                  title="Cerrar sesión"
+                  className="ml-0.5 cursor-pointer rounded-full p-1 text-slate-500 transition-colors hover:bg-sky-200/70 hover:text-slate-900"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => void signInWithGoogle()}
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-sky-300 bg-sky-500 px-3.5 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-sky-400 sm:text-sm"
+              >
+                <LogIn className="h-3.5 w-3.5" />
+                <span>Entrar</span>
+              </button>
+            ))}
+
           <Link
             href={isTeacherView ? "/" : "/docente"}
-            className={`inline-flex items-center gap-1.5 rounded-full border-2 px-4 py-1.5 text-xs font-extrabold transition-all sm:text-sm ${
+            className={`inline-flex items-center gap-1.5 rounded-full border-2 px-3.5 py-1.5 text-xs font-extrabold transition-all sm:text-sm ${
               isTeacherView
                 ? "border-sky-300 bg-sky-100 text-sky-900 hover:bg-sky-200"
                 : "border-slate-200 bg-white text-slate-700 hover:border-sky-300 hover:bg-sky-50 hover:text-sky-900"
@@ -108,8 +154,9 @@ export function AppHeader() {
       <div className="border-t border-amber-100/80 bg-[#fff9e6] px-4 py-1 text-center text-[11px] font-bold text-slate-600">
         <span className="inline-flex items-center gap-1">
           <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-          Entorno escolar seguro: 100 % local y determinista en aula (sin
-          conexión a APIs de IA generativa).
+          {firebaseConfigured && user
+            ? "Entorno escolar seguro: sincronizado con tu cuenta Google escolar (sin IA generativa en tiempo real)."
+            : "Entorno escolar seguro: 100 % local y determinista en aula (sin conexión a APIs de IA generativa)."}
         </span>
       </div>
     </header>

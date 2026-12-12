@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AppProviders } from "@/components/AppProviders";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -11,8 +12,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="es" className="h-full antialiased">
-      <body className="min-h-full flex flex-col bg-[#f6f9fc] text-slate-800 selection:bg-sky-200 selection:text-slate-900">
-        {children}
+      <body className="min-h-full flex flex-col bg-[#fffdf7] text-slate-800 selection:bg-sky-200 selection:text-slate-900">
+        <AppProviders>{children}</AppProviders>
       </body>
     </html>
   );
