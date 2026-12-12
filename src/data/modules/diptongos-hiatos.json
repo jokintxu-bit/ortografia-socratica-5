@@ -1,0 +1,875 @@
+[
+  {
+    "id": "dh-01",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "baúl",
+    "errorPattern": "Hiato (vocal abierta + cerrada tónica)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "baul",
+      "correctWord": "baúl",
+      "tokens": [
+        { "text": "El" },
+        { "text": "pirata" },
+        { "text": "guardó" },
+        { "text": "el" },
+        { "text": "mapa" },
+        { "text": "secreto" },
+        { "text": "dentro" },
+        { "text": "de" },
+        { "text": "un" },
+        { "text": "baul", "isErrorTarget": true, "correction": "baúl" },
+        { "text": "antiguo", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Bien deducido! En «baúl», la vocal cerrada «u» suena más fuerte que la abierta «a», rompe el diptongo formando un hiato y siempre lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "dh-01-s1",
+        "question": "Di en voz alta «ba-ul» (las dos vocales juntas). ¿Cómo suenan la «a» y la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Se pronuncian separadas, en dos golpes de voz (ba-ul)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se pronuncian juntas en un solo golpe de voz (baul)",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo despacito dando palmadas: ba - úl. ¿Verdad que la «u» suena con fuerza por separado?"
+          }
+        ]
+      },
+      {
+        "id": "dh-01-s2",
+        "question": "En «ba-ul», ¿cuál de las dos vocales tiene el golpe de voz más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal abierta «a»",
+            "isCorrect": false,
+            "gentleHint": "Escucha dónde cargas la fuerza: no decimos «BA-ul», decimos «ba-UL»."
+          },
+          {
+            "id": "b",
+            "text": "La vocal cerrada «u»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "dh-01-s3",
+        "question": "Cuando una vocal cerrada (i, u) suena fuerte junto a una abierta (a, e, o), rompe el diptongo formando un hiato. ¿Lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre lleva tilde sobre la vocal cerrada: baúl",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, porque acaba en «l» y es aguda",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: los hiatos con vocal cerrada tónica (i, u) llevan tilde siempre, aunque acaben en consonante."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Subimos al desván y abrimos el",
+      "sentenceAfter": "lleno de disfraces de los abuelos.",
+      "options": ["baúl", "baul"],
+      "correctOption": "baúl"
+    }
+  },
+  {
+    "id": "dh-02",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "canción",
+    "errorPattern": "Diptongo en palabra aguda terminada en -n",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Todo el colegio cantó la",
+      "sentenceAfter": "del festival de primavera.",
+      "options": ["canción", "cancion"],
+      "correctOption": "canción"
+    },
+    "deducedRuleSummary": "¡Exacto! «Canción» tiene un diptongo (ió) en su última sílaba; como es aguda terminada en «n», lleva tilde sobre la vocal abierta «o».",
+    "socraticTree": [
+      {
+        "id": "dh-02-s1",
+        "question": "Separa en sílabas «can-cion». ¿Cuál es la sílaba más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La última sílaba: «cion» (palabra aguda)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La primera sílaba: «can» (palabra llana)",
+            "isCorrect": false,
+            "gentleHint": "No decimos «CAN-cion», sino «can-CION». La fuerza está al final."
+          }
+        ]
+      },
+      {
+        "id": "dh-02-s2",
+        "question": "En «cion» hay un diptongo (i + o). Al ser una palabra aguda que termina en «n», ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, las agudas terminadas en n, s o vocal llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, los diptongos nunca llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "Los diptongos siguen las reglas normales de agudas, llanas y esdrújulas."
+          }
+        ]
+      },
+      {
+        "id": "dh-02-s3",
+        "question": "¿Sobre qué vocal del diptongo «io» colocamos la tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sobre la vocal cerrada «i» (cancíon)",
+            "isCorrect": false,
+            "gentleHint": "En un diptongo formado por vocal cerrada y abierta, la tilde siempre busca la vocal abierta."
+          },
+          {
+            "id": "b",
+            "text": "Sobre la vocal abierta «o» (canción)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "cancion",
+      "correctWord": "canción",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "hermana" },
+        { "text": "aprendió" },
+        { "text": "a" },
+        { "text": "tocar" },
+        { "text": "esa" },
+        { "text": "cancion", "isErrorTarget": true, "correction": "canción" },
+        { "text": "con" },
+        { "text": "la" },
+        { "text": "flauta", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "dh-03",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "país",
+    "errorPattern": "Hiato (vocal abierta + cerrada tónica)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En clase de Geografía estudiamos los ríos más largos de nuestro",
+      "sentenceAfter": "y sus cordilleras.",
+      "options": ["país", "pais"],
+      "correctOption": "país"
+    },
+    "deducedRuleSummary": "¡Muy bien! En «país», la vocal cerrada «i» es tónica junto a la abierta «a». Al separarse en un hiato, lleva tilde obligatoria en la «i».",
+    "socraticTree": [
+      {
+        "id": "dh-03-s1",
+        "question": "Pronuncia despacio la palabra: ¿cuántas sílabas escuchas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos sílabas: pa-is",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola sílaba: pais",
+            "isCorrect": false,
+            "gentleHint": "Escucha cómo la «i» no se queda pegada a la «a»: decimos pa - is, en dos golpes."
+          }
+        ]
+      },
+      {
+        "id": "dh-03-s2",
+        "question": "¿Cuál de las dos vocales suena más fuerte en «pa-is»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal abierta «a»",
+            "isCorrect": false,
+            "gentleHint": "Si fuera la «a» sonaría «PA-is». Fíjate en que la fuerza cae en la «i»."
+          },
+          {
+            "id": "b",
+            "text": "La vocal cerrada «i»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "dh-03-s3",
+        "question": "Como la vocal cerrada «i» suena fuerte y forma un hiato con la «a», ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "país, con tilde en la «i»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "pais, sin tilde",
+            "isCorrect": false,
+            "gentleHint": "Sin tilde la «a» y la «i» irían juntas; la tilde en la «i» señala el hiato."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "pais",
+      "correctWord": "país",
+      "tokens": [
+        { "text": "El" },
+        { "text": "tren" },
+        { "text": "de" },
+        { "text": "alta" },
+        { "text": "velocidad" },
+        { "text": "cruza" },
+        { "text": "todo" },
+        { "text": "el" },
+        { "text": "pais", "isErrorTarget": true, "correction": "país" },
+        { "text": "de" },
+        { "text": "norte" },
+        { "text": "a" },
+        { "text": "sur", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "dh-04",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "murciélago",
+    "errorPattern": "Diptongo en palabra esdrújula",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "murcielago",
+      "correctWord": "murciélago",
+      "tokens": [
+        { "text": "Vimos" },
+        { "text": "volar" },
+        { "text": "un" },
+        { "text": "murcielago", "isErrorTarget": true, "correction": "murciélago" },
+        { "text": "silencioso" },
+        { "text": "cerca" },
+        { "text": "del" },
+        { "text": "campanario", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! «Mur-cié-la-go» es esdrújula (siempre lleva tilde) y dentro del diptongo «ie» la tilde se escribe sobre la vocal abierta «e».",
+    "socraticTree": [
+      {
+        "id": "dh-04-s1",
+        "question": "Divide la palabra en sílabas: mur-cie-la-go. ¿Cuál suena más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La antepenúltima: «cie» (mur-CIE-la-go)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La penúltima: «la» (mur-cie-LA-go)",
+            "isCorrect": false,
+            "gentleHint": "Di la palabra en voz alta: la fuerza está justo en la sílaba «cie»."
+          }
+        ]
+      },
+      {
+        "id": "dh-04-s2",
+        "question": "Si la sílaba fuerte es la antepenúltima, ¿qué tipo de palabra es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Esdrújula, y todas las esdrújulas llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Llana acabada en vocal, así que no lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Cuenta desde el final: go (última), la (penúltima), cie (antepenúltima). ¡Es esdrújula!"
+          }
+        ]
+      },
+      {
+        "id": "dh-04-s3",
+        "question": "En el diptongo «ie» de esa sílaba, ¿en qué vocal va la tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la vocal abierta «e»: murciélago",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la vocal cerrada «i»: murcíelago",
+            "isCorrect": false,
+            "gentleHint": "Si pones tilde en la «i» romperías el diptongo. En los diptongos va sobre la abierta (a, e, o)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "se orienta en la oscuridad usando ondas de sonido.",
+      "options": ["murciélago", "murcielago"],
+      "correctOption": "murciélago"
+    }
+  },
+  {
+    "id": "dh-05",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "aéreo",
+    "errorPattern": "Hiato de dos vocales abiertas en esdrújula",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El puente",
+      "sentenceAfter": "conecta las dos islas en menos de media hora.",
+      "options": ["aéreo", "aereo"],
+      "correctOption": "aéreo"
+    },
+    "deducedRuleSummary": "¡Genial! Dos vocales abiertas juntas (a-e y e-o) siempre forman hiatos y se separan: a-é-re-o. Al ser esdrújula, lleva tilde en la «e».",
+    "socraticTree": [
+      {
+        "id": "dh-05-s1",
+        "question": "Fíjate en las vocales abiertas «a», «e» y «o». ¿Pueden formar un diptongo dos vocales abiertas juntas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, siempre se separan formando hiatos: a-e-re-o",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, van siempre unidas en la misma sílaba",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: las vocales abiertas (a, e, o) son muy grandes y nunca caben dos juntas en una misma sílaba."
+          }
+        ]
+      },
+      {
+        "id": "dh-05-s2",
+        "question": "Sabiendo que tiene 4 sílabas (a-e-re-o), ¿cuál es la sílaba tónica?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima: «re»",
+            "isCorrect": false,
+            "gentleHint": "Pronúnciala con calma: a - E - re - o. La fuerza cae en la primera «e»."
+          },
+          {
+            "id": "b",
+            "text": "La antepenúltima: la primera «e»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "dh-05-s3",
+        "question": "Como es una palabra esdrújula, ¿cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "aéreo, con tilde en la primera «e»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "aereo, sin tilde",
+            "isCorrect": false,
+            "gentleHint": "Las palabras esdrújulas llevan tilde siempre."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "aereo",
+      "correctWord": "aéreo",
+      "tokens": [
+        { "text": "Sacaron" },
+        { "text": "una" },
+        { "text": "fotografía" },
+        { "text": "desde" },
+        { "text": "un" },
+        { "text": "globo" },
+        { "text": "aereo", "isErrorTarget": true, "correction": "aéreo" },
+        { "text": "sobre" },
+        { "text": "el" },
+        { "text": "valle", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "dh-06",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "sonreía",
+    "errorPattern": "Hiato en verbo terminado en -ía",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "sonreia",
+      "correctWord": "sonreía",
+      "tokens": [
+        { "text": "El" },
+        { "text": "perro" },
+        { "text": "movía" },
+        { "text": "la" },
+        { "text": "cola" },
+        { "text": "mientras" },
+        { "text": "su" },
+        { "text": "dueña" },
+        { "text": "sonreia", "isErrorTarget": true, "correction": "sonreía" },
+        { "text": "al" },
+        { "text": "llegar", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! En «sonreía», la «i» suena fuerte entre las vocales abiertas «e» y «a», formando hiato. Por eso lleva tilde obligatoria.",
+    "socraticTree": [
+      {
+        "id": "dh-06-s1",
+        "question": "Escucha el final de «son-re-i-a». ¿Cómo suena la vocal «i»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suena fuerte y separada: son-re-I-a",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suena débil dentro de «rei»",
+            "isCorrect": false,
+            "gentleHint": "No decimos «son-REI-a», decimos «son-re-I-a». La «i» lleva todo el peso de la voz."
+          }
+        ]
+      },
+      {
+        "id": "dh-06-s2",
+        "question": "¿Qué ocurre cuando una vocal cerrada (i, u) suena fuerte junto a vocales abiertas (e, a)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Se forma un hiato y la vocal cerrada lleva tilde siempre",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se queda sin tilde porque termina en vocal",
+            "isCorrect": false,
+            "gentleHint": "Aunque acabe en vocal, los hiatos con «i» o «u» tónica rompen la regla de las llanas y llevan tilde."
+          }
+        ]
+      },
+      {
+        "id": "dh-06-s3",
+        "question": "Entonces, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "sonreía",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "sonreia",
+            "isCorrect": false,
+            "gentleHint": "Sin tilde en la «i» no marcaríamos el hiato."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La abuela",
+      "sentenceAfter": "mientras nos contaba historias de su infancia.",
+      "options": ["sonreía", "sonreia"],
+      "correctOption": "sonreía"
+    }
+  },
+  {
+    "id": "dh-07",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "acuático",
+    "errorPattern": "Diptongo en palabra esdrújula",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Las nutrias viven cerca de los ríos porque son animales de medio",
+      "sentenceAfter": "y nadan muy rápido.",
+      "options": ["acuático", "acuatico"],
+      "correctOption": "acuático"
+    },
+    "deducedRuleSummary": "¡Muy bien! En «a-cuá-ti-co», la «u» y la «a» forman un diptongo. Como es esdrújula, lleva tilde en la vocal abierta «a».",
+    "socraticTree": [
+      {
+        "id": "dh-07-s1",
+        "question": "Separa la palabra en sílabas: a-cua-ti-co. ¿Cuál es la sílaba fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La antepenúltima: «cua» (a-CUA-ti-co)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La penúltima: «ti»",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo: no es «a-cua-TI-co», es «a-CUA-ti-co»."
+          }
+        ]
+      },
+      {
+        "id": "dh-07-s2",
+        "question": "Al tener el golpe de voz en la antepenúltima sílaba, es esdrújula. ¿Lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, todas las palabras esdrújulas llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, porque termina en «o»",
+            "isCorrect": false,
+            "gentleHint": "La terminación solo importa en agudas y llanas; las esdrújulas llevan tilde siempre."
+          }
+        ]
+      },
+      {
+        "id": "dh-07-s3",
+        "question": "En el diptongo «ua», ¿sobre qué vocal se pone la tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sobre la vocal abierta «a»: acuático",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sobre la vocal cerrada «u»: acúatico",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: en un diptongo de cerrada + abierta, la tilde siempre va en la vocal abierta."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "acuatico",
+      "correctWord": "acuático",
+      "tokens": [
+        { "text": "El" },
+        { "text": "parque" },
+        { "text": "acuatico", "isErrorTarget": true, "correction": "acuático" },
+        { "text": "abrirá" },
+        { "text": "sus" },
+        { "text": "piscinas" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "mes" },
+        { "text": "de" },
+        { "text": "junio", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "dh-08",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "maíz",
+    "errorPattern": "Hiato (vocal abierta + cerrada tónica)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "maiz",
+      "correctWord": "maíz",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "huerto" },
+        { "text": "escolar" },
+        { "text": "plantamos" },
+        { "text": "semillas" },
+        { "text": "de" },
+        { "text": "maiz", "isErrorTarget": true, "correction": "maíz" },
+        { "text": "dulce" },
+        { "text": "y" },
+        { "text": "calabazas", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Brillante! En «ma-íz», la «i» suena más fuerte que la «a» y forma un hiato. Lleva tilde aunque acabe en «z».",
+    "socraticTree": [
+      {
+        "id": "dh-08-s1",
+        "question": "Pronuncia despacio la palabra: ¿en cuántas sílabas se divide?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En dos sílabas: ma-iz",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En una sola sílaba: maiz",
+            "isCorrect": false,
+            "gentleHint": "Escucha las dos partes claras: ma - iz."
+          }
+        ]
+      },
+      {
+        "id": "dh-08-s2",
+        "question": "¿Cuál de las dos vocales suena más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal cerrada «i»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal abierta «a»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate bien: decimos «ma-IZ», con fuerza en la «i»."
+          }
+        ]
+      },
+      {
+        "id": "dh-08-s3",
+        "question": "Cuando la «i» suena fuerte junto a una vocal abierta («a»), forma un hiato. ¿Lleva tilde aunque termine en «z»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, los hiatos con vocal cerrada tónica siempre llevan tilde: maíz",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, porque las palabras agudas acabadas en «z» no llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "El hiato de vocal abierta + cerrada tónica siempre manda sobre la regla general: necesita tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Preparamos palomitas crujientes con granos de",
+      "sentenceAfter": "en el taller de cocina.",
+      "options": ["maíz", "maiz"],
+      "correctOption": "maíz"
+    }
+  },
+  {
+    "id": "dh-09",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "cuidado",
+    "errorPattern": "Diptongo de dos vocales cerradas (ui) sin tilde",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cruza el paso de peatones con mucho",
+      "sentenceAfter": "mirando a ambos lados.",
+      "options": ["cuidado", "cuídado"],
+      "correctOption": "cuidado"
+    },
+    "deducedRuleSummary": "¡Excelente ojo! «Ui» (dos vocales cerradas) forma diptongo siempre. Como «cui-da-do» es llana acabada en vocal, NO lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "dh-09-s1",
+        "question": "Mira las vocales «u» e «i» al principio de la palabra. Dos vocales cerradas distintas (iu, ui)...",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre forman diptongo en la misma sílaba: cui-da-do",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre se separan en sílabas distintas",
+            "isCorrect": false,
+            "gentleHint": "En ortografía, las combinaciones «iu» y «ui» (como ciudad o cuidado) siempre forman diptongo."
+          }
+        ]
+      },
+      {
+        "id": "dh-09-s2",
+        "question": "En «cui-da-do», ¿cuál es la sílaba fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima: «da» (palabra llana)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La primera: «cui» (palabra esdrújula)",
+            "isCorrect": false,
+            "gentleHint": "No decimos «CUÍ-da-do», sino «cui-DA-do»."
+          }
+        ]
+      },
+      {
+        "id": "dh-09-s3",
+        "question": "Si es una palabra llana que termina en vocal («o»), ¿debe llevar tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No lleva tilde: cuidado",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí lleva tilde en la «i»: cuídado",
+            "isCorrect": false,
+            "gentleHint": "Las palabras llanas acabadas en vocal nunca llevan tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "cuídado",
+      "correctWord": "cuidado",
+      "tokens": [
+        { "text": "Guarda" },
+        { "text": "el" },
+        { "text": "telescopio" },
+        { "text": "con" },
+        { "text": "cuídado", "isErrorTarget": true, "correction": "cuidado" },
+        { "text": "dentro" },
+        { "text": "de" },
+        { "text": "su" },
+        { "text": "funda", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "dh-10",
+    "moduleId": "diptongos-hiatos",
+    "targetWord": "río",
+    "errorPattern": "Hiato (vocal cerrada tónica + abierta)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "Ebro desemboca en el mar Mediterráneo formando un delta.",
+      "options": ["río", "rio"],
+      "correctOption": "río"
+    },
+    "deducedRuleSummary": "¡Perfecto! En «río» (corriente de agua), la «i» suena fuerte y se separa de la «o» formando un hiato (rí-o), por lo que siempre lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "dh-10-s1",
+        "question": "Di en voz alta «ri-o» (el agua que corre hacia el mar). ¿Suenan separadas la «i» y la «o»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, en dos golpes de voz: ri-o",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, en un solo golpe de voz: rio",
+            "isCorrect": false,
+            "gentleHint": "«Rio» en un golpe es del verbo reír («él se rio»). El agua que corre es «ri-o» en dos sílabas."
+          }
+        ]
+      },
+      {
+        "id": "dh-10-s2",
+        "question": "En «ri-o», ¿qué vocal lleva la fuerza de la voz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal cerrada «i»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal abierta «o»",
+            "isCorrect": false,
+            "gentleHint": "Escucha el inicio: «RI-o». La fuerza cae en la «i»."
+          }
+        ]
+      },
+      {
+        "id": "dh-10-s3",
+        "question": "Como la «i» (vocal cerrada) suena fuerte junto a la «o» (abierta), forma un hiato. ¿Cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "río, con tilde en la «i»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "rio, sin tilde",
+            "isCorrect": false,
+            "gentleHint": "Necesita tilde sobre la «i» para señalar el hiato y distinguirlo del verbo reír."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "rio",
+      "correctWord": "río",
+      "tokens": [
+        { "text": "Observamos" },
+        { "text": "patos" },
+        { "text": "nadando" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "orilla" },
+        { "text": "del" },
+        { "text": "rio", "isErrorTarget": true, "correction": "río" },
+        { "text": "transparente", "suffix": "." }
+      ]
+    }
+  }
+]

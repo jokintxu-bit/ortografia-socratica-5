@@ -1,0 +1,81 @@
+[
+  {
+    "id": "diptongos-hiatos",
+    "order": 1,
+    "title": "Diptongos e Hiatos",
+    "subtitle": "Acentuación de vocales en contacto",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Bloque Reflexión sobre la lengua",
+    "status": "active",
+    "icon": "Sparkles",
+    "accentColor": "sky",
+    "description": "Descubre cuándo las vocales viajan juntas en una sílaba o se separan para llevar tilde.",
+    "badgeName": "Explorador de Vocales",
+    "totalChallenges": 10
+  },
+  {
+    "id": "grafias-dudosas",
+    "order": 2,
+    "title": "Grafías Dudosas: B/V y G/J",
+    "subtitle": "Formas verbales y vocabulario de 5.º",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Normas ortográficas de uso",
+    "status": "active",
+    "icon": "SpellCheck",
+    "accentColor": "emerald",
+    "description": "Deduce por qué verbos y familias de palabras eligen b, v, g o j en cada contexto.",
+    "badgeName": "Detective de Letras",
+    "totalChallenges": 10
+  },
+  {
+    "id": "tilde-diacritica",
+    "order": 3,
+    "title": "Tilde Diacrítica",
+    "subtitle": "Monosílabos que cambian de significado",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Acentuación avanzada",
+    "status": "coming_soon",
+    "icon": "Type",
+    "accentColor": "violet",
+    "description": "Aprende a distinguir tú/tu, él/el, mí/mi, sé/se y qué/que según su función.",
+    "badgeName": "Maestro de Acentos",
+    "totalChallenges": 8
+  },
+  {
+    "id": "uso-h",
+    "order": 4,
+    "title": "Uso de H e H Intercalada",
+    "subtitle": "Familias léxicas, prefijos y verbos clave",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Ortografía léxica",
+    "status": "coming_soon",
+    "icon": "BookOpen",
+    "accentColor": "amber",
+    "description": "Reconoce las pistas de hie-, hue-, hum- y palabras con h escondida en medio.",
+    "badgeName": "Guardián de la H",
+    "totalChallenges": 8
+  },
+  {
+    "id": "puntuacion",
+    "order": 5,
+    "title": "Signos de Puntuación",
+    "subtitle": "Coma, punto y coma, y dos puntos",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Cohesión y sentido del texto",
+    "status": "coming_soon",
+    "icon": "Quote",
+    "accentColor": "rose",
+    "description": "Organiza enumeraciones, aclaraciones y diálogos para que tus textos respiren bien.",
+    "badgeName": "Arquitecto del Texto",
+    "totalChallenges": 8
+  },
+  {
+    "id": "homofonas",
+    "order": 6,
+    "title": "Palabras Homófonas",
+    "subtitle": "Suenan igual, pero se escriben distinto",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Vocabulario y significado",
+    "status": "coming_soon",
+    "icon": "Scale",
+    "accentColor": "indigo",
+    "description": "Diferencia haber/a ver, hecho/echo, tuvo/tubo y vaya/valla usando pistas de sentido.",
+    "badgeName": "Sabio del Sentido",
+    "totalChallenges": 8
+  }
+]
+

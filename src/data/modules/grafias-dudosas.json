@@ -1,0 +1,869 @@
+[
+  {
+    "id": "gd-01",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "había",
+    "errorPattern": "Verbo haber (B/V)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El arqueólogo",
+      "sentenceAfter": "encontrado una vasija antigua bajo la arena.",
+      "options": ["había", "havía"],
+      "correctOption": "había"
+    },
+    "deducedRuleSummary": "¡Muy bien! Todas las formas del verbo «haber» (había, hubo, habrá, habría) mantienen la «b» de su infinitivo.",
+    "socraticTree": [
+      {
+        "id": "gd-01-s1",
+        "question": "¿De qué verbo procede esta palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «haber»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «vivir»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en la frase: «había encontrado» ayuda al verbo encontrar. Es un verbo auxiliar muy común."
+          }
+        ]
+      },
+      {
+        "id": "gd-01-s2",
+        "question": "¿Con qué letra se escribe su infinitivo «haber»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «b» (haber)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «v» (haver)",
+            "isCorrect": false,
+            "gentleHint": "Piensa en palabras de la misma familia, como «hubo» o «habrá». ¡Todas van con «b»!"
+          }
+        ]
+      },
+      {
+        "id": "gd-01-s3",
+        "question": "Entonces, ¿cómo debe escribirse en la frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "había",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "havía",
+            "isCorrect": false,
+            "gentleHint": "Recuerda que conserva la «b» de su infinitivo «haber»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "havía",
+      "correctWord": "había",
+      "tokens": [
+        { "text": "En" },
+        { "text": "la" },
+        { "text": "biblioteca" },
+        { "text": "escolar" },
+        { "text": "havía", "isErrorTarget": true, "correction": "había" },
+        { "text": "muchos" },
+        { "text": "libros" },
+        { "text": "sobre" },
+        { "text": "dinosaurios", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "gd-02",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "anduvo",
+    "errorPattern": "Pretérito indefinido en -uvo (V)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "andubo",
+      "correctWord": "anduvo",
+      "tokens": [
+        { "text": "Nuestra" },
+        { "text": "clase" },
+        { "text": "andubo", "isErrorTarget": true, "correction": "anduvo" },
+        { "text": "cinco" },
+        { "text": "kilómetros" },
+        { "text": "por" },
+        { "text": "el" },
+        { "text": "sendero" },
+        { "text": "del" },
+        { "text": "parque", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Los pasados en -uve, -uviste, -uvo de «andar», «estar» y «tener» se escriben siempre con «v» (excepto «hube» de haber).",
+    "socraticTree": [
+      {
+        "id": "gd-02-s1",
+        "question": "¿De qué verbo procede esta palabra y en qué tiempo está?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «andar», en pasado",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «haber», en futuro",
+            "isCorrect": false,
+            "gentleHint": "Significa que la clase caminó ayer o antes: viene de «andar» en pasado."
+          }
+        ]
+      },
+      {
+        "id": "gd-02-s2",
+        "question": "¿Con qué letra se escriben las terminaciones en pasado de los verbos «estar» (estuvo) y «tener» (tuvo)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «v»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «b»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «estuvo» o «tuvimos». En ese grupo de pasados irregulares siempre aparece la «v»."
+          }
+        ]
+      },
+      {
+        "id": "gd-02-s3",
+        "question": "Entonces, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "anduvo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "andubo",
+            "isCorrect": false,
+            "gentleHint": "Usa la terminación «-uvo» con «v»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El excursionista",
+      "sentenceAfter": "hasta llegar al refugio de montaña antes del anochecer.",
+      "options": ["anduvo", "andubo"],
+      "correctOption": "anduvo"
+    }
+  },
+  {
+    "id": "gd-03",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "coger",
+    "errorPattern": "Verbo terminado en -ger (G/J)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "No olvides",
+      "sentenceAfter": "el paraguas antes de salir porque hay nubes grises.",
+      "options": ["coger", "cojer"],
+      "correctOption": "coger"
+    },
+    "deducedRuleSummary": "¡Estupendo! Los verbos terminados en -ger y -gir (coger, proteger, elegir) se escriben con «g», excepto «tejer» y «crujir».",
+    "socraticTree": [
+      {
+        "id": "gd-03-s1",
+        "question": "¿En qué sonido termina el infinitivo de esta palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En -ger (como proteger o recoger)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En -jar (como trabajar o dibujar)",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final de «coger»: termina igual que «proteger» y «recoger»."
+          }
+        ]
+      },
+      {
+        "id": "gd-03-s2",
+        "question": "¿Qué letra llevan los verbos acabados en -ger y -gir (salvo «tejer» y «crujir»)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Se escriben siempre con «g»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se escriben siempre con «j»",
+            "isCorrect": false,
+            "gentleHint": "Solo «tejer» y «crujir» van con «j». Todos los demás acabados en -ger y -gir llevan «g»."
+          }
+        ]
+      },
+      {
+        "id": "gd-03-s3",
+        "question": "Por lo tanto, ¿cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "coger",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "cojer",
+            "isCorrect": false,
+            "gentleHint": "Aplica la regla de los verbos acabados en -ger: lleva «g»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "cojer",
+      "correctWord": "coger",
+      "tokens": [
+        { "text": "Ayudé" },
+        { "text": "a" },
+        { "text": "mi" },
+        { "text": "abuelo" },
+        { "text": "a" },
+        { "text": "cojer", "isErrorTarget": true, "correction": "coger" },
+        { "text": "los" },
+        { "text": "tomates" },
+        { "text": "maduros" },
+        { "text": "del" },
+        { "text": "huerto", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "gd-04",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "cantaba",
+    "errorPattern": "Pretérito imperfecto en -aba (B)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "cantava",
+      "correctWord": "cantaba",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "tía" },
+        { "text": "cantava", "isErrorTarget": true, "correction": "cantaba" },
+        { "text": "canciones" },
+        { "text": "tradicionales" },
+        { "text": "mientras" },
+        { "text": "preparaba" },
+        { "text": "galletas", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Exacto! Todas las formas verbales terminadas en -aba, -abas, -ábamos, -aban (de verbos en -ar) se escriben siempre con «b».",
+    "socraticTree": [
+      {
+        "id": "gd-04-s1",
+        "question": "¿De qué verbo procede y en qué termina su infinitivo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De «cantar» (1.ª conjugación, acabado en -ar)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "De «vivir» (3.ª conjugación, acabado en -ir)",
+            "isCorrect": false,
+            "gentleHint": "La acción es cantar: el infinitivo acaba en «-ar»."
+          }
+        ]
+      },
+      {
+        "id": "gd-04-s2",
+        "question": "Los verbos acabados en -ar forman su pasado con «-aba, -abas, -aban». ¿Con qué letra se escribe esa terminación?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «b»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «v»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en otra palabra de la misma frase: «preparaba». ¡Todas esas terminaciones en -aba llevan «b»!"
+          }
+        ]
+      },
+      {
+        "id": "gd-04-s3",
+        "question": "Entonces, ¿cómo debe escribirse en la oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cantaba",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "cantava",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: -aba siempre va con «b»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El jilguero",
+      "sentenceAfter": "cada mañana en la rama más alta del naranjo.",
+      "options": ["cantaba", "cantava"],
+      "correctOption": "cantaba"
+    }
+  },
+  {
+    "id": "gd-05",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "dijeron",
+    "errorPattern": "Verbo sin g/j en el infinitivo (J)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Los científicos",
+      "sentenceAfter": "que el cometa volverá a verse dentro de diez años.",
+      "options": ["dijeron", "digeron"],
+      "correctOption": "dijeron"
+    },
+    "deducedRuleSummary": "¡Muy bien deducido! Cuando el infinitivo no tiene ni «g» ni «j» (como «decir» o «traer»), sus pasados con sonido /j/ se escriben siempre con «j».",
+    "socraticTree": [
+      {
+        "id": "gd-05-s1",
+        "question": "¿Cuál es el infinitivo de esta forma verbal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El verbo «decir»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El verbo «dirigir»",
+            "isCorrect": false,
+            "gentleHint": "En la frase nos cuentan lo que «dijo» alguien. Viene del verbo «decir»."
+          }
+        ]
+      },
+      {
+        "id": "gd-05-s2",
+        "question": "Observa el infinitivo «decir». ¿Tiene la letra «g» o la letra «j»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No tiene ni «g» ni «j»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, lleva «g»",
+            "isCorrect": false,
+            "gentleHint": "Deletrea «d-e-c-i-r»: lleva «c», pero no aparece ninguna «g» ni «j»."
+          }
+        ]
+      },
+      {
+        "id": "gd-05-s3",
+        "question": "Si el infinitivo no tiene «g» ni «j» (como decir o traer), sus formas en pasado llevan siempre...",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «j»: dijeron",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «g»: digeron",
+            "isCorrect": false,
+            "gentleHint": "Igual que «traje» o «dije», se escriben con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "digeron",
+      "correctWord": "dijeron",
+      "tokens": [
+        { "text": "Mis" },
+        { "text": "compañeros" },
+        { "text": "me" },
+        { "text": "digeron", "isErrorTarget": true, "correction": "dijeron" },
+        { "text": "la" },
+        { "text": "hora" },
+        { "text": "exacta" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "excursión", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "gd-06",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "protegía",
+    "errorPattern": "Verbo terminado en -ger (G/J)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "protejía",
+      "correctWord": "protegía",
+      "tokens": [
+        { "text": "El" },
+        { "text": "casco" },
+        { "text": "protejía", "isErrorTarget": true, "correction": "protegía" },
+        { "text": "la" },
+        { "text": "cabeza" },
+        { "text": "del" },
+        { "text": "ciclista" },
+        { "text": "durante" },
+        { "text": "el" },
+        { "text": "descenso", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! «Protegía» viene del verbo «proteger» (acabado en -ger) y conserva la «g» delante de «e» e «i».",
+    "socraticTree": [
+      {
+        "id": "gd-06-s1",
+        "question": "¿De qué verbo procede esta palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «proteger»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «tejer»",
+            "isCorrect": false,
+            "gentleHint": "El casco cuida o resguarda la cabeza: procede de «proteger»."
+          }
+        ]
+      },
+      {
+        "id": "gd-06-s2",
+        "question": "¿Con qué letra se escriben los verbos terminados en -ger (como proteger, coger o recoger)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «g»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «j»",
+            "isCorrect": false,
+            "gentleHint": "Solo «tejer» y «crujir» llevan «j». El infinitivo «proteger» se escribe con «g»."
+          }
+        ]
+      },
+      {
+        "id": "gd-06-s3",
+        "question": "Como delante de «i» la «g» suena igual que en el infinitivo, ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "protegía",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "protejía",
+            "isCorrect": false,
+            "gentleHint": "Mantiene la «g» de «proteger» porque va seguida de «i»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La capa de ozono",
+      "sentenceAfter": "el planeta de los rayos solares más fuertes.",
+      "options": ["protegía", "protejía"],
+      "correctOption": "protegía"
+    }
+  },
+  {
+    "id": "gd-07",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "estuvimos",
+    "errorPattern": "Pretérito indefinido en -uv- (V)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El sábado pasado",
+      "sentenceAfter": "visitando el Museo de Ciencias Naturales.",
+      "options": ["estuvimos", "estubimos"],
+      "correctOption": "estuvimos"
+    },
+    "deducedRuleSummary": "¡Perfecto! Las formas en pasado de «estar» (estuve, estuvo, estuvimos) se escriben siempre con «v».",
+    "socraticTree": [
+      {
+        "id": "gd-07-s1",
+        "question": "¿De qué verbo procede esta forma verbal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «estar»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «subir»",
+            "isCorrect": false,
+            "gentleHint": "Indica dónde pasamos el sábado: procede del verbo «estar»."
+          }
+        ]
+      },
+      {
+        "id": "gd-07-s2",
+        "question": "¿Con qué letra se escriben los pasados irregulares de verbos como «tener» (tuvo) y «andar» (anduvo)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «v»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «b»",
+            "isCorrect": false,
+            "gentleHint": "Aunque el presente «estoy» no tiene b ni v, el pasado «estuve, estuvo, estuvimos» siempre lleva «v»."
+          }
+        ]
+      },
+      {
+        "id": "gd-07-s3",
+        "question": "Entonces, ¿qué opción es la correcta en la oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "estuvimos",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "estubimos",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la «v» de «estuve»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "estubimos",
+      "correctWord": "estuvimos",
+      "tokens": [
+        { "text": "Durante" },
+        { "text": "las" },
+        { "text": "vacaciones" },
+        { "text": "estubimos", "isErrorTarget": true, "correction": "estuvimos" },
+        { "text": "acampando" },
+        { "text": "junto" },
+        { "text": "al" },
+        { "text": "lago", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "gd-08",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "equipaje",
+    "errorPattern": "Sustantivo terminado en -aje (J)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "equipage",
+      "correctWord": "equipaje",
+      "tokens": [
+        { "text": "Colocamos" },
+        { "text": "todo" },
+        { "text": "el" },
+        { "text": "equipage", "isErrorTarget": true, "correction": "equipaje" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "maletero" },
+        { "text": "antes" },
+        { "text": "del" },
+        { "text": "viaje", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Bien visto! Las palabras terminadas en -aje y -eje (equipaje, viaje, paisaje, garaje) se escriben siempre con «j».",
+    "socraticTree": [
+      {
+        "id": "gd-08-s1",
+        "question": "Fíjate en la terminación de la palabra: ¿cómo acaba?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En -aje (igual que viaje o paisaje)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En -gio (igual que colegio)",
+            "isCorrect": false,
+            "gentleHint": "Mira el final de la frase: «viaje» rima con esta palabra. Ambas terminan en «-aje»."
+          }
+        ]
+      },
+      {
+        "id": "gd-08-s2",
+        "question": "¿Con qué letra se escriben casi todas las palabras terminadas en -aje y -eje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «j»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «g»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «garaje», «paisaje» o «viaje». ¡Todas llevan «j»!"
+          }
+        ]
+      },
+      {
+        "id": "gd-08-s3",
+        "question": "Entonces, ¿cómo escribimos la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "equipaje",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "equipage",
+            "isCorrect": false,
+            "gentleHint": "Aplica la regla de las terminaciones en -aje: va con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Facturamos el",
+      "sentenceAfter": "en el mostrador del aeropuerto antes de embarcar.",
+      "options": ["equipaje", "equipage"],
+      "correctOption": "equipaje"
+    }
+  },
+  {
+    "id": "gd-09",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "responsabilidad",
+    "errorPattern": "Sustantivo terminado en -bilidad (B)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuidar de nuestra mascota cada día es una gran",
+      "sentenceAfter": "para toda la familia.",
+      "options": ["responsabilidad", "responsavilidad"],
+      "correctOption": "responsabilidad"
+    },
+    "deducedRuleSummary": "¡Bravo! Las palabras terminadas en -bilidad (responsabilidad, amabilidad, habilidad) se escriben con «b», excepto «movilidad» y «civilidad».",
+    "socraticTree": [
+      {
+        "id": "gd-09-s1",
+        "question": "Observa el final de la palabra. ¿En qué grupo de letras termina?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En -bilidad (como amabilidad o habilidad)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En -ivo (como deportivo)",
+            "isCorrect": false,
+            "gentleHint": "Lee las últimas sílabas: termina en «-bilidad»."
+          }
+        ]
+      },
+      {
+        "id": "gd-09-s2",
+        "question": "Todas las palabras acabadas en -bilidad (salvo «movilidad» y «civilidad») se escriben con...",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «b»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «v»",
+            "isCorrect": false,
+            "gentleHint": "«Movilidad» viene de mover y «civilidad» de civil; el resto de palabras en -bilidad llevan «b»."
+          }
+        ]
+      },
+      {
+        "id": "gd-09-s3",
+        "question": "Por tanto, ¿cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "responsabilidad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "responsavilidad",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: -bilidad lleva «b»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "responsavilidad",
+      "correctWord": "responsabilidad",
+      "tokens": [
+        { "text": "Reciclar" },
+        { "text": "el" },
+        { "text": "papel" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "aula" },
+        { "text": "es" },
+        { "text": "una" },
+        { "text": "responsavilidad", "isErrorTarget": true, "correction": "responsabilidad" },
+        { "text": "de" },
+        { "text": "todos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "gd-10",
+    "moduleId": "grafias-dudosas",
+    "targetWord": "biología",
+    "errorPattern": "Terminación -logía (G)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "biolojía",
+      "correctWord": "biología",
+      "tokens": [
+        { "text": "En" },
+        { "text": "clase" },
+        { "text": "de" },
+        { "text": "biolojía", "isErrorTarget": true, "correction": "biología" },
+        { "text": "observamos" },
+        { "text": "células" },
+        { "text": "vegetales" },
+        { "text": "con" },
+        { "text": "el" },
+        { "text": "microscopio", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! Las palabras terminadas en -logía («ciencia o estudio de», como biología, geología o ecología) se escriben siempre con «g».",
+    "socraticTree": [
+      {
+        "id": "gd-10-s1",
+        "question": "Fíjate en la terminación «-logía», que significa 'estudio o ciencia'. ¿Con qué otras palabras se parece?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con geología, ecología o meteorología",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con relojería o mensajería",
+            "isCorrect": false,
+            "gentleHint": "Relojería acaba en «-ería» (tienda u oficio). Aquí buscamos ciencias acabadas en «-logía»."
+          }
+        ]
+      },
+      {
+        "id": "gd-10-s2",
+        "question": "¿Con qué letra se escriben todas las ciencias y palabras terminadas en -logía?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «g»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «j»",
+            "isCorrect": false,
+            "gentleHint": "El elemento «-logía» procede del griego «logos» y siempre lleva «g»."
+          }
+        ]
+      },
+      {
+        "id": "gd-10-s3",
+        "question": "Entonces, ¿cómo debe escribirse en la frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "biología",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "biolojía",
+            "isCorrect": false,
+            "gentleHint": "Usa la «g» en la terminación «-logía»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La",
+      "sentenceAfter": "estudia los seres vivos y el medio en que habitan.",
+      "options": ["biología", "biolojía"],
+      "correctOption": "biología"
+    }
+  }
+]
