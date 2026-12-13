@@ -13,7 +13,6 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useAppSession } from "@/components/AppProviders";
-import { TutorOwlBadge } from "@/components/PlayfulIllustrations";
 import { assetPath } from "@/lib/assets";
 import { SABER_CATALOG } from "@/lib/pedagogy-data";
 
@@ -50,7 +49,14 @@ export function AppHeader() {
             href="/"
             className="group flex items-center gap-3 rounded-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
           >
-            <TutorOwlBadge className="h-11 w-11 shrink-0 transition-transform group-hover:scale-105 group-hover:-rotate-3" />
+            <Image
+              src={assetPath("/images/tutor-buho.jpg")}
+              alt="Búho tutor socrático"
+              width={1024}
+              height={1024}
+              priority
+              className="h-11 w-11 shrink-0 rounded-full border-2 border-amber-300 object-cover shadow-2xs transition-transform group-hover:scale-105 group-hover:-rotate-3"
+            />
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-display text-lg font-extrabold text-slate-900 sm:text-xl">
@@ -67,7 +73,7 @@ export function AppHeader() {
           </Link>
 
           <div
-            className="hidden border-l-2 border-slate-100 pl-3 md:flex md:items-center"
+            className="flex items-center rounded-2xl border-2 border-[#00008c]/15 bg-white px-2.5 py-1 shadow-2xs sm:px-3.5 sm:py-1.5"
             title="American School of Bilbao"
           >
             <Image
@@ -76,7 +82,7 @@ export function AppHeader() {
               width={2365}
               height={1106}
               priority
-              className="h-9 w-auto object-contain"
+              className="h-8 w-auto object-contain sm:h-11"
             />
           </div>
         </div>

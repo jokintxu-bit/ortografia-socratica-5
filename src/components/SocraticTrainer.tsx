@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -15,8 +16,8 @@ import {
   RotateCcw,
   Sparkles,
 } from "lucide-react";
-import { TutorOwlBadge } from "@/components/PlayfulIllustrations";
 import { useStudentProgress } from "@/hooks/useStudentProgress";
+import { assetPath } from "@/lib/assets";
 import { getModuleCatalogItem } from "@/lib/pedagogy-data";
 import {
   applyAttemptResult,
@@ -616,7 +617,13 @@ function ActiveTrainerSession({
             <div className="animate-gentle-pop mt-6 rounded-3xl border-2 border-amber-300 bg-[#FFF7DF] p-5 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <TutorOwlBadge className="h-12 w-12 shrink-0" />
+                  <Image
+                    src={assetPath("/images/tutor-buho.jpg")}
+                    alt="Búho tutor socrático"
+                    width={1024}
+                    height={1024}
+                    className="h-14 w-14 shrink-0 rounded-2xl border-2 border-amber-300 object-cover shadow-2xs"
+                  />
                   <div>
                     <h2 className="font-display text-xl font-extrabold text-amber-950">
                       ¡Pensemos juntos!

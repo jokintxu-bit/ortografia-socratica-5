@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -19,8 +20,8 @@ import {
   Type,
 } from "lucide-react";
 import { useAppSession } from "@/components/AppProviders";
-import { HeroExplorerIllustration } from "@/components/PlayfulIllustrations";
 import { WaveDivider } from "@/components/WaveDivider";
+import { assetPath } from "@/lib/assets";
 import { SABER_CATALOG } from "@/lib/pedagogy-data";
 import type { SaberModuleCatalog } from "@/types/pedagogy";
 
@@ -165,10 +166,22 @@ export function KnowledgeMap() {
         <div className="mx-auto max-w-5xl px-4 pb-6 sm:px-6 sm:pb-8">
           <div className="grid items-center gap-8 md:grid-cols-[1.25fr_0.95fr]">
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-amber-300 bg-white px-4 py-1 text-xs font-extrabold uppercase tracking-wide text-amber-800 shadow-2xs">
-                <Sparkles className="h-3.5 w-3.5 text-amber-500" />
-                Mapa de Saberes · 5.º de Primaria
-              </span>
+              <div className="mb-4 flex flex-wrap items-center gap-3">
+                <div className="inline-flex items-center rounded-2xl border-2 border-[#00008c]/20 bg-white px-4 py-2 shadow-sm">
+                  <Image
+                    src={assetPath("/images/asb-logo-color.png")}
+                    alt="American School of Bilbao"
+                    width={2365}
+                    height={1106}
+                    priority
+                    className="h-12 w-auto object-contain sm:h-14"
+                  />
+                </div>
+                <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-amber-800 shadow-2xs">
+                  <Sparkles className="h-3.5 w-3.5 text-amber-500" />
+                  5.º de Primaria · LOMLOE
+                </span>
+              </div>
 
               <h1 className="font-display mt-4 text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl lg:text-[2.65rem]">
                 ¡Descubre las reglas de ortografía{" "}
@@ -279,7 +292,16 @@ export function KnowledgeMap() {
             </div>
 
             <div className="flex justify-center md:justify-end">
-              <HeroExplorerIllustration />
+              <div className="overflow-hidden rounded-[2rem] border-4 border-white bg-[#FFF8E7] shadow-md">
+                <Image
+                  src={assetPath("/images/hero-ortografia.jpg")}
+                  alt="Ilustración de cuaderno abierto, lupa, brújula y vocales acentuadas"
+                  width={1152}
+                  height={864}
+                  priority
+                  className="h-auto w-full max-w-[400px] object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>

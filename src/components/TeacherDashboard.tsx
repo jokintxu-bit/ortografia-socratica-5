@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {
   AlertCircle,
@@ -18,6 +19,7 @@ import {
   Users,
 } from "lucide-react";
 import { useAppSession } from "@/components/AppProviders";
+import { assetPath } from "@/lib/assets";
 import {
   buildClassCsvContent,
   computeClassTeacherMetrics,
@@ -213,7 +215,17 @@ export function TeacherDashboard() {
     <main className="flex-1 bg-gradient-to-b from-[#EAF6FF]/70 via-[#FFFDF7] to-[#FFFDF7] px-4 py-8 sm:px-6">
       <div className="mx-auto w-full max-w-5xl">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-          <div>
+          <div className="flex items-start gap-4">
+            <div className="hidden shrink-0 rounded-2xl border-2 border-[#00008c]/15 bg-white px-3 py-1.5 shadow-2xs sm:block">
+              <Image
+                src={assetPath("/images/asb-logo-color.png")}
+                alt="American School of Bilbao"
+                width={2365}
+                height={1106}
+                className="h-12 w-auto object-contain"
+              />
+            </div>
+            <div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-indigo-100 px-3 py-0.5 text-xs font-extrabold uppercase tracking-wide text-indigo-800">
                 Panel Docente · 5.º Primaria
@@ -243,6 +255,7 @@ export function TeacherDashboard() {
                 ? `Conectado como ${user?.email}`
                 : "Configura Firebase siguiendo FIREBASE_SETUP.md para ver a toda tu clase desde tu ordenador."}
             </p>
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5">
