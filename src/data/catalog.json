@@ -2,15 +2,15 @@
   {
     "id": "acentuacion-base",
     "order": 1,
-    "title": "Acentuación Base y Sobreesdrújulas",
-    "subtitle": "Agudas, llanas, esdrújulas y sobreesdrújulas",
-    "curriculumRef": "LOMLOE · 3.er Ciclo · Reglas generales de acentuación",
+    "title": "Acentuación desde Cero",
+    "subtitle": "Sílaba tónica, agudas, llanas, esdrújulas y reglas",
+    "curriculumRef": "LOMLOE · 3.er Ciclo · Iniciación y reglas de acentuación",
     "status": "active",
     "icon": "Compass",
     "accentColor": "amber",
-    "description": "Localiza la sílaba tónica y deduce cuándo llevan tilde las palabras agudas, llanas, esdrújulas y sobreesdrújulas.",
+    "description": "Empieza desde el principio: reconoce la sílaba tónica, clasifica en agudas, llanas y esdrújulas, y deduce las reglas de la tilde.",
     "badgeName": "Brújula de la Tónica",
-    "totalChallenges": 10
+    "totalChallenges": 12
   },
   {
     "id": "interrogativos-exclamativos",

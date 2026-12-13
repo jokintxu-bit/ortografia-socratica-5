@@ -2,8 +2,421 @@
   {
     "id": "ab-01",
     "moduleId": "acentuacion-base",
+    "targetWord": "mariquita (sílabas)",
+    "errorPattern": "Bloque 1 · Concepto de sílaba",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «mariquita» se separa por golpes de voz en las sílabas",
+      "sentenceAfter": "al pronunciarla despacio.",
+      "options": ["ma-ri-qui-ta (4 sílabas)", "mari-qui-ta (3 sílabas)"],
+      "correctOption": "ma-ri-qui-ta (4 sílabas)"
+    },
+    "deducedRuleSummary": "¡Muy bien! Cada golpe de voz al pronunciar una palabra es una sílaba: ma - ri - qui - ta tiene 4 sílabas.",
+    "socraticTree": [
+      {
+        "id": "ab-01-s1",
+        "question": "Pronuncia «mariquita» dando una palmada en cada golpe de voz. ¿En la primera parte «ma-ri» cuántas palmadas das?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos palmadas: ma - ri",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola palmada: mari",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo despacito: cada vocal abierta o separada forma un golpe distinto: MA - RI."
+          }
+        ]
+      },
+      {
+        "id": "ab-01-s2",
+        "question": "Si sumamos los dos golpes del final («qui - ta»), ¿cuántas sílabas tiene en total?",
+        "options": [
+          {
+            "id": "a",
+            "text": "4 sílabas: ma-ri-qui-ta",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "3 sílabas: mari-qui-ta",
+            "isCorrect": false,
+            "gentleHint": "Cuenta otra vez las palmadas: 1 (ma), 2 (ri), 3 (qui), 4 (ta)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «elefante» se divide en",
+      "sentenceAfter": "al pronunciarla por golpes de voz.",
+      "options": ["4 sílabas (e-le-fan-te)", "3 sílabas (ele-fan-te)"],
+      "correctOption": "4 sílabas (e-le-fan-te)"
+    }
+  },
+  {
+    "id": "ab-02",
+    "moduleId": "acentuacion-base",
+    "targetWord": "camiseta (tónica)",
+    "errorPattern": "Bloque 1 · Identificar la sílaba tónica",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «camiseta» (ca-mi-se-ta), la sílaba tónica que suena con más fuerza es",
+      "sentenceAfter": "al decirla en voz alta.",
+      "options": ["«se» (ca-mi-SE-ta)", "«ta» (ca-mi-se-TA)"],
+      "correctOption": "«se» (ca-mi-SE-ta)"
+    },
+    "deducedRuleSummary": "¡Genial! La sílaba tónica es la que pronunciamos con más fuerza dentro de la palabra; en «camiseta» es «se» (y las demás son átonas).",
+    "socraticTree": [
+      {
+        "id": "ab-02-s1",
+        "question": "Prueba a decir la palabra cargando la voz al final: «ca-mi-se-TÁ». ¿Suena natural en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No suena raro: no cargamos la fuerza en «ta»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, suena completamente normal",
+            "isCorrect": false,
+            "gentleHint": "Dilo como hablas todos los días: «Ponte la camiseta». ¿Dónde subes la fuerza de la voz?"
+          }
+        ]
+      },
+      {
+        "id": "ab-02-s2",
+        "question": "Ahora prueba «ca-mi-SE-ta». ¿Cuál es entonces su sílaba tónica?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«se» (ca-mi-SE-ta)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ca» (CA-mi-se-ta)",
+            "isCorrect": false,
+            "gentleHint": "La fuerza clara está justo antes del final, en «SE»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la palabra «ordenador» (or-de-na-dor), la sílaba tónica más fuerte es",
+      "sentenceAfter": "cuando la pronunciamos.",
+      "options": ["«dor» (or-de-na-DOR)", "«na» (or-de-NA-dor)"],
+      "correctOption": "«dor» (or-de-na-DOR)"
+    }
+  },
+  {
+    "id": "ab-03",
+    "moduleId": "acentuacion-base",
+    "targetWord": "ventana (posición)",
+    "errorPattern": "Bloque 1 · Posición de la sílaba tónica",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «ventana» (ven-TA-na), la sílaba tónica «ta» ocupa",
+      "sentenceAfter": "posición contando desde el final.",
+      "options": ["la penúltima (2.ª)", "la última (1.ª)"],
+      "correctOption": "la penúltima (2.ª)"
+    },
+    "deducedRuleSummary": "¡Exacto! Contamos siempre desde el final de la palabra: última (1.ª: na), penúltima (2.ª: ta) y antepenúltima (3.ª: ven).",
+    "socraticTree": [
+      {
+        "id": "ab-03-s1",
+        "question": "Para contar sílabas y acentuar, empezamos por el final. En ven-ta-na, ¿cuál es la última sílaba (1.ª desde el final)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«na» es la última; así que «ta» va justo antes (penúltima)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ven» es la última sílaba",
+            "isCorrect": false,
+            "gentleHint": "El final de la palabra está a la derecha: «na» es la última y «ta» es la penúltima."
+          }
+        ]
+      },
+      {
+        "id": "ab-03-s2",
+        "question": "Entonces, ¿qué lugar ocupa la sílaba tónica «ta»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima (2.ª desde el final)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La última (1.ª desde el final)",
+            "isCorrect": false,
+            "gentleHint": "Como «na» está al final, «ta» es la segunda empezando por detrás (penúltima)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «lámpara» (LÁM-pa-ra), la sílaba tónica «lám» ocupa",
+      "sentenceAfter": "posición contando desde el final.",
+      "options": ["la antepenúltima (3.ª)", "la penúltima (2.ª)"],
+      "correctOption": "la antepenúltima (3.ª)"
+    }
+  },
+  {
+    "id": "ab-04",
+    "moduleId": "acentuacion-base",
+    "targetWord": "caracol (aguda)",
+    "errorPattern": "Bloque 2 · Clasificación: palabra aguda",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «caracol» (ca-ra-COL), la sílaba tónica es la última, por eso es una palabra",
+      "sentenceAfter": "aunque no lleve tilde.",
+      "options": ["aguda", "llana"],
+      "correctOption": "aguda"
+    },
+    "deducedRuleSummary": "¡Muy bien! Toda palabra cuya sílaba tónica es la última se llama AGUDA (lleve o no lleve tilde).",
+    "socraticTree": [
+      {
+        "id": "ab-04-s1",
+        "question": "Recuerda las 3 clases según dónde cae la fuerza desde el final: 1.ª = aguda, 2.ª = llana, 3.ª = esdrújula. ¿Dónde suena fuerte ca-ra-COL?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la 1.ª desde el final (la última): «col»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la 2.ª desde el final (la penúltima): «ra»",
+            "isCorrect": false,
+            "gentleHint": "No decimos «ca-RA-col», decimos «ca-ra-COL»."
+          }
+        ]
+      },
+      {
+        "id": "ab-04-s2",
+        "question": "Si la sílaba tónica es la última, ¿cómo se clasifica «caracol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Aguda",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Llana",
+            "isCorrect": false,
+            "gentleHint": "Las llanas tienen la fuerza en la penúltima; la última se llama aguda."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como «papel» (pa-PEL) lleva el golpe de voz en la última sílaba, es una palabra",
+      "sentenceAfter": "del diccionario.",
+      "options": ["aguda", "esdrújula"],
+      "correctOption": "aguda"
+    }
+  },
+  {
+    "id": "ab-05",
+    "moduleId": "acentuacion-base",
+    "targetWord": "montaña (llana)",
+    "errorPattern": "Bloque 2 · Clasificación: palabra llana",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «montaña» (mon-TA-ña), la sílaba tónica es la penúltima, así que es una palabra",
+      "sentenceAfter": "al clasificarla.",
+      "options": ["llana", "aguda"],
+      "correctOption": "llana"
+    },
+    "deducedRuleSummary": "¡Estupendo! Cuando la sílaba tónica es la penúltima (2.ª empezando por el final), la palabra es LLANA.",
+    "socraticTree": [
+      {
+        "id": "ab-05-s1",
+        "question": "Cuenta las sílabas de mon-ta-ña desde el final: «ña» (última), «ta» (penúltima). ¿Dónde está la fuerza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la penúltima sílaba: «ta»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la última sílaba: «ña»",
+            "isCorrect": false,
+            "gentleHint": "Pronúnciala normal: «mon-TA-ña». La fuerza cae en «ta»."
+          }
+        ]
+      },
+      {
+        "id": "ab-05-s2",
+        "question": "¿Cómo se llaman las palabras cuya sílaba tónica es la penúltima?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Llanas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Agudas",
+            "isCorrect": false,
+            "gentleHint": "Agudas son las de la última sílaba. Las de la penúltima son llanas."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como «zapato» (za-PA-to) tiene la sílaba fuerte en la penúltima posición, es una palabra",
+      "sentenceAfter": "en español.",
+      "options": ["llana", "esdrújula"],
+      "correctOption": "llana"
+    }
+  },
+  {
+    "id": "ab-06",
+    "moduleId": "acentuacion-base",
+    "targetWord": "sábado (esdrújula)",
+    "errorPattern": "Bloque 2 · Clasificación: palabra esdrújula",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «sábado» (SÁ-ba-do), la sílaba tónica es la antepenúltima (3.ª desde el final), por eso es",
+      "sentenceAfter": "según su acentuación.",
+      "options": ["esdrújula", "llana"],
+      "correctOption": "esdrújula"
+    },
+    "deducedRuleSummary": "¡Perfecto! Cuando la sílaba tónica es la antepenúltima (3.ª empezando por el final), la palabra es ESDRÚJULA.",
+    "socraticTree": [
+      {
+        "id": "ab-06-s1",
+        "question": "Cuenta desde el final en sá-ba-do: do (1.ª / última), ba (2.ª / penúltima), sá (3.ª / antepenúltima). ¿Dónde suena fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la 3.ª desde el final (antepenúltima): «sá»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la 2.ª desde el final (penúltima): «ba»",
+            "isCorrect": false,
+            "gentleHint": "No decimos «sa-BA-do», sino «SÁ-ba-do»."
+          }
+        ]
+      },
+      {
+        "id": "ab-06-s2",
+        "question": "¿Cómo se clasifican las palabras con la sílaba tónica en la antepenúltima posición?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Esdrújulas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Llanas",
+            "isCorrect": false,
+            "gentleHint": "Las llanas van en la 2.ª desde el final; en la 3.ª son esdrújulas."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como «teléfono» (te-LÉ-fo-no) lleva la fuerza en la antepenúltima sílaba, es una palabra",
+      "sentenceAfter": "siempre.",
+      "options": ["esdrújula", "aguda"],
+      "correctOption": "esdrújula"
+    }
+  },
+  {
+    "id": "ab-07",
+    "moduleId": "acentuacion-base",
+    "targetWord": "mesa (reconocer llana)",
+    "errorPattern": "Bloque 2 · Distinguir agudas, llanas y esdrújulas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "De estas dos opciones, la palabra LLANA (fuerza en la penúltima sílaba) es",
+      "sentenceAfter": "al pronunciarla.",
+      "options": ["«mesa» (ME-sa)", "«reloj» (re-LOJ)"],
+      "correctOption": "«mesa» (ME-sa)"
+    },
+    "deducedRuleSummary": "¡Buen oído! «ME-sa» tiene la fuerza en la penúltima sílaba (llana), mientras que «re-LOJ» la tiene en la última (aguda).",
+    "socraticTree": [
+      {
+        "id": "ab-07-s1",
+        "question": "Fíjate en «re-LOJ». ¿Dónde cae el golpe de voz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la última sílaba («loj»), así que «reloj» es aguda",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la penúltima sílaba («re»)",
+            "isCorrect": false,
+            "gentleHint": "No decimos «RE-loj», sino «re-LOJ»."
+          }
+        ]
+      },
+      {
+        "id": "ab-07-s2",
+        "question": "Si «reloj» es aguda, ¿cuál de las dos lleva la fuerza en la penúltima sílaba (llana)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«mesa» (ME-sa)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«reloj» (re-LOJ)",
+            "isCorrect": false,
+            "gentleHint": "En «ME-sa», «sa» es la última y «ME» es la penúltima: ¡es llana!"
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "De estas dos opciones, la palabra AGUDA (fuerza en la última sílaba) es",
+      "sentenceAfter": "al pronunciarla.",
+      "options": ["«balón» (ba-LÓN)", "«libro» (LI-bro)"],
+      "correctOption": "«balón» (ba-LÓN)"
+    }
+  },
+  {
+    "id": "ab-08",
+    "moduleId": "acentuacion-base",
     "targetWord": "compás",
-    "errorPattern": "Aguda terminada en -s",
+    "errorPattern": "Bloque 3 · Regla de agudas (con tilde)",
     "prompt": {
       "type": "choice-gap",
       "sentenceBefore": "Usa el",
@@ -11,47 +424,47 @@
       "options": ["compás", "compas"],
       "correctOption": "compás"
     },
-    "deducedRuleSummary": "¡Exacto! «Com-pás» tiene la fuerza en la última sílaba (es aguda) y termina en «s», por eso lleva tilde.",
+    "deducedRuleSummary": "¡Ahora ya deduces la regla! Las palabras AGUDAS llevan tilde cuando terminan en vocal, «n» o «s», como «compás».",
     "socraticTree": [
       {
-        "id": "ab-01-s1",
-        "question": "Pronuncia la palabra en dos golpes: com-pas. ¿Cuál es la sílaba fuerte (tónica)?",
+        "id": "ab-08-s1",
+        "question": "Primero clasificamos «com-pas». ¿Cuál es su sílaba tónica?",
         "options": [
           {
             "id": "a",
-            "text": "La última sílaba: «pas»",
+            "text": "La última («pas»): es una palabra aguda",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "La primera sílaba: «com»",
+            "text": "La primera («com»): es una palabra llana",
             "isCorrect": false,
-            "gentleHint": "No decimos «COM-pas», sino «com-PAS». El golpe de voz está al final."
+            "gentleHint": "Di la palabra en voz alta: «com-PAS». La fuerza está al final."
           }
         ]
       },
       {
-        "id": "ab-01-s2",
-        "question": "Si la sílaba fuerte es la última, es una palabra aguda. ¿En qué letra termina?",
+        "id": "ab-08-s2",
+        "question": "Regla de las agudas: llevan tilde solo si terminan en vocal, «n» o «s». ¿En qué letra acaba «compas»?",
         "options": [
           {
             "id": "a",
-            "text": "En «s»",
+            "text": "Termina en «s»",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "En «l»",
+            "text": "Termina en «r»",
             "isCorrect": false,
-            "gentleHint": "Mira la última letra de la palabra: es una «s»."
+            "gentleHint": "Mira la última letra de «compas»: es una «s»."
           }
         ]
       },
       {
-        "id": "ab-01-s3",
-        "question": "Las palabras agudas acabadas en vocal, «n» o «s» llevan tilde. ¿Cómo se escribe?",
+        "id": "ab-08-s3",
+        "question": "Como es aguda y acaba en «s», ¿cómo debe escribirse?",
         "options": [
           {
             "id": "a",
@@ -63,7 +476,7 @@
             "id": "b",
             "text": "compas, sin tilde",
             "isCorrect": false,
-            "gentleHint": "Al ser aguda terminada en «s», necesita la tilde en la última sílaba."
+            "gentleHint": "Al ser aguda acabada en «s», lleva tilde obligatoria."
           }
         ]
       }
@@ -86,612 +499,10 @@
     }
   },
   {
-    "id": "ab-02",
-    "moduleId": "acentuacion-base",
-    "targetWord": "árbol",
-    "errorPattern": "Llana terminada en consonante distinta de n/s",
-    "prompt": {
-      "type": "click-error",
-      "errorWord": "arbol",
-      "correctWord": "árbol",
-      "tokens": [
-        { "text": "Descansamos" },
-        { "text": "bajo" },
-        { "text": "la" },
-        { "text": "sombra" },
-        { "text": "de" },
-        { "text": "un" },
-        { "text": "arbol", "isErrorTarget": true, "correction": "árbol" },
-        { "text": "centenario", "suffix": "." }
-      ]
-    },
-    "deducedRuleSummary": "¡Muy bien! «Ár-bol» es llana (la sílaba fuerte es la penúltima) y termina en «l» (ni vocal, ni n, ni s), así que lleva tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-02-s1",
-        "question": "Divide la palabra en dos sílabas: ar-bol. ¿Cuál suena más fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "La penúltima sílaba: «ar»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "La última sílaba: «bol»",
-            "isCorrect": false,
-            "gentleHint": "Di la palabra en voz alta: no es «ar-BOL», sino «AR-bol»."
-          }
-        ]
-      },
-      {
-        "id": "ab-02-s2",
-        "question": "Si la sílaba fuerte es la penúltima, es una palabra llana. ¿Termina en vocal, «n» o «s»?",
-        "options": [
-          {
-            "id": "a",
-            "text": "No, termina en «l»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Sí, termina en vocal",
-            "isCorrect": false,
-            "gentleHint": "Fíjate en la última letra: termina en la consonante «l»."
-          }
-        ]
-      },
-      {
-        "id": "ab-02-s3",
-        "question": "Las palabras llanas llevan tilde cuando NO acaban en vocal, «n» ni «s». Entonces, ¿cómo se escribe?",
-        "options": [
-          {
-            "id": "a",
-            "text": "árbol, con tilde en la «a»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "arbol, sin tilde",
-            "isCorrect": false,
-            "gentleHint": "Como termina en «l», cumple la condición para llevar tilde."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Plantamos un",
-      "sentenceAfter": "frutal en el jardín del colegio por el Día del Medio Ambiente.",
-      "options": ["árbol", "arbol"],
-      "correctOption": "árbol"
-    }
-  },
-  {
-    "id": "ab-03",
-    "moduleId": "acentuacion-base",
-    "targetWord": "brújula",
-    "errorPattern": "Esdrújula",
-    "prompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "La aguja de la",
-      "sentenceAfter": "señala siempre hacia el norte magnético.",
-      "options": ["brújula", "brujula"],
-      "correctOption": "brújula"
-    },
-    "deducedRuleSummary": "¡Genial! «Brú-ju-la» lleva la fuerza en la antepenúltima sílaba, así que es esdrújula y todas las esdrújulas llevan tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-03-s1",
-        "question": "Separa la palabra en sílabas: bru-ju-la. ¿Cuál es la sílaba fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "La antepenúltima: «bru» (BRU-ju-la)",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "La penúltima: «ju» (bru-JU-la)",
-            "isCorrect": false,
-            "gentleHint": "Pronúnciala despacito: la fuerza está al principio, en «BRU»."
-          }
-        ]
-      },
-      {
-        "id": "ab-03-s2",
-        "question": "Si la sílaba fuerte está en tercer lugar contando desde el final, ¿qué tipo de palabra es?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Esdrújula",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Llana",
-            "isCorrect": false,
-            "gentleHint": "Las llanas tienen la fuerza en la penúltima (2.ª desde el final). Aquí está en la 3.ª."
-          }
-        ]
-      },
-      {
-        "id": "ab-03-s3",
-        "question": "Todas las palabras esdrújulas llevan tilde sin excepción. ¿Cómo debe escribirse?",
-        "options": [
-          {
-            "id": "a",
-            "text": "brújula",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "brujula",
-            "isCorrect": false,
-            "gentleHint": "No olvides la tilde en la sílaba «brú»."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "click-error",
-      "errorWord": "brujula",
-      "correctWord": "brújula",
-      "tokens": [
-        { "text": "Orientamos" },
-        { "text": "el" },
-        { "text": "mapa" },
-        { "text": "de" },
-        { "text": "la" },
-        { "text": "ruta" },
-        { "text": "con" },
-        { "text": "una" },
-        { "text": "brujula", "isErrorTarget": true, "correction": "brújula" },
-        { "text": "de" },
-        { "text": "bolsillo", "suffix": "." }
-      ]
-    }
-  },
-  {
-    "id": "ab-04",
-    "moduleId": "acentuacion-base",
-    "targetWord": "dígamelo",
-    "errorPattern": "Sobreesdrújula",
-    "prompt": {
-      "type": "click-error",
-      "errorWord": "digamelo",
-      "correctWord": "dígamelo",
-      "tokens": [
-        { "text": "Por" },
-        { "text": "favor," },
-        { "text": "digamelo", "isErrorTarget": true, "correction": "dígamelo" },
-        { "text": "despacio" },
-        { "text": "para" },
-        { "text": "que" },
-        { "text": "pueda" },
-        { "text": "anotar" },
-        { "text": "el" },
-        { "text": "teléfono", "suffix": "." }
-      ]
-    },
-    "deducedRuleSummary": "¡Brillante! «Dí-ga-me-lo» tiene la sílaba tónica antes de la antepenúltima: es sobreesdrújula y siempre lleva tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-04-s1",
-        "question": "Cuenta las sílabas de di-ga-me-lo desde el final: lo (1.ª), me (2.ª), ga (3.ª), di (4.ª). ¿Dónde está el golpe de voz?",
-        "options": [
-          {
-            "id": "a",
-            "text": "En la 4.ª sílaba desde el final: «di»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "En la 2.ª sílaba desde el final: «me»",
-            "isCorrect": false,
-            "gentleHint": "Escucha cómo la dices: «DI-ga-me-lo». La fuerza cae justo al empezar."
-          }
-        ]
-      },
-      {
-        "id": "ab-04-s2",
-        "question": "¿Cómo se llaman las palabras cuya sílaba fuerte va antes de la antepenúltima (4.ª o más desde el final)?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Sobreesdrújulas",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Agudas",
-            "isCorrect": false,
-            "gentleHint": "Las agudas llevan la fuerza en la última sílaba; esta la lleva mucho más atrás."
-          }
-        ]
-      },
-      {
-        "id": "ab-04-s3",
-        "question": "Igual que las esdrújulas, las sobreesdrújulas llevan tilde siempre. ¿Cuál es la forma correcta?",
-        "options": [
-          {
-            "id": "a",
-            "text": "dígamelo",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "digamelo",
-            "isCorrect": false,
-            "gentleHint": "Lleva tilde obligatoria en la «i» de «dí»."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Si sabes la solución del acertijo,",
-      "sentenceAfter": "al oído antes de que acabe la clase.",
-      "options": ["dígamelo", "digamelo"],
-      "correctOption": "dígamelo"
-    }
-  },
-  {
-    "id": "ab-05",
-    "moduleId": "acentuacion-base",
-    "targetWord": "examen",
-    "errorPattern": "Llana terminada en -n (sin tilde)",
-    "prompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Repasamos los mapas antes del",
-      "sentenceAfter": "de Ciencias Sociales del viernes.",
-      "options": ["examen", "exámen"],
-      "correctOption": "examen"
-    },
-    "deducedRuleSummary": "¡Buen ojo! «E-xa-men» es llana y termina en «n», así que NO lleva tilde (su plural «exámenes» sí lleva porque se vuelve esdrújula).",
-    "socraticTree": [
-      {
-        "id": "ab-05-s1",
-        "question": "Divide la palabra en sílabas: e-xa-men. ¿Cuál es la sílaba fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "La penúltima: «xa» (palabra llana)",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "La última: «men» (palabra aguda)",
-            "isCorrect": false,
-            "gentleHint": "No decimos «e-xa-MEN», decimos «e-XA-men»."
-          }
-        ]
-      },
-      {
-        "id": "ab-05-s2",
-        "question": "Sabiendo que es una palabra llana, fíjate en su última letra: termina en «n». ¿Cuándo llevan tilde las llanas?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Solo cuando NO terminan en vocal, «n» ni «s»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Siempre que terminan en «n» o «s»",
-            "isCorrect": false,
-            "gentleHint": "Esa es la regla de las agudas. Las llanas funcionan justo al revés."
-          }
-        ]
-      },
-      {
-        "id": "ab-05-s3",
-        "question": "Por tanto, como es llana y termina en «n», ¿lleva tilde en singular?",
-        "options": [
-          {
-            "id": "a",
-            "text": "No lleva tilde: examen",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Sí lleva tilde: exámen",
-            "isCorrect": false,
-            "gentleHint": "Recuerda: «exámenes» lleva tilde porque es esdrújula, pero «examen» es llana acabada en «n» y no lleva."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "click-error",
-      "errorWord": "exámen",
-      "correctWord": "examen",
-      "tokens": [
-        { "text": "Entregamos" },
-        { "text": "el" },
-        { "text": "exámen", "isErrorTarget": true, "correction": "examen" },
-        { "text": "de" },
-        { "text": "Lengua" },
-        { "text": "con" },
-        { "text": "buena" },
-        { "text": "letra", "suffix": "." }
-      ]
-    }
-  },
-  {
-    "id": "ab-06",
-    "moduleId": "acentuacion-base",
-    "targetWord": "carácter",
-    "errorPattern": "Llana terminada en -r",
-    "prompt": {
-      "type": "click-error",
-      "errorWord": "caracter",
-      "correctWord": "carácter",
-      "tokens": [
-        { "text": "Nuestra" },
-        { "text": "perra" },
-        { "text": "tiene" },
-        { "text": "un" },
-        { "text": "caracter", "isErrorTarget": true, "correction": "carácter" },
-        { "text": "muy" },
-        { "text": "alegre" },
-        { "text": "y" },
-        { "text": "juguetón", "suffix": "." }
-      ]
-    },
-    "deducedRuleSummary": "¡Estupendo! «Ca-rác-ter» es llana (la fuerza recae en «rac») y acaba en «r» (distinta de vocal, n o s), por eso lleva tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-06-s1",
-        "question": "Separa la palabra en sílabas: ca-rac-ter. ¿Dónde suena más fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "En la penúltima sílaba: «rac» (palabra llana)",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "En la última sílaba: «ter» (palabra aguda)",
-            "isCorrect": false,
-            "gentleHint": "Pronúnciala despacio: decimos «ca-RAC-ter», con la fuerza en medio."
-          }
-        ]
-      },
-      {
-        "id": "ab-06-s2",
-        "question": "Es llana y termina en la letra «r». ¿Termina en vocal, «n» o «s»?",
-        "options": [
-          {
-            "id": "a",
-            "text": "No, termina en «r»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Sí, termina en «s»",
-            "isCorrect": false,
-            "gentleHint": "Observa el final en singular: termina en «r»."
-          }
-        ]
-      },
-      {
-        "id": "ab-06-s3",
-        "question": "Como es una palabra llana que NO acaba en vocal, «n» ni «s», ¿cómo se escribe?",
-        "options": [
-          {
-            "id": "a",
-            "text": "carácter, con tilde en la segunda «a»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "caracter, sin tilde",
-            "isCorrect": false,
-            "gentleHint": "Al terminar en «r», la regla de las llanas exige poner tilde."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "En el cuento, el protagonista demostró tener un",
-      "sentenceAfter": "generoso y valiente.",
-      "options": ["carácter", "caracter"],
-      "correctOption": "carácter"
-    }
-  },
-  {
-    "id": "ab-07",
-    "moduleId": "acentuacion-base",
-    "targetWord": "relámpago",
-    "errorPattern": "Esdrújula",
-    "prompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Un brillante",
-      "sentenceAfter": "iluminó el cielo justo antes de escucharse el trueno.",
-      "options": ["relámpago", "relampago"],
-      "correctOption": "relámpago"
-    },
-    "deducedRuleSummary": "¡Perfecto! «Re-lám-pa-go» tiene el golpe de voz en la antepenúltima sílaba: es esdrújula y siempre lleva tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-07-s1",
-        "question": "Separa la palabra en cuatro sílabas: re-lam-pa-go. ¿Cuál es la sílaba fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "La antepenúltima: «lam» (re-LAM-pa-go)",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "La penúltima: «pa» (re-lam-PA-go)",
-            "isCorrect": false,
-            "gentleHint": "Pruébalo en voz alta: la fuerza está en «LAM»."
-          }
-        ]
-      },
-      {
-        "id": "ab-07-s2",
-        "question": "Al ser la antepenúltima sílaba la más fuerte, es una palabra...",
-        "options": [
-          {
-            "id": "a",
-            "text": "Esdrújula",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Llana acabada en vocal",
-            "isCorrect": false,
-            "gentleHint": "Cuenta desde el final: go (1.ª), pa (2.ª), lam (3.ª). La 3.ª desde el final es esdrújula."
-          }
-        ]
-      },
-      {
-        "id": "ab-07-s3",
-        "question": "Como todas las esdrújulas llevan tilde siempre, ¿cómo se escribe?",
-        "options": [
-          {
-            "id": "a",
-            "text": "relámpago",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "relampago",
-            "isCorrect": false,
-            "gentleHint": "Recuerda colocar la tilde en la sílaba tónica «lám»."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "click-error",
-      "errorWord": "relampago",
-      "correctWord": "relámpago",
-      "tokens": [
-        { "text": "Vimos" },
-        { "text": "un" },
-        { "text": "relampago", "isErrorTarget": true, "correction": "relámpago" },
-        { "text": "cruzando" },
-        { "text": "las" },
-        { "text": "nubes" },
-        { "text": "durante" },
-        { "text": "la" },
-        { "text": "tormenta", "suffix": "." }
-      ]
-    }
-  },
-  {
-    "id": "ab-08",
-    "moduleId": "acentuacion-base",
-    "targetWord": "explícamelo",
-    "errorPattern": "Sobreesdrújula",
-    "prompt": {
-      "type": "click-error",
-      "errorWord": "explicamelo",
-      "correctWord": "explícamelo",
-      "tokens": [
-        { "text": "No" },
-        { "text": "entiendo" },
-        { "text": "este" },
-        { "text": "problema," },
-        { "text": "explicamelo", "isErrorTarget": true, "correction": "explícamelo" },
-        { "text": "con" },
-        { "text": "un" },
-        { "text": "dibujo", "suffix": "." }
-      ]
-    },
-    "deducedRuleSummary": "¡Excelente! «Ex-plí-ca-me-lo» lleva el golpe de voz en la cuarta sílaba empezando por el final: es sobreesdrújula y siempre lleva tilde.",
-    "socraticTree": [
-      {
-        "id": "ab-08-s1",
-        "question": "Cuenta las sílabas desde el final en ex-pli-ca-me-lo: lo (1.ª), me (2.ª), ca (3.ª), pli (4.ª). ¿Cuál suena más fuerte?",
-        "options": [
-          {
-            "id": "a",
-            "text": "La 4.ª desde el final: «pli»",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "La 3.ª desde el final: «ca»",
-            "isCorrect": false,
-            "gentleHint": "Escucha dónde cargas la voz: «ex-PLI-ca-me-lo»."
-          }
-        ]
-      },
-      {
-        "id": "ab-08-s2",
-        "question": "Una palabra con la sílaba fuerte antes de la antepenúltima es sobreesdrújula. ¿Cuándo llevan tilde las sobreesdrújulas?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Siempre, en todos los casos",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "Solo si no terminan en vocal",
-            "isCorrect": false,
-            "gentleHint": "Las esdrújulas y sobreesdrújulas llevan tilde siempre, acaben en la letra que acaben."
-          }
-        ]
-      },
-      {
-        "id": "ab-08-s3",
-        "question": "Entonces, ¿cómo debe escribirse?",
-        "options": [
-          {
-            "id": "a",
-            "text": "explícamelo",
-            "isCorrect": true,
-            "gentleHint": ""
-          },
-          {
-            "id": "b",
-            "text": "explicamelo",
-            "isCorrect": false,
-            "gentleHint": "Coloca la tilde en la «i» de «plí»."
-          }
-        ]
-      }
-    ],
-    "reinforcementPrompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Si descubres cómo funciona el experimento,",
-      "sentenceAfter": "paso a paso en el laboratorio.",
-      "options": ["explícamelo", "explicamelo"],
-      "correctOption": "explícamelo"
-    }
-  },
-  {
     "id": "ab-09",
     "moduleId": "acentuacion-base",
     "targetWord": "reloj",
-    "errorPattern": "Aguda terminada en -j (sin tilde)",
+    "errorPattern": "Bloque 3 · Regla de agudas (sin tilde)",
     "prompt": {
       "type": "choice-gap",
       "sentenceBefore": "El",
@@ -699,47 +510,47 @@
       "options": ["reloj", "relój"],
       "correctOption": "reloj"
     },
-    "deducedRuleSummary": "¡Muy bien razonado! «Re-loj» es aguda (suena fuerte al final), pero termina en «j», no en vocal, «n» ni «s», así que NO lleva tilde.",
+    "deducedRuleSummary": "¡Muy bien razonado! «Re-loj» es aguda (sílaba fuerte al final), pero termina en «j» (ni vocal, ni n, ni s), así que NO lleva tilde.",
     "socraticTree": [
       {
         "id": "ab-09-s1",
-        "question": "Divide la palabra en dos sílabas: re-loj. ¿Cuál es la sílaba tónica?",
+        "question": "Clasifica primero «re-loj». ¿Qué sílaba suena más fuerte?",
         "options": [
           {
             "id": "a",
-            "text": "La última: «loj» (palabra aguda)",
+            "text": "La última («loj»): es aguda",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "La primera: «re» (palabra llana)",
+            "text": "La primera («re»): es llana",
             "isCorrect": false,
-            "gentleHint": "Decimos «re-LOJ», así que la fuerza está en la última sílaba."
+            "gentleHint": "Decimos «re-LOJ», con fuerza en la última sílaba."
           }
         ]
       },
       {
         "id": "ab-09-s2",
-        "question": "Sabiendo que es aguda, fíjate en su última letra: termina en «j». ¿Llevan tilde las agudas acabadas en «j»?",
+        "question": "Las agudas solo llevan tilde cuando acaban en vocal, «n» o «s». ¿En qué letra termina «reloj»?",
         "options": [
           {
             "id": "a",
-            "text": "No, las agudas solo llevan tilde si acaban en vocal, «n» o «s»",
+            "text": "Termina en «j», así que NO cumple la regla para llevar tilde",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "Sí, todas las agudas llevan tilde siempre",
+            "text": "Termina en vocal, «n» o «s»",
             "isCorrect": false,
-            "gentleHint": "Recuerda la regla: en las agudas solo se pone tilde si terminan en vocal, «n» o «s»."
+            "gentleHint": "La última letra es «j», que no es ni vocal, ni «n», ni «s»."
           }
         ]
       },
       {
         "id": "ab-09-s3",
-        "question": "Entonces, ¿cómo escribimos la palabra correcta?",
+        "question": "Entonces, ¿cómo se escribe correctamente?",
         "options": [
           {
             "id": "a",
@@ -751,7 +562,7 @@
             "id": "b",
             "text": "relój, con tilde",
             "isCorrect": false,
-            "gentleHint": "Al terminar en «j», no debe llevar tilde."
+            "gentleHint": "Al acabar en «j», las agudas no llevan tilde."
           }
         ]
       }
@@ -776,89 +587,259 @@
   {
     "id": "ab-10",
     "moduleId": "acentuacion-base",
-    "targetWord": "recuérdaselo",
-    "errorPattern": "Sobreesdrújula",
+    "targetWord": "árbol",
+    "errorPattern": "Bloque 3 · Regla de llanas (con tilde)",
     "prompt": {
-      "type": "choice-gap",
-      "sentenceBefore": "Si tu hermano olvida la cantimplora,",
-      "sentenceAfter": "antes de subir al autobús.",
-      "options": ["recuérdaselo", "recuerdaselo"],
-      "correctOption": "recuérdaselo"
+      "type": "click-error",
+      "errorWord": "arbol",
+      "correctWord": "árbol",
+      "tokens": [
+        { "text": "Descansamos" },
+        { "text": "bajo" },
+        { "text": "la" },
+        { "text": "sombra" },
+        { "text": "de" },
+        { "text": "un" },
+        { "text": "arbol", "isErrorTarget": true, "correction": "árbol" },
+        { "text": "centenario", "suffix": "." }
+      ]
     },
-    "deducedRuleSummary": "¡Fantástico! «Re-cuér-da-se-lo» es sobreesdrújula (4.ª sílaba desde el final) y siempre lleva tilde sobre la vocal abierta del diptongo («é»).",
+    "deducedRuleSummary": "¡Genial! «Ár-bol» es llana (penúltima sílaba fuerte) y NO acaba en vocal, «n» ni «s» (acaba en «l»), por eso lleva tilde.",
     "socraticTree": [
       {
         "id": "ab-10-s1",
-        "question": "Cuenta las sílabas desde el final en re-cuer-da-se-lo: lo (1.ª), se (2.ª), da (3.ª), cuer (4.ª). ¿Dónde está la fuerza?",
+        "question": "Separa en sílabas «ar-bol». ¿Dónde suena más fuerte?",
         "options": [
           {
             "id": "a",
-            "text": "En la 4.ª sílaba desde el final: «cuer»",
+            "text": "En la penúltima sílaba («ar»): es una palabra llana",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "En la última sílaba: «lo»",
+            "text": "En la última sílaba («bol»): es aguda",
             "isCorrect": false,
-            "gentleHint": "Di la palabra despacio: «re-CUER-da-se-lo»."
+            "gentleHint": "No decimos «ar-BOL», decimos «AR-bol»."
           }
         ]
       },
       {
         "id": "ab-10-s2",
-        "question": "Al ir antes de la antepenúltima sílaba, es sobreesdrújula, así que siempre lleva tilde. En «cuer» (diptongo u + e), ¿en qué vocal va la tilde?",
+        "question": "Regla de las llanas: llevan tilde cuando NO terminan en vocal, «n» ni «s». ¿En qué acaba «arbol»?",
         "options": [
           {
             "id": "a",
-            "text": "Sobre la vocal abierta «e»",
+            "text": "En «l» (ni vocal, ni «n», ni «s»)",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "Sobre la vocal cerrada «u»",
+            "text": "En vocal",
             "isCorrect": false,
-            "gentleHint": "En un diptongo, la tilde siempre recae sobre la vocal abierta (a, e, o)."
+            "gentleHint": "Observa la última letra: termina en la consonante «l»."
           }
         ]
       },
       {
         "id": "ab-10-s3",
-        "question": "Por lo tanto, ¿cómo se escribe correctamente?",
+        "question": "Entonces, ¿cómo debe escribirse?",
         "options": [
           {
             "id": "a",
-            "text": "recuérdaselo",
+            "text": "árbol, con tilde en la «a»",
             "isCorrect": true,
             "gentleHint": ""
           },
           {
             "id": "b",
-            "text": "recuerdaselo",
+            "text": "arbol, sin tilde",
             "isCorrect": false,
-            "gentleHint": "Como sobreesdrújula, necesita tilde obligatoria en «cuér»."
+            "gentleHint": "Las llanas que terminan en «l» siempre llevan tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Plantamos un",
+      "sentenceAfter": "frutal en el jardín del colegio.",
+      "options": ["árbol", "arbol"],
+      "correctOption": "árbol"
+    }
+  },
+  {
+    "id": "ab-11",
+    "moduleId": "acentuacion-base",
+    "targetWord": "examen",
+    "errorPattern": "Bloque 3 · Regla de llanas (sin tilde)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Repasamos los mapas antes del",
+      "sentenceAfter": "de Ciencias Sociales del viernes.",
+      "options": ["examen", "exámen"],
+      "correctOption": "examen"
+    },
+    "deducedRuleSummary": "¡Buen ojo! «E-xa-men» es llana y termina en «n», así que NO lleva tilde (las llanas solo llevan tilde si NO acaban en vocal, n o s).",
+    "socraticTree": [
+      {
+        "id": "ab-11-s1",
+        "question": "Separa la palabra en sílabas: e-xa-men. ¿Qué sílaba es la tónica?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima («xa»): es una palabra llana",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La última («men»): es aguda",
+            "isCorrect": false,
+            "gentleHint": "Decimos «e-XA-men», no «e-xa-MEN»."
+          }
+        ]
+      },
+      {
+        "id": "ab-11-s2",
+        "question": "Las llanas llevan tilde cuando NO terminan en vocal, «n» ni «s». ¿En qué letra termina «examen»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Termina en «n»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina en «l»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en la última letra en singular: termina en «n»."
+          }
+        ]
+      },
+      {
+        "id": "ab-11-s3",
+        "question": "Como es llana y termina en «n», ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No lleva tilde: examen",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí lleva tilde: exámen",
+            "isCorrect": false,
+            "gentleHint": "Al terminar en «n», las palabras llanas no llevan tilde."
           }
         ]
       }
     ],
     "reinforcementPrompt": {
       "type": "click-error",
-      "errorWord": "recuerdaselo",
-      "correctWord": "recuérdaselo",
+      "errorWord": "exámen",
+      "correctWord": "examen",
       "tokens": [
-        { "text": "Cuando" },
-        { "text": "veas" },
-        { "text": "a" },
-        { "text": "Lucía," },
-        { "text": "recuerdaselo", "isErrorTarget": true, "correction": "recuérdaselo" },
-        { "text": "para" },
-        { "text": "que" },
-        { "text": "traiga" },
-        { "text": "los" },
-        { "text": "pinceles", "suffix": "." }
+        { "text": "Entregamos" },
+        { "text": "el" },
+        { "text": "exámen", "isErrorTarget": true, "correction": "examen" },
+        { "text": "de" },
+        { "text": "Lengua" },
+        { "text": "con" },
+        { "text": "buena" },
+        { "text": "letra", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ab-12",
+    "moduleId": "acentuacion-base",
+    "targetWord": "brújula",
+    "errorPattern": "Bloque 3 · Regla de esdrújulas (siempre con tilde)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La aguja de la",
+      "sentenceAfter": "señala siempre hacia el norte magnético.",
+      "options": ["brújula", "brujula"],
+      "correctOption": "brújula"
+    },
+    "deducedRuleSummary": "¡Fantástico! «Brú-ju-la» es esdrújula (antepenúltima sílaba fuerte) y TODAS las palabras esdrújulas llevan tilde siempre.",
+    "socraticTree": [
+      {
+        "id": "ab-12-s1",
+        "question": "Separa en sílabas «bru-ju-la». ¿Qué posición ocupa su sílaba tónica desde el final?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La antepenúltima (3.ª desde el final): «bru» -> esdrújula",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La penúltima (2.ª desde el final): «ju» -> llana",
+            "isCorrect": false,
+            "gentleHint": "Pronúnciala despacito: la fuerza está en «BRU-ju-la»."
+          }
+        ]
+      },
+      {
+        "id": "ab-12-s2",
+        "question": "Regla de las esdrújulas: ¿cuándo llevan tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre, sin importar en qué letra terminen",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Solo cuando no terminan en vocal",
+            "isCorrect": false,
+            "gentleHint": "Las esdrújulas son las más fáciles: llevan tilde TODAS, siempre."
+          }
+        ]
+      },
+      {
+        "id": "ab-12-s3",
+        "question": "Entonces, ¿cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "brújula",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "brujula",
+            "isCorrect": false,
+            "gentleHint": "Todas las esdrújulas llevan tilde en su sílaba tónica («brú»)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "brujula",
+      "correctWord": "brújula",
+      "tokens": [
+        { "text": "Orientamos" },
+        { "text": "el" },
+        { "text": "mapa" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "ruta" },
+        { "text": "con" },
+        { "text": "una" },
+        { "text": "brujula", "isErrorTarget": true, "correction": "brújula" },
+        { "text": "de" },
+        { "text": "bolsillo", "suffix": "." }
       ]
     }
   }
 ]
-

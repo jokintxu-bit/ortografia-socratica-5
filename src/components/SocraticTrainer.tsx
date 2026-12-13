@@ -487,7 +487,7 @@ function ActiveTrainerSession({
             <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-100 px-3.5 py-1 text-xs font-extrabold text-sky-900">
               <HelpCircle className="h-3.5 w-3.5 text-sky-600" />
               {activePrompt.type === "choice-gap"
-                ? "Elige la palabra bien escrita"
+                ? "Elige la respuesta correcta"
                 : "Haz clic sobre la palabra mal escrita"}
             </span>
 

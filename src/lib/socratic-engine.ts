@@ -124,9 +124,9 @@ export function buildInitialSessionQueue(
   const orderedBase: ChallengeItem[] =
     uncompleted.length > 0 ? [...uncompleted, ...completed] : [...allChallenges];
 
-  // Take up to 8 base challenges per session (or all if <= 10; let's use all 10
-  // when starting fresh or 8 when replaying so every session feels brisk and complete)
-  const sessionBase = orderedBase.slice(0, 8);
+  // Keep full scaffolded progression when module has <= 12 challenges
+  const sessionLimit = allChallenges.length <= 12 ? allChallenges.length : 8;
+  const sessionBase = orderedBase.slice(0, sessionLimit);
 
   const tasks: ActiveSessionTask[] = sessionBase.map((challenge) => ({
     challenge,
