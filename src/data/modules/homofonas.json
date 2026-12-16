@@ -1,0 +1,873 @@
+[
+  {
+    "id": "ho-01",
+    "moduleId": "homofonas",
+    "targetWord": "a ver",
+    "errorPattern": "Homófonas: a ver (mirar/comprobar) / haber (verbo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Vamos",
+      "sentenceAfter": "qué experimento de física nos toca hacer hoy en el laboratorio.",
+      "options": ["haber", "a ver"],
+      "correctOption": "a ver"
+    },
+    "deducedRuleSummary": "¡Muy bien! «A ver» se escribe separado y con «v» porque combina la preposición «a» y el verbo «ver» (mirar, comprobar o sentir curiosidad).",
+    "socraticTree": [
+      {
+        "id": "ho-01-s1",
+        "question": "Piensa en el sentido de «Vamos ____ qué experimento nos toca». ¿Podemos sustituirlo por «vamos a mirar» o «vamos a comprobar»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, tiene relación con mirar o comprobar",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, indica existencia (como «puede haber nubes»)",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo: «Vamos a comprobar qué experimento nos toca» significa exactamente lo mismo."
+          }
+        ]
+      },
+      {
+        "id": "ho-01-s2",
+        "question": "Si viene del verbo «ver» (mirar), ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Junto y con «h» y «b»: «haber»",
+            "isCorrect": false,
+            "gentleHint": "«Haber» es el infinitivo de «hay/había»; para mirar usamos «a» + «ver»."
+          },
+          {
+            "id": "b",
+            "text": "Separado y con «v»: «a ver»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-01-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "haber",
+            "isCorrect": false,
+            "gentleHint": "Como significa «a mirar / a comprobar», va separado y con «v»."
+          },
+          {
+            "id": "b",
+            "text": "a ver",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Haber",
+      "correctWord": "A ver",
+      "tokens": [
+        { "text": "Haber", "isErrorTarget": true, "correction": "A ver" },
+        { "text": "si" },
+        { "text": "encontramos" },
+        { "text": "la" },
+        { "text": "constelación" },
+        { "text": "de" },
+        { "text": "Orión" },
+        { "text": "esta" },
+        { "text": "noche", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ho-02",
+    "moduleId": "homofonas",
+    "targetWord": "haber",
+    "errorPattern": "Homófonas: haber (verbo) / a ver (mirar)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "aver",
+      "correctWord": "haber",
+      "tokens": [
+        { "text": "Tiene" },
+        { "text": "que" },
+        { "text": "aver", "isErrorTarget": true, "correction": "haber" },
+        { "text": "una" },
+        { "text": "explicación" },
+        { "text": "lógica" },
+        { "text": "para" },
+        { "text": "ese" },
+        { "text": "truco" },
+        { "text": "de" },
+        { "text": "magia", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! «Haber» se escribe junto, con «h» y con «b», cuando significa «existir» («tiene que haber») o actúa como verbo auxiliar («debió de haber llovido»).",
+    "socraticTree": [
+      {
+        "id": "ho-02-s1",
+        "question": "Sustituye la palabra por «existir»: «Tiene que existir una explicación lógica». ¿Encaja el significado?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, significa «mirar con los ojos»",
+            "isCorrect": false,
+            "gentleHint": "Aquí no estamos mirando nada; decimos que debe existir una explicación."
+          },
+          {
+            "id": "b",
+            "text": "Sí, significa «existir»: es el verbo «haber»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-02-s2",
+        "question": "¿Cómo se escribe el verbo «haber»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Junto, con «h» inicial y con «b»: «haber»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Junto, sin «h» y con «v»: «aver»",
+            "isCorrect": false,
+            "gentleHint": "¡Ojo! La palabra «aver» junta no existe en español: o es «haber» (verbo) o es «a ver» (separado)."
+          }
+        ]
+      },
+      {
+        "id": "ho-02-s3",
+        "question": "Por tanto, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "haber",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "a ver",
+            "isCorrect": false,
+            "gentleHint": "Como equivale a «existir», es el verbo «haber»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Según el parte del tiempo, mañana puede",
+      "sentenceAfter": "nieve en las cumbres altas.",
+      "options": ["haber", "a ver"],
+      "correctOption": "haber"
+    }
+  },
+  {
+    "id": "ho-03",
+    "moduleId": "homofonas",
+    "targetWord": "hecho",
+    "errorPattern": "Homófonas: hecho (de hacer) / echo (de echar)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Entre toda la clase hemos",
+      "sentenceAfter": "un cartel precioso para la feria del libro.",
+      "options": ["hecho", "echo"],
+      "correctOption": "hecho"
+    },
+    "deducedRuleSummary": "¡Genial! «Hecho» lleva «h» porque viene del verbo «hacer» (realizar, fabricar o crear algo).",
+    "socraticTree": [
+      {
+        "id": "ho-03-s1",
+        "question": "Fíjate en la acción: «hemos ____ un cartel precioso». ¿De qué verbo viene?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «echar» (lanzar o tirar algo)",
+            "isCorrect": false,
+            "gentleHint": "No hemos tirado un cartel, lo hemos fabricado y dibujado."
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «hacer» (fabricar o realizar)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-03-s2",
+        "question": "Como «hacer» lleva «h», ¿cómo se escribe su participio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «h»: «hecho»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin «h»: «echo»",
+            "isCorrect": false,
+            "gentleHint": "Recuerda el truco: «echar» echa la «h» fuera, pero «hacer» siempre la conserva."
+          }
+        ]
+      },
+      {
+        "id": "ho-03-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "echo",
+            "isCorrect": false,
+            "gentleHint": "Como viene del verbo «hacer», conserva la «h»."
+          },
+          {
+            "id": "b",
+            "text": "hecho",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "echo",
+      "correctWord": "hecho",
+      "tokens": [
+        { "text": "¿Ya" },
+        { "text": "has" },
+        { "text": "echo", "isErrorTarget": true, "correction": "hecho" },
+        { "text": "el" },
+        { "text": "resumen" },
+        { "text": "del" },
+        { "text": "capítulo" },
+        { "text": "de" },
+        { "text": "historia", "suffix": "?" }
+      ]
+    }
+  },
+  {
+    "id": "ho-04",
+    "moduleId": "homofonas",
+    "targetWord": "echo",
+    "errorPattern": "Homófonas: echo (de echar) / hecho (de hacer)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "hecho",
+      "correctWord": "echo",
+      "tokens": [
+        { "text": "Siempre" },
+        { "text": "hecho", "isErrorTarget": true, "correction": "echo" },
+        { "text": "los" },
+        { "text": "envases" },
+        { "text": "de" },
+        { "text": "plástico" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "contenedor" },
+        { "text": "amarillo", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Echo» sin «h» pertenece al verbo «echar» (depositar, arrojar, verter o echar de menos). Truco: «echar» siempre echa la «h».",
+    "socraticTree": [
+      {
+        "id": "ho-04-s1",
+        "question": "En «Siempre ____ los envases en el contenedor amarillo», ¿qué verbo estamos usando?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El verbo «echar» (depositar o arrojar)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El verbo «hacer» (fabricar)",
+            "isCorrect": false,
+            "gentleHint": "No fabricas envases en el contenedor; los depositas o arrojas ahí."
+          }
+        ]
+      },
+      {
+        "id": "ho-04-s2",
+        "question": "¿El verbo «echar» lleva «h» en alguna de sus formas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, en primera persona lleva «h»",
+            "isCorrect": false,
+            "gentleHint": "Ninguna forma de «echar» lleva «h»: echo, echas, echa, echamos..."
+          },
+          {
+            "id": "b",
+            "text": "No, «echar» se escribe siempre sin «h»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-04-s3",
+        "question": "Entonces, ¿cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "echo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "hecho",
+            "isCorrect": false,
+            "gentleHint": "Como viene del verbo «echar», se escribe sin «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuando viajo en verano",
+      "sentenceAfter": "mucho de menos a mis amigos del colegio.",
+      "options": ["hecho", "echo"],
+      "correctOption": "echo"
+    }
+  },
+  {
+    "id": "ho-05",
+    "moduleId": "homofonas",
+    "targetWord": "tuvo",
+    "errorPattern": "Homófonas: tuvo (verbo tener) / tubo (cilindro)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nuestra compañera",
+      "sentenceAfter": "una idea brillante para reciclar el papel del aula.",
+      "options": ["tubo", "tuvo"],
+      "correctOption": "tuvo"
+    },
+    "deducedRuleSummary": "¡Exacto! «Tuvo» con «v» es pasado del verbo «tener». «Tubo» con «b» es el sustantivo que nombra una pieza hueca y cilíndrica (como un tubo de ensayo).",
+    "socraticTree": [
+      {
+        "id": "ho-05-s1",
+        "question": "Mira la oración: «Nuestra compañera ____ una idea brillante». ¿Es un objeto cilíndrico o una acción en pasado?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es una acción en pasado del verbo «tener»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es un objeto hueco por donde pasa agua o pasta de dientes",
+            "isCorrect": false,
+            "gentleHint": "Está acompañado de «una idea brillante»: nuestra compañera tenía/tuvo esa idea."
+          }
+        ]
+      },
+      {
+        "id": "ho-05-s2",
+        "question": "Los pretéritos del verbo «tener» (tuve, tuviste, tuvo, tuvieron), ¿se escriben con «v» o con «b»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «b», como «tubo»",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: tuve, estuve y anduve se escriben siempre con «v»."
+          },
+          {
+            "id": "b",
+            "text": "Con «v»: «tuvo»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-05-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tubo",
+            "isCorrect": false,
+            "gentleHint": "«Tubo» con «b» es el objeto (tubo de ensayo); del verbo «tener» es con «v»."
+          },
+          {
+            "id": "b",
+            "text": "tuvo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "tuvo",
+      "correctWord": "tubo",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "laboratorio" },
+        { "text": "medimos" },
+        { "text": "el" },
+        { "text": "agua" },
+        { "text": "con" },
+        { "text": "un" },
+        { "text": "tuvo", "isErrorTarget": true, "correction": "tubo" },
+        { "text": "de" },
+        { "text": "ensayo", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ho-06",
+    "moduleId": "homofonas",
+    "targetWord": "valla",
+    "errorPattern": "Homófonas: valla (cerca/obstáculo) / vaya (verbo ir)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "vaya",
+      "correctWord": "valla",
+      "tokens": [
+        { "text": "La" },
+        { "text": "atleta" },
+        { "text": "saltó" },
+        { "text": "la" },
+        { "text": "vaya", "isErrorTarget": true, "correction": "valla" },
+        { "text": "con" },
+        { "text": "un" },
+        { "text": "impulso" },
+        { "text": "espectacular", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! «Valla» con «ll» es una cerca, cartelera o obstáculo de atletismo. «Vaya» con «y» es del verbo «ir» (o la exclamación «¡vaya sorpresa!»).",
+    "socraticTree": [
+      {
+        "id": "ho-06-s1",
+        "question": "Lee «La atleta saltó la ____». ¿De qué estamos hablando?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «ir»",
+            "isCorrect": false,
+            "gentleHint": "Lleva delante el artículo «la» y es algo que se puede saltar en una pista."
+          },
+          {
+            "id": "b",
+            "text": "De un obstáculo o cerca (sustantivo)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-06-s2",
+        "question": "¿Con qué letra se escribe el sustantivo que nombra una cerca u obstáculo: «ll» o «y»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ll»: «valla» (recuerda que las dos «l» parecen los palos de una valla)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «y»: «vaya»",
+            "isCorrect": false,
+            "gentleHint": "«Vaya» con «y» es del verbo «ir» («espero que vaya bien»). El obstáculo va con «ll»."
+          }
+        ]
+      },
+      {
+        "id": "ho-06-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "vaya",
+            "isCorrect": false,
+            "gentleHint": "El obstáculo de atletismo se escribe con «ll»."
+          },
+          {
+            "id": "b",
+            "text": "valla",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Espero que todo te",
+      "sentenceAfter": "muy bien en el recital de música.",
+      "options": ["valla", "vaya"],
+      "correctOption": "vaya"
+    }
+  },
+  {
+    "id": "ho-07",
+    "moduleId": "homofonas",
+    "targetWord": "hay",
+    "errorPattern": "Homófonas: hay (haber) / ahí (lugar) / ¡ay! (exclamación)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el jardín botánico",
+      "sentenceAfter": "árboles traídos de los cinco continentes.",
+      "options": ["ahí", "hay"],
+      "correctOption": "hay"
+    },
+    "deducedRuleSummary": "¡Muy bien! «Hay» (con «h» y «y») es del verbo «haber» (indica que existe algo). «Ahí» señala un lugar y «¡ay!» expresa dolor o sorpresa.",
+    "socraticTree": [
+      {
+        "id": "ho-07-s1",
+        "question": "Comprueba si puedes cambiar la palabra por «había»: «En el jardín botánico había árboles...». ¿Funciona?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, indica que existen árboles: es del verbo «haber»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, señala con el dedo un lugar concreto (como «allí»)",
+            "isCorrect": false,
+            "gentleHint": "El lugar ya está dicho al principio («En el jardín botánico»); aquí falta el verbo que indica existencia."
+          }
+        ]
+      },
+      {
+        "id": "ho-07-s2",
+        "question": "¿Cómo se escribe la forma del verbo «haber»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ahí» (con «h» en medio y tilde)",
+            "isCorrect": false,
+            "gentleHint": "«Ahí» es un adverbio de lugar (como «aquí» y «allí»)."
+          },
+          {
+            "id": "b",
+            "text": "«hay» (con «h» al principio y «y» al final)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-07-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "hay",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "ahí",
+            "isCorrect": false,
+            "gentleHint": "Como viene del verbo «haber», se escribe «hay»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ahí",
+      "correctWord": "hay",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "ahí", "isErrorTarget": true, "correction": "hay" },
+        { "text": "veinticuatro" },
+        { "text": "alumnos" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "taller" },
+        { "text": "de" },
+        { "text": "robótica", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ho-08",
+    "moduleId": "homofonas",
+    "targetWord": "ahí",
+    "errorPattern": "Homófonas: ahí (lugar) / hay (haber)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "hay",
+      "correctWord": "ahí",
+      "tokens": [
+        { "text": "Deja" },
+        { "text": "la" },
+        { "text": "mochila" },
+        { "text": "hay", "isErrorTarget": true, "correction": "ahí" },
+        { "text": "encima" },
+        { "text": "del" },
+        { "text": "banco" },
+        { "text": "de" },
+        { "text": "madera", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! «Ahí» es un adverbio de lugar (como «aquí» y «allí»): lleva «h» intercalada y tilde en la «í» por el hiato.",
+    "socraticTree": [
+      {
+        "id": "ho-08-s1",
+        "question": "Prueba a cambiar la palabra por «allí» o «aquí»: «Deja la mochila allí encima del banco». ¿Tiene sentido?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, equivale a «había»",
+            "isCorrect": false,
+            "gentleHint": "«Deja la mochila había encima» no suena bien; estamos señalando un sitio."
+          },
+          {
+            "id": "b",
+            "text": "Sí, señala un lugar",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-08-s2",
+        "question": "Cuando señalamos un lugar, ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ahí» (con «h» intercalada y tilde en la «í»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«hay» (como el verbo haber)",
+            "isCorrect": false,
+            "gentleHint": "«Hay» solo se usa para el verbo «haber» (existir)."
+          }
+        ]
+      },
+      {
+        "id": "ho-08-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "hay",
+            "isCorrect": false,
+            "gentleHint": "Como indica un lugar, se escribe «ahí»."
+          },
+          {
+            "id": "b",
+            "text": "ahí",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Mira justo",
+      "sentenceAfter": "entre las ramas del roble: ¡hay una ardilla!",
+      "options": ["hay", "ahí"],
+      "correctOption": "ahí"
+    }
+  },
+  {
+    "id": "ho-09",
+    "moduleId": "homofonas",
+    "targetWord": "ola",
+    "errorPattern": "Homófonas: ola (del mar) / hola (saludo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Una",
+      "sentenceAfter": "gigante borró el castillo de arena que construimos en la playa.",
+      "options": ["hola", "ola"],
+      "correctOption": "ola"
+    },
+    "deducedRuleSummary": "¡Genial! «Ola» sin «h» es el movimiento del agua del mar. «Hola» con «h» es la interjección que usamos para saludar.",
+    "socraticTree": [
+      {
+        "id": "ho-09-s1",
+        "question": "Lee «Una ____ gigante borró el castillo de arena». ¿Se refiere a un saludo o al agua del mar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al agua del mar",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "A un saludo entre amigos",
+            "isCorrect": false,
+            "gentleHint": "Solo el agua del mar puede borrar un castillo de arena en la playa."
+          }
+        ]
+      },
+      {
+        "id": "ho-09-s2",
+        "question": "¿Cuál de las dos palabras lleva «h»: el saludo o la del mar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La del mar lleva «h»",
+            "isCorrect": false,
+            "gentleHint": "Al revés: el saludo «hola» lleva «h», mientras que la «ola» del mar no lleva «h»."
+          },
+          {
+            "id": "b",
+            "text": "El saludo «hola» lleva «h»; la «ola» del mar va sin «h»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-09-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ola",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "hola",
+            "isCorrect": false,
+            "gentleHint": "Como hablamos del agua del mar, va sin «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "«ola»",
+      "correctWord": "«hola»",
+      "tokens": [
+        { "text": "Al" },
+        { "text": "entrar" },
+        { "text": "en" },
+        { "text": "clase" },
+        { "text": "nos" },
+        { "text": "saludó" },
+        { "text": "diciendo" },
+        { "text": "«ola»", "isErrorTarget": true, "correction": "«hola»" },
+        { "text": "con" },
+        { "text": "una" },
+        { "text": "gran" },
+        { "text": "sonrisa", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ho-10",
+    "moduleId": "homofonas",
+    "targetWord": "habría",
+    "errorPattern": "Homófonas: habría (verbo haber) / abría (verbo abrir)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "abría",
+      "correctWord": "habría",
+      "tokens": [
+        { "text": "Si" },
+        { "text": "hubiéramos" },
+        { "text": "salido" },
+        { "text": "antes," },
+        { "text": "abría", "isErrorTarget": true, "correction": "habría" },
+        { "text": "dado" },
+        { "text": "tiempo" },
+        { "text": "a" },
+        { "text": "ver" },
+        { "text": "todo" },
+        { "text": "el" },
+        { "text": "museo", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! «Habría» lleva «h» cuando viene del verbo «haber» (acompañado de un participio como «habría dado» o indicando existencia). «Abría» sin «h» viene del verbo «abrir».",
+    "socraticTree": [
+      {
+        "id": "ho-10-s1",
+        "question": "Observa «____ dado tiempo». ¿Se refiere a abrir una puerta o acompaña a «dado» como verbo auxiliar?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Viene del verbo «abrir»",
+            "isCorrect": false,
+            "gentleHint": "Aquí nadie abre una puerta o ventana; acompaña al participio «dado»."
+          },
+          {
+            "id": "b",
+            "text": "Viene del verbo «haber» (forma verbal compuesta «habría dado»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ho-10-s2",
+        "question": "Como pertenece al verbo «haber», ¿debe llevar «h» inicial?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, todas las formas de «haber» llevan «h»: «habría»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, «habría» se escribe sin «h»",
+            "isCorrect": false,
+            "gentleHint": "Sin «h» («abría») significa «abrir una puerta o caja»."
+          }
+        ]
+      },
+      {
+        "id": "ho-10-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "abría",
+            "isCorrect": false,
+            "gentleHint": "Viene del verbo «haber», así que necesita «h» inicial."
+          },
+          {
+            "id": "b",
+            "text": "habría",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Todas las mañanas el conserje",
+      "sentenceAfter": "las ventanas del gimnasio para ventilarlo.",
+      "options": ["habría", "abría"],
+      "correctOption": "abría"
+    }
+  }
+]

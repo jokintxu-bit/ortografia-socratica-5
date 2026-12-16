@@ -14,6 +14,36 @@ export const POINTS_SOCRATIC = 6;
 export const POINTS_REINFORCEMENT_DIRECT = 12;
 export const POINTS_REINFORCEMENT_SOCRATIC = 4;
 
+/**
+ * Deterministically shuffles a list using a string seed (FNV-1a + Mulberry32 + Fisher-Yates).
+ * Keeps option order stable across re-renders of the same step while varying across sessions.
+ */
+export function shuffleWithSeed<T>(items: readonly T[], seed: string): T[] {
+  const result = [...items];
+  if (result.length <= 1) return result;
+
+  let hash = 2166136261;
+  for (let i = 0; i < seed.length; i++) {
+    hash ^= seed.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+
+  let state = hash >>> 0;
+  const nextRandom = () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRandom() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+
+  return result;
+}
+
 export function createInitialModuleProgress(): Record<SaberId, ModuleProgress> {
   return {
     "acentuacion-base": {

@@ -5,12 +5,12 @@ Entrenador ortográfico interactivo para **5.º de Educación Primaria (Tercer C
 - **Autoría y dirección pedagógica:** Jokin Bitorika · American School of Bilbao
 - **Transparencia IA:** Desarrollo técnico y estructuración curricular asistidos por Inteligencia Artificial (Gemini / Antigravity) bajo supervisión docente. En el aula funciona 100 % en local y de forma determinista.
 
-## Características del MVP (Fase 1)
+## Características principales
 
-- **Mapa de Saberes LOMLOE:** 4 módulos activos (*Acentuación desde Cero*, *Interrogativos y Exclamativos*, *Diptongos e Hiatos* y *Grafías Dudosas: B/V y G/J*) + 4 bloques previstos para la Fase 2 (*Próximamente*).
-- **Ciclo Socrático («¡Pensemos juntos!»):** Ante un error, evita el rojo agresivo y despliega un diálogo guiado de 3 micropasos con pistas suaves en tonos ámbar.
+- **Mapa de Saberes LOMLOE completo (8 módulos activos · 82 retos):** *Acentuación desde Cero* (12 retos), *Interrogativos y Exclamativos*, *Diptongos e Hiatos*, *Grafías Dudosas: B/V y G/J*, *Tilde Diacrítica*, *Uso de H e H Intercalada*, *Signos de Puntuación* y *Palabras Homófonas* (10 retos cada uno).
+- **Ciclo Socrático («¡Pensemos juntos!»):** Ante un error, evita el rojo agresivo y despliega un diálogo guiado de 2–3 micropasos con pistas suaves en tonos ámbar y orden de opciones aleatorizado por sesión.
 - **Repetición adaptativa:** Los retos resueltos con ayuda socrática regresan más adelante en la sesión con una oración diferente.
-- **Panel Docente (`/docente`):** Métricas de sesión guardadas en `localStorage` (aciertos directos, tras guía socrática, saberes a reforzar y palabras más falladas), estructurado para migrar a Firebase Auth + Firestore en Fase 2.
+- **Panel Docente (`/docente`):** Integración con **Firebase Auth (Google)** y **Cloud Firestore** para seguimiento multi-alumno y exportación CSV (con respaldo automático en `localStorage` en modo local).
 
 ## Desarrollo local
 

@@ -150,6 +150,9 @@ export function KnowledgeMap() {
   } = useAppSession();
 
   const activeModules = SABER_CATALOG.filter((m) => m.status === "active");
+  const comingSoonModules = SABER_CATALOG.filter(
+    (m) => m.status === "coming_soon"
+  );
   const totalPoints = Object.values(store.moduleProgress).reduce(
     (sum, mod) => sum + mod.masteryPoints,
     0
@@ -318,11 +321,11 @@ export function KnowledgeMap() {
                 ¡A jugar y deducir!
               </span>
               <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">
-                Bloques activos para entrenar
+                Mapa completo de saberes ({activeModules.length} módulos)
               </h2>
               <p className="mt-1 text-sm font-semibold text-slate-600">
-                Módulos piloto del Tercer Ciclo con retos interactivos y tutoría
-                socrática
+                Itinerario de 5.º de Primaria (Tercer Ciclo LOMLOE) con retos
+                interactivos y tutoría socrática
               </p>
             </div>
           </div>
@@ -438,28 +441,33 @@ export function KnowledgeMap() {
             })}
           </div>
         </div>
+        {comingSoonModules.length === 0 && (
+          <div className="mt-8">
+            <WaveDivider fillClassName="fill-white" />
+          </div>
+        )}
       </section>
 
-      {/* Band 3: Soft Mint Catalog Band with Wavy Borders */}
-      <section className="flex-1 bg-[#EAF8F2]">
-        <WaveDivider fillClassName="fill-[#fffdf7]" flip />
+      {/* Band 3: Soft Mint Catalog Band with Wavy Borders (only when upcoming modules exist) */}
+      {comingSoonModules.length > 0 && (
+        <section className="flex-1 bg-[#EAF8F2]">
+          <WaveDivider fillClassName="fill-[#fffdf7]" flip />
 
-        <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
-          <div className="mb-6">
-            <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-teal-800 shadow-2xs">
-              Currículo completo
-            </span>
-            <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900">
-              Próximos saberes · Tercer Ciclo LOMLOE
-            </h2>
-            <p className="mt-1 text-sm font-semibold text-slate-600">
-              Bloques previstos para la Fase 2 del itinerario de 5.º de Primaria
-            </p>
-          </div>
+          <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
+            <div className="mb-6">
+              <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-teal-800 shadow-2xs">
+                Currículo completo
+              </span>
+              <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900">
+                Próximos saberes · Tercer Ciclo LOMLOE
+              </h2>
+              <p className="mt-1 text-sm font-semibold text-slate-600">
+                Bloques previstos para el itinerario de 5.º de Primaria
+              </p>
+            </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {SABER_CATALOG.filter((m) => m.status === "coming_soon").map(
-              (mod) => {
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {comingSoonModules.map((mod) => {
                 const Icon = ICON_MAP[mod.icon];
                 const tone = COMING_SOON_STYLES[mod.accentColor];
                 return (
@@ -498,13 +506,13 @@ export function KnowledgeMap() {
                     </div>
                   </article>
                 );
-              }
-            )}
+              })}
+            </div>
           </div>
-        </div>
 
-        <WaveDivider fillClassName="fill-white" />
-      </section>
+          <WaveDivider fillClassName="fill-white" />
+        </section>
+      )}
     </main>
   );
 }

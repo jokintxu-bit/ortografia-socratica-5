@@ -1,0 +1,874 @@
+[
+  {
+    "id": "pu-01",
+    "moduleId": "puntuacion",
+    "targetWord": "manzanas,",
+    "errorPattern": "Coma para separar elementos de una enumeración",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el mercado compramos",
+      "sentenceAfter": "peras, plátanos y fresas para la macedonia.",
+      "options": ["manzanas:", "manzanas,"],
+      "correctOption": "manzanas,"
+    },
+    "deducedRuleSummary": "¡Muy bien! Usamos la coma (,) para separar los elementos de una enumeración, salvo antes del último si lleva «y», «e», «o» o «ni».",
+    "socraticTree": [
+      {
+        "id": "pu-01-s1",
+        "question": "Lee la frase: «compramos manzanas ____ peras, plátanos y fresas». ¿Qué estamos haciendo con las frutas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Estamos enumerando varios elementos en una lista",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Estamos citando las palabras exactas de alguien",
+            "isCorrect": false,
+            "gentleHint": "Fíjate que «manzanas», «peras», «plátanos» y «fresas» forman una serie de elementos seguidos."
+          }
+        ]
+      },
+      {
+        "id": "pu-01-s2",
+        "question": "¿Qué signo separa los elementos sencillos dentro de una enumeración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Los dos puntos (:)",
+            "isCorrect": false,
+            "gentleHint": "Los dos puntos anuncian una lista antes de empezar, pero para separar cada fruta usamos una pausa breve."
+          },
+          {
+            "id": "b",
+            "text": "La coma (,)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-01-s3",
+        "question": "Entonces, ¿cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "manzanas:",
+            "isCorrect": false,
+            "gentleHint": "Entre el primer elemento de la lista y el segundo va una coma."
+          },
+          {
+            "id": "b",
+            "text": "manzanas,",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "lápices:",
+      "correctWord": "lápices,",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "estuche" },
+        { "text": "llevo" },
+        { "text": "lápices:", "isErrorTarget": true, "correction": "lápices," },
+        { "text": "goma," },
+        { "text": "regla" },
+        { "text": "y" },
+        { "text": "sacapuntas", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "pu-02",
+    "moduleId": "puntuacion",
+    "targetWord": "cuadernos (sin coma ante «y»)",
+    "errorPattern": "Evitar coma innecesaria antes de «y» en enumeración simple",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "cuadernos,",
+      "correctWord": "cuadernos",
+      "tokens": [
+        { "text": "Metí" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "mochila" },
+        { "text": "libros," },
+        { "text": "cuadernos,", "isErrorTarget": true, "correction": "cuadernos" },
+        { "text": "y" },
+        { "text": "una" },
+        { "text": "carpeta" },
+        { "text": "azul", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! En español, en una enumeración sencilla NO se escribe coma delante de la conjunción «y» que introduce el último elemento.",
+    "socraticTree": [
+      {
+        "id": "pu-02-s1",
+        "question": "Observa el final de la enumeración: «libros, cuadernos, y una carpeta azul». ¿Qué palabra une el penúltimo y el último elemento?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La conjunción «y»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un signo de interrogación",
+            "isCorrect": false,
+            "gentleHint": "Mira justo antes de «una carpeta azul»: aparece la conjunción «y»."
+          }
+        ]
+      },
+      {
+        "id": "pu-02-s2",
+        "question": "En una lista sencilla en español, ¿debemos poner coma justo delante de «y»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre se pone coma antes de «y»",
+            "isCorrect": false,
+            "gentleHint": "En inglés a veces se hace, pero en español la «y» ya sustituye a la coma en las enumeraciones simples."
+          },
+          {
+            "id": "b",
+            "text": "No, la «y» sustituye a la última coma",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-02-s3",
+        "question": "¿Cómo queda entonces bien escrito?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cuadernos y una carpeta",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "cuadernos, y una carpeta",
+            "isCorrect": false,
+            "gentleHint": "Sobra la coma justo antes de «y»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el recreo jugamos al fútbol, al baloncesto,",
+      "sentenceAfter": "y a la comba.",
+      "options": ["al ajedrez,", "al ajedrez"],
+      "correctOption": "al ajedrez"
+    }
+  },
+  {
+    "id": "pu-03",
+    "moduleId": "puntuacion",
+    "targetWord": "Laura,",
+    "errorPattern": "Coma de vocativo (llamar o dirigirse a alguien)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¡Hola,",
+      "sentenceAfter": "¿me prestas el compás un momento?",
+      "options": ["Laura,", "Laura"],
+      "correctOption": "Laura,"
+    },
+    "deducedRuleSummary": "¡Genial! Siempre separamos con coma el nombre de la persona a la que nos dirigimos (el vocativo): «Laura, ven aquí» o «¡Hola, Laura, ¿qué tal?».",
+    "socraticTree": [
+      {
+        "id": "pu-03-s1",
+        "question": "En «¡Hola, Laura ____ ¿me prestas el compás?», ¿por qué aparece el nombre «Laura»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Porque estamos hablando directamente con ella (es un vocativo)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Porque forma parte de una lista de compras",
+            "isCorrect": false,
+            "gentleHint": "Fíjate que nos dirigimos a Laura para saludarla y pedirle el compás."
+          }
+        ]
+      },
+      {
+        "id": "pu-03-s2",
+        "question": "Cuando nombramos a la persona con la que hablamos en una frase, ¿cómo la separamos del resto del mensaje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sin ningún signo, todo seguido",
+            "isCorrect": false,
+            "gentleHint": "Si no pones coma, cambia el sentido (no es igual «Vamos a comer, niños» que «Vamos a comer niños»)."
+          },
+          {
+            "id": "b",
+            "text": "Aislándola con comas (delante y/o detrás)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-03-s3",
+        "question": "Entonces, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Laura",
+            "isCorrect": false,
+            "gentleHint": "Necesita coma después de «Laura» para separar el nombre de la pregunta."
+          },
+          {
+            "id": "b",
+            "text": "Laura,",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Mateo:",
+      "correctWord": "Mateo,",
+      "tokens": [
+        { "text": "Mateo:", "isErrorTarget": true, "correction": "Mateo," },
+        { "text": "recuerda" },
+        { "text": "traer" },
+        { "text": "la" },
+        { "text": "flauta" },
+        { "text": "mañana" },
+        { "text": "a" },
+        { "text": "clase", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "pu-04",
+    "moduleId": "puntuacion",
+    "targetWord": "ciudad,",
+    "errorPattern": "Comas para encerrar una aclaración o inciso",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "ciudad",
+      "correctWord": "ciudad,",
+      "tokens": [
+        { "text": "Bilbao," },
+        { "text": "mi" },
+        { "text": "ciudad", "isErrorTarget": true, "correction": "ciudad," },
+        { "text": "tiene" },
+        { "text": "puentes" },
+        { "text": "muy" },
+        { "text": "bonitos" },
+        { "text": "sobre" },
+        { "text": "la" },
+        { "text": "ría", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! Las aclaraciones o incisos intercalados en medio de una oración se encierran siempre entre dos comas: una al abrir y otra al cerrar («Bilbao, mi ciudad, tiene...»).",
+    "socraticTree": [
+      {
+        "id": "pu-04-s1",
+        "question": "Lee la oración quitando «mi ciudad»: «Bilbao tiene puentes muy bonitos». ¿Sigue teniendo sentido completo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, la frase se rompe por completo",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo en voz alta: «Bilbao tiene puentes muy bonitos sobre la ría» funciona perfectamente."
+          },
+          {
+            "id": "b",
+            "text": "Sí, «mi ciudad» es una aclaración añadida en medio",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-04-s2",
+        "question": "Si abrimos una aclaración con una coma («Bilbao, mi ciudad...»), ¿qué debemos hacer al terminar esa aclaración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cerrarla con otra coma antes de continuar la oración",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dejarla abierta sin ninguna coma",
+            "isCorrect": false,
+            "gentleHint": "Las aclaraciones en mitad de una frase son como un paréntesis suave: si abres coma, tienes que cerrarla."
+          }
+        ]
+      },
+      {
+        "id": "pu-04-s3",
+        "question": "¿Cuál es la palabra que necesita la coma de cierre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ciudad,",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "ciudad",
+            "isCorrect": false,
+            "gentleHint": "Justo después de «ciudad» termina la aclaración «mi ciudad», así que ahí va la coma."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Mi perro Toby,",
+      "sentenceAfter": "salta de alegría cada vez que vuelvo del colegio.",
+      "options": ["que tiene tres años,", "que tiene tres años"],
+      "correctOption": "que tiene tres años,"
+    }
+  },
+  {
+    "id": "pu-05",
+    "moduleId": "puntuacion",
+    "targetWord": "excursión:",
+    "errorPattern": "Dos puntos para anunciar una enumeración",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Prepara tres cosas para la",
+      "sentenceAfter": "gorra, cantimplora y chubasquero.",
+      "options": ["excursión,", "excursión:"],
+      "correctOption": "excursión:"
+    },
+    "deducedRuleSummary": "¡Exacto! Usamos los dos puntos (:) cuando anunciamos explícitamente que a continuación viene una enumeración («tres cosas para la excursión: ...»).",
+    "socraticTree": [
+      {
+        "id": "pu-05-s1",
+        "question": "Fíjate en «Prepara tres cosas para la excursión ____ gorra, cantimplora y chubasquero». ¿Qué anuncia la frase antes del hueco?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Anuncia una lista de tres elementos que viene justo después",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina por completo el párrafo",
+            "isCorrect": false,
+            "gentleHint": "Todavía falta decir cuáles son esas tres cosas."
+          }
+        ]
+      },
+      {
+        "id": "pu-05-s2",
+        "question": "¿Qué signo de puntuación anuncia que vamos a abrir una enumeración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La coma (,)",
+            "isCorrect": false,
+            "gentleHint": "La coma separa los elementos dentro de la lista, pero para presentarla usamos otro signo."
+          },
+          {
+            "id": "b",
+            "text": "Los dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-05-s3",
+        "question": "Entonces, ¿cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "excursión:",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "excursión,",
+            "isCorrect": false,
+            "gentleHint": "Como «tres cosas» anuncia la lista, colocamos dos puntos."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "estaciones;",
+      "correctWord": "estaciones:",
+      "tokens": [
+        { "text": "El" },
+        { "text": "año" },
+        { "text": "tiene" },
+        { "text": "cuatro" },
+        { "text": "estaciones;", "isErrorTarget": true, "correction": "estaciones:" },
+        { "text": "primavera," },
+        { "text": "verano," },
+        { "text": "otoño" },
+        { "text": "e" },
+        { "text": "invierno", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "pu-06",
+    "moduleId": "puntuacion",
+    "targetWord": "dijo:",
+    "errorPattern": "Dos puntos antes de palabras textuales o diálogo",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "dijo,",
+      "correctWord": "dijo:",
+      "tokens": [
+        { "text": "La" },
+        { "text": "entrenadora" },
+        { "text": "sonrió" },
+        { "text": "y" },
+        { "text": "dijo,", "isErrorTarget": true, "correction": "dijo:" },
+        { "text": "«¡Qué" },
+        { "text": "buen" },
+        { "text": "trabajo" },
+        { "text": "en" },
+        { "text": "equipo!»", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! Siempre escribimos dos puntos (:) antes de reproducir literalmente las palabras de alguien entre comillas o en un diálogo.",
+    "socraticTree": [
+      {
+        "id": "pu-06-s1",
+        "question": "Mira lo que viene después de «dijo»: «¡Qué buen trabajo en equipo!». ¿Qué son esas palabras entre comillas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Son las palabras exactas que pronunció la entrenadora",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una enumeración de deportes",
+            "isCorrect": false,
+            "gentleHint": "Las comillas «...» muestran lo que dijo literalmente la entrenadora."
+          }
+        ]
+      },
+      {
+        "id": "pu-06-s2",
+        "question": "¿Qué signo se coloca justo antes de una cita textual o diálogo tras verbos como «dijo», «preguntó» o «exclamó»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "En español, delante de las palabras textuales entre comillas no va coma, sino dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-06-s3",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "dijo,",
+            "isCorrect": false,
+            "gentleHint": "Antes de abrir las comillas con las palabras exactas van dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "dijo:",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El bibliotecario nos",
+      "sentenceAfter": "«Podéis llevaros dos libros esta semana».",
+      "options": ["explicó:", "explicó,"],
+      "correctOption": "explicó:"
+    }
+  },
+  {
+    "id": "pu-07",
+    "moduleId": "puntuacion",
+    "targetWord": "abuela:",
+    "errorPattern": "Dos puntos tras el saludo en cartas y correos",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Querida",
+      "sentenceAfter": "Te escribo para contarte cómo fue nuestra excursión al monte.",
+      "options": ["abuela,", "abuela:"],
+      "correctOption": "abuela:"
+    },
+    "deducedRuleSummary": "¡Muy bien! En español, después de la fórmula de saludo de una carta o correo («Querida abuela:», «Estimado profesor:») siempre se escriben dos puntos (:), nunca coma.",
+    "socraticTree": [
+      {
+        "id": "pu-07-s1",
+        "question": "Observa el inicio del texto: «Querida abuela ____ Te escribo para contarte...». ¿Qué tipo de texto es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El saludo inicial de una carta o correo electrónico",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una enumeración de familiares",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en «Querida abuela» seguido de «Te escribo...»: es el encabezamiento de una carta."
+          }
+        ]
+      },
+      {
+        "id": "pu-07-s2",
+        "question": "En español, ¿qué signo colocamos al final del saludo de una carta (a diferencia del inglés, que usa coma)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "¡Ojo! En inglés se usa coma («Dear Grandma,»), pero en español la norma exige dos puntos (:)."
+          },
+          {
+            "id": "b",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-07-s3",
+        "question": "¿Cuál es la forma correcta en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "abuela:",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "abuela,",
+            "isCorrect": false,
+            "gentleHint": "En español, tras «Querida abuela» van dos puntos."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "director,",
+      "correctWord": "director:",
+      "tokens": [
+        { "text": "Estimado" },
+        { "text": "director,", "isErrorTarget": true, "correction": "director:" },
+        { "text": "Le" },
+        { "text": "escribimos" },
+        { "text": "desde" },
+        { "text": "5.º" },
+        { "text": "para" },
+        { "text": "proponer" },
+        { "text": "un" },
+        { "text": "club" },
+        { "text": "de" },
+        { "text": "lectura", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "pu-08",
+    "moduleId": "puntuacion",
+    "targetWord": "azul;",
+    "errorPattern": "Punto y coma en enumeración compleja que ya contiene comas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para el mural, Ana trajo cartulina",
+      "sentenceAfter": "Nora, pinturas verdes; y Mikel, tijeras y pegamento.",
+      "options": ["azul,", "azul;"],
+      "correctOption": "azul;"
+    },
+    "deducedRuleSummary": "¡Bravo! Cuando los elementos de una enumeración ya llevan comas internas («Nora, pinturas verdes»), usamos el punto y coma (;) para separar cada grupo con claridad.",
+    "socraticTree": [
+      {
+        "id": "pu-08-s1",
+        "question": "Mira cómo está organizada esta lista de tres compañeros: cada parte ya incluye una coma dentro («Nora, pinturas verdes»). ¿Qué pasaría si usáramos solo comas en todas partes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Se confundiría qué trajo cada compañero",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se entendería exactamente igual sin pausa mayor",
+            "isCorrect": false,
+            "gentleHint": "Lee seguido «Ana trajo cartulina azul, Nora, pinturas verdes»: parecería que Ana trajo a Nora."
+          }
+        ]
+      },
+      {
+        "id": "pu-08-s2",
+        "question": "¿Qué signo usamos para separar los bloques de una enumeración compleja que ya tiene comas internas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El punto y coma (;)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Más comas (,)",
+            "isCorrect": false,
+            "gentleHint": "Para marcar una pausa más fuerte que la coma sin cortar la frase con un punto, usamos punto y coma."
+          }
+        ]
+      },
+      {
+        "id": "pu-08-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "azul,",
+            "isCorrect": false,
+            "gentleHint": "Fíjate que después del segundo bloque también hay un punto y coma («verdes;»). Aquí corresponde el mismo signo."
+          },
+          {
+            "id": "b",
+            "text": "azul;",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "flauta,",
+      "correctWord": "flauta;",
+      "tokens": [
+        { "text": "En" },
+        { "text": "la" },
+        { "text": "orquesta," },
+        { "text": "Iker" },
+        { "text": "toca" },
+        { "text": "la" },
+        { "text": "flauta,", "isErrorTarget": true, "correction": "flauta;" },
+        { "text": "Sofía," },
+        { "text": "el" },
+        { "text": "violín;" },
+        { "text": "y" },
+        { "text": "Daniel," },
+        { "text": "el" },
+        { "text": "piano", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "pu-09",
+    "moduleId": "puntuacion",
+    "targetWord": "llovía;",
+    "errorPattern": "Punto y coma entre dos oraciones muy relacionadas",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "llovía:",
+      "correctWord": "llovía;",
+      "tokens": [
+        { "text": "Afuera" },
+        { "text": "llovía:", "isErrorTarget": true, "correction": "llovía;" },
+        { "text": "dentro" },
+        { "text": "del" },
+        { "text": "aula" },
+        { "text": "leíamos" },
+        { "text": "en" },
+        { "text": "silencio", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! El punto y coma (;) une dos oraciones completas con sentido muy relacionado entre sí cuando la coma se queda corta y el punto las separaría demasiado.",
+    "socraticTree": [
+      {
+        "id": "pu-09-s1",
+        "question": "Observa las dos ideas: «Afuera llovía» y «dentro del aula leíamos en silencio». ¿Están anunciando una lista o contrastando dos escenas relacionadas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Contrastan dos oraciones completas muy relacionadas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Están anunciando una enumeración de objetos",
+            "isCorrect": false,
+            "gentleHint": "No hay ninguna lista ni diálogo después de «llovía», sino otra oración completa."
+          }
+        ]
+      },
+      {
+        "id": "pu-09-s2",
+        "question": "¿Qué signo enlaza dos oraciones independientes cuyo significado está muy unido?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Los dos puntos (:)",
+            "isCorrect": false,
+            "gentleHint": "Los dos puntos introducen citas, listas o explicaciones anunciadas; para unir dos oraciones paralelas usamos punto y coma."
+          },
+          {
+            "id": "b",
+            "text": "El punto y coma (;)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-09-s3",
+        "question": "Entonces, ¿cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "llovía;",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "llovía:",
+            "isCorrect": false,
+            "gentleHint": "Para separar estas dos oraciones relacionadas usamos punto y coma."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El partido terminó",
+      "sentenceAfter": "todos los jugadores se felicitaron con deportividad.",
+      "options": ["empatado;", "empatado:"],
+      "correctOption": "empatado;"
+    }
+  },
+  {
+    "id": "pu-10",
+    "moduleId": "puntuacion",
+    "targetWord": "mucho; sin embargo,",
+    "errorPattern": "Punto y coma delante de conectores como «sin embargo»",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El experimento de ciencias nos llevó",
+      "sentenceAfter": "el resultado final mereció la pena.",
+      "options": ["mucho; sin embargo,", "mucho sin embargo"],
+      "correctOption": "mucho; sin embargo,"
+    },
+    "deducedRuleSummary": "¡Excelente! Delante de conectores como «sin embargo», «no obstante» o «por tanto» en frases largas colocamos punto y coma (;), y justo después del conector va siempre una coma (,).",
+    "socraticTree": [
+      {
+        "id": "pu-10-s1",
+        "question": "Fíjate en la expresión «sin embargo». ¿Para qué sirve en esta oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Para conectar dos ideas y marcar un contraste entre ellas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Para nombrar un objeto del laboratorio",
+            "isCorrect": false,
+            "gentleHint": "«Sin embargo» es un conector parecido a «pero» que introduce un contraste."
+          }
+        ]
+      },
+      {
+        "id": "pu-10-s2",
+        "question": "¿Cómo se puntúa el conector «sin embargo» cuando une dos oraciones?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sin ningún signo delante ni detrás",
+            "isCorrect": false,
+            "gentleHint": "Si no pones pausas, el texto se lee atropellado y pierde claridad."
+          },
+          {
+            "id": "b",
+            "text": "Con punto y coma (o punto) delante y coma obligatoria detrás",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "pu-10-s3",
+        "question": "¿Cuál es la opción correctamente puntuada?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mucho sin embargo",
+            "isCorrect": false,
+            "gentleHint": "Falta el punto y coma antes de «sin embargo» y la coma justo detrás."
+          },
+          {
+            "id": "b",
+            "text": "mucho; sin embargo,",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "embargo",
+      "correctWord": "embargo,",
+      "tokens": [
+        { "text": "El" },
+        { "text": "camino" },
+        { "text": "era" },
+        { "text": "empinado;" },
+        { "text": "sin" },
+        { "text": "embargo", "isErrorTarget": true, "correction": "embargo," },
+        { "text": "llegamos" },
+        { "text": "a" },
+        { "text": "la" },
+        { "text": "cima" },
+        { "text": "sonriendo", "suffix": "." }
+      ]
+    }
+  }
+]

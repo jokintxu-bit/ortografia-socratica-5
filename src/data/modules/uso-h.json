@@ -1,0 +1,869 @@
+[
+  {
+    "id": "uh-01",
+    "moduleId": "uso-h",
+    "targetWord": "hielo",
+    "errorPattern": "Palabras que empiezan por hie-",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En invierno se formó una fina capa de",
+      "sentenceAfter": "sobre el charco del patio.",
+      "options": ["ielo", "hielo"],
+      "correctOption": "hielo"
+    },
+    "deducedRuleSummary": "¡Muy bien! Todas las palabras que empiezan por los diptongos «hie-» o «hue-» se escriben siempre con «h» inicial (hielo, hierba, hierro).",
+    "socraticTree": [
+      {
+        "id": "uh-01-s1",
+        "question": "Escucha cómo empieza la palabra «hielo». ¿Qué dos vocales juntas suenan al principio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El diptongo «ie-»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El grupo «la-»",
+            "isCorrect": false,
+            "gentleHint": "Pronúnciala despacio: HIE-lo. Suena el diptongo «ie» justo al comienzo."
+          }
+        ]
+      },
+      {
+        "id": "uh-01-s2",
+        "question": "Según la norma ortográfica, ¿qué letra colocamos siempre delante de una palabra que empieza por «ie-»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No se pone ninguna consonante",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «hierba», «hiena» o «hierro»: todas llevan la misma letra muda al principio."
+          },
+          {
+            "id": "b",
+            "text": "La letra «h»: se escribe «hie-»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-01-s3",
+        "question": "Entonces, ¿cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ielo",
+            "isCorrect": false,
+            "gentleHint": "Al empezar por «ie-», lleva obligatoriamente «h» inicial."
+          },
+          {
+            "id": "b",
+            "text": "hielo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ierba",
+      "correctWord": "hierba",
+      "tokens": [
+        { "text": "Después" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "lluvia," },
+        { "text": "la" },
+        { "text": "ierba", "isErrorTarget": true, "correction": "hierba" },
+        { "text": "del" },
+        { "text": "parque" },
+        { "text": "estaba" },
+        { "text": "brillante", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "uh-02",
+    "moduleId": "uso-h",
+    "targetWord": "huella",
+    "errorPattern": "Palabras que empiezan por hue-",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "uella",
+      "correctWord": "huella",
+      "tokens": [
+        { "text": "Encontramos" },
+        { "text": "una" },
+        { "text": "uella", "isErrorTarget": true, "correction": "huella" },
+        { "text": "de" },
+        { "text": "zorro" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "barro" },
+        { "text": "del" },
+        { "text": "sendero", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Todas las palabras que empiezan por el diptongo «hue-» llevan «h» inicial (huella, huerto, huevo, hueso).",
+    "socraticTree": [
+      {
+        "id": "uh-02-s1",
+        "question": "Pronuncia «huella». ¿Con qué diptongo empieza la palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ai-»",
+            "isCorrect": false,
+            "gentleHint": "Escucha el inicio: HUE-lla. Empieza con las vocales «u» y «e»."
+          },
+          {
+            "id": "b",
+            "text": "Con «ue-»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-02-s2",
+        "question": "¿Qué regla siguen las palabras que empiezan por «ue-», como «huerto» o «huevo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre llevan «h» delante: «hue-»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Solo llevan «h» si son palabras largas",
+            "isCorrect": false,
+            "gentleHint": "No depende de la longitud: cualquier palabra que empiece por «ue-» lleva «h»."
+          }
+        ]
+      },
+      {
+        "id": "uh-02-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "huella",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "uella",
+            "isCorrect": false,
+            "gentleHint": "Como empieza por «ue-», siempre se escribe con «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el",
+      "sentenceAfter": "del colegio hemos plantado tomates y lechugas.",
+      "options": ["huerto", "uerto"],
+      "correctOption": "huerto"
+    }
+  },
+  {
+    "id": "uh-03",
+    "moduleId": "uso-h",
+    "targetWord": "húmedo",
+    "errorPattern": "Palabras que empiezan por hum- + vocal",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El suelo del bosque estaba",
+      "sentenceAfter": "por la niebla de la mañana.",
+      "options": ["húmedo", "úmedo"],
+      "correctOption": "húmedo"
+    },
+    "deducedRuleSummary": "¡Exacto! Las palabras que empiezan por «hum-» seguido de vocal se escriben con «h» (húmedo, humo, humano, humor, humilde).",
+    "socraticTree": [
+      {
+        "id": "uh-03-s1",
+        "question": "Fíjate en las primeras letras de «húmedo». ¿Con qué grupo empieza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «um-» seguido de una consonante",
+            "isCorrect": false,
+            "gentleHint": "Mira la letra que va justo después de la «m»: es la vocal «e»."
+          },
+          {
+            "id": "b",
+            "text": "Con «hum-» seguido de vocal («e»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-03-s2",
+        "question": "Piensa en palabras hermanas con ese mismo inicio: «humo», «humano», «humor». ¿Todas llevan «h»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, cuando «hum-» va seguido de vocal se escribe con «h»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, «humo» y «humano» van sin «h»",
+            "isCorrect": false,
+            "gentleHint": "Recuerda que «humo», «humor», «humano» y «húmedo» llevan todas «h» inicial."
+          }
+        ]
+      },
+      {
+        "id": "uh-03-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "úmedo",
+            "isCorrect": false,
+            "gentleHint": "Como empieza por «hum-» seguido de la vocal «e», lleva «h»."
+          },
+          {
+            "id": "b",
+            "text": "húmedo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "umor",
+      "correctWord": "humor",
+      "tokens": [
+        { "text": "El" },
+        { "text": "cuento" },
+        { "text": "tenía" },
+        { "text": "mucho" },
+        { "text": "umor", "isErrorTarget": true, "correction": "humor" },
+        { "text": "y" },
+        { "text": "nos" },
+        { "text": "hizo" },
+        { "text": "reír" },
+        { "text": "sin" },
+        { "text": "parar", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "uh-04",
+    "moduleId": "uso-h",
+    "targetWord": "hacemos",
+    "errorPattern": "Formas del verbo hacer (y su familia)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "acemos",
+      "correctWord": "hacemos",
+      "tokens": [
+        { "text": "Todos" },
+        { "text": "los" },
+        { "text": "viernes" },
+        { "text": "acemos", "isErrorTarget": true, "correction": "hacemos" },
+        { "text": "un" },
+        { "text": "taller" },
+        { "text": "de" },
+        { "text": "escritura" },
+        { "text": "creativa", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! Todas las formas del verbo «hacer» (hago, haces, hacemos, hice, haré, hecho) conservan siempre la «h» inicial.",
+    "socraticTree": [
+      {
+        "id": "uh-04-s1",
+        "question": "¿De qué verbo en infinitivo viene la forma «hacemos»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «hacer»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «acercar»",
+            "isCorrect": false,
+            "gentleHint": "Significa realizar un taller: viene de «hacer»."
+          }
+        ]
+      },
+      {
+        "id": "uh-04-s2",
+        "question": "Si el infinitivo «hacer» lleva «h», ¿qué ocurre con todas sus formas conjugadas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La pierden en presente",
+            "isCorrect": false,
+            "gentleHint": "Los verbos con «h» inicial nunca pierden la «h» al conjugarse."
+          },
+          {
+            "id": "b",
+            "text": "Todas las formas de «hacer» mantienen la «h»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-04-s3",
+        "question": "Entonces, ¿cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "hacemos",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "acemos",
+            "isCorrect": false,
+            "gentleHint": "Como viene de «hacer», lleva «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El sábado pasado",
+      "sentenceAfter": "una maqueta del sistema solar en equipo.",
+      "options": ["icimos", "hicimos"],
+      "correctOption": "hicimos"
+    }
+  },
+  {
+    "id": "uh-05",
+    "moduleId": "uso-h",
+    "targetWord": "había",
+    "errorPattern": "Formas del verbo haber",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la biblioteca del barrio",
+      "sentenceAfter": "un rincón lleno de cómics de aventuras.",
+      "options": ["abía", "había"],
+      "correctOption": "había"
+    },
+    "deducedRuleSummary": "¡Estupendo! Todas las formas del verbo «haber» (hay, había, hubo, habrá, hemos, han) se escriben siempre con «h».",
+    "socraticTree": [
+      {
+        "id": "uh-05-s1",
+        "question": "En «En la biblioteca ____ un rincón», ¿de qué verbo viene esa palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «abrir»",
+            "isCorrect": false,
+            "gentleHint": "Aquí no se abre una puerta, sino que indica que existía un rincón: viene de «haber»."
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «haber»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-05-s2",
+        "question": "Las formas del verbo «haber» (he, has, ha, hay, había, hubo), ¿se escriben con «h»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, absolutamente todas llevan «h»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, en pasado pierden la «h»",
+            "isCorrect": false,
+            "gentleHint": "Ninguna forma del verbo «haber» pierde la «h»."
+          }
+        ]
+      },
+      {
+        "id": "uh-05-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "abía",
+            "isCorrect": false,
+            "gentleHint": "Viene del verbo «haber», así que necesita «h» inicial."
+          },
+          {
+            "id": "b",
+            "text": "había",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ubo",
+      "correctWord": "hubo",
+      "tokens": [
+        { "text": "Ayer" },
+        { "text": "ubo", "isErrorTarget": true, "correction": "hubo" },
+        { "text": "un" },
+        { "text": "concierto" },
+        { "text": "de" },
+        { "text": "percusión" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "salón" },
+        { "text": "de" },
+        { "text": "actos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "uh-06",
+    "moduleId": "uso-h",
+    "targetWord": "hablaron",
+    "errorPattern": "Verbos frecuentes con h: hablar, hallar, habitar",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "ablaron",
+      "correctWord": "hablaron",
+      "tokens": [
+        { "text": "Los" },
+        { "text": "bomberos" },
+        { "text": "ablaron", "isErrorTarget": true, "correction": "hablaron" },
+        { "text": "sobre" },
+        { "text": "cómo" },
+        { "text": "cuidar" },
+        { "text": "los" },
+        { "text": "bosques" },
+        { "text": "en" },
+        { "text": "verano", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! Los verbos «hablar», «hallar» y «habitar» se escriben con «h» en todas sus formas y en toda su familia de palabras.",
+    "socraticTree": [
+      {
+        "id": "uh-06-s1",
+        "question": "¿Cuál es el infinitivo de la palabra «hablaron»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El verbo «hablar»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El verbo «abrir»",
+            "isCorrect": false,
+            "gentleHint": "Los bomberos explicaron y conversaron con la clase: viene de «hablar»."
+          }
+        ]
+      },
+      {
+        "id": "uh-06-s2",
+        "question": "Recuerda los cinco verbos clave con «h»: haber, hacer, hablar, hallar y habitar. ¿Qué ocurre con sus formas conjugadas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Solo llevan «h» en infinitivo",
+            "isCorrect": false,
+            "gentleHint": "Todas las formas conjugadas conservan la «h» del infinitivo."
+          },
+          {
+            "id": "b",
+            "text": "Mantienen la «h» en todos los tiempos verbales",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-06-s3",
+        "question": "¿Cómo se escribe entonces?",
+        "options": [
+          {
+            "id": "a",
+            "text": "hablaron",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "ablaron",
+            "isCorrect": false,
+            "gentleHint": "Como viene del verbo «hablar», lleva «h» inicial."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Muchas especies de aves",
+      "sentenceAfter": "en los humedales durante el invierno.",
+      "options": ["habitan", "abitan"],
+      "correctOption": "habitan"
+    }
+  },
+  {
+    "id": "uh-07",
+    "moduleId": "uso-h",
+    "targetWord": "hidroavión",
+    "errorPattern": "Prefijos griegos hidro-, hiper-, hipo-",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "amerizó con suavidad sobre las aguas tranquilas del embalse.",
+      "options": ["hidroavión", "idroavión"],
+      "correctOption": "hidroavión"
+    },
+    "deducedRuleSummary": "¡Genial! Los prefijos de origen griego «hidro-» (agua), «hiper-» (grande/exceso) e «hipo-» (debajo/caballo) se escriben siempre con «h».",
+    "socraticTree": [
+      {
+        "id": "uh-07-s1",
+        "question": "Fíjate en la primera parte de «hidroavión». ¿Con qué elemento natural tiene relación «hidro-»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con el fuego",
+            "isCorrect": false,
+            "gentleHint": "Mira la pista en la frase: «amerizó sobre las aguas»."
+          },
+          {
+            "id": "b",
+            "text": "Con el agua (como «hidratar» o «hidroeléctrica»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-07-s2",
+        "question": "¿Cómo se escriben los prefijos «hidro-», «hiper-» (hipermercado) e «hipo-» (hipopótamo)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Todos llevan «h» inicial",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se escriben sin «h»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «hipopótamo» o «hipermercado»: todos esos prefijos griegos llevan «h»."
+          }
+        ]
+      },
+      {
+        "id": "uh-07-s3",
+        "question": "Entonces, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "idroavión",
+            "isCorrect": false,
+            "gentleHint": "El prefijo «hidro-» (agua) se escribe siempre con «h»."
+          },
+          {
+            "id": "b",
+            "text": "hidroavión",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ipopótamo",
+      "correctWord": "hipopótamo",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "documental" },
+        { "text": "vimos" },
+        { "text": "un" },
+        { "text": "ipopótamo", "isErrorTarget": true, "correction": "hipopótamo" },
+        { "text": "refrescándose" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "río", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "uh-08",
+    "moduleId": "uso-h",
+    "targetWord": "zanahoria",
+    "errorPattern": "H intercalada en vocabulario frecuente",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "zanaoria",
+      "correctWord": "zanahoria",
+      "tokens": [
+        { "text": "La" },
+        { "text": "crema" },
+        { "text": "de" },
+        { "text": "zanaoria", "isErrorTarget": true, "correction": "zanahoria" },
+        { "text": "y" },
+        { "text": "calabaza" },
+        { "text": "estaba" },
+        { "text": "buenísima", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Zanahoria» lleva una «h» intercalada entre las vocales «a» y «o»: za-na-ho-ria.",
+    "socraticTree": [
+      {
+        "id": "uh-08-s1",
+        "question": "Observa las vocales del centro de la palabra: «za-na-o-ria». ¿Qué dos vocales quedan juntas ahí?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «a» y la «o»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «u» y la «e»",
+            "isCorrect": false,
+            "gentleHint": "Mira despacio el interior de la palabra: zana-O-ria."
+          }
+        ]
+      },
+      {
+        "id": "uh-08-s2",
+        "question": "En palabras de uso diario como «zanahoria», «ahora» o «ahorrar», ¿qué letra muda se esconde entre la «a» y la «o»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ninguna letra",
+            "isCorrect": false,
+            "gentleHint": "Piensa en cómo escribes «ahora»: entre la «a» y la «o» va una «h» intercalada."
+          },
+          {
+            "id": "b",
+            "text": "Una «h» intercalada: «-aho-»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-08-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "zanahoria",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "zanaoria",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la «h» intercalada entre «a» y «o»: za-na-ho-ria."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si cerramos el grifo al cepillarnos los dientes podemos",
+      "sentenceAfter": "muchos litros de agua.",
+      "options": ["aorrar", "ahorrar"],
+      "correctOption": "ahorrar"
+    }
+  },
+  {
+    "id": "uh-09",
+    "moduleId": "uso-h",
+    "targetWord": "búho",
+    "errorPattern": "H intercalada entre vocales (hiato con h)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "tutor nos ayuda a pensar paso a paso cuando tenemos una duda.",
+      "options": ["búo", "búho"],
+      "correctOption": "búho"
+    },
+    "deducedRuleSummary": "¡Fantástico! «Búho» lleva «h» intercalada entre «ú» y «o». Además, como la «h» es muda, no impide el hiato y la «ú» lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "uh-09-s1",
+        "question": "Pronuncia «búho» despacio: BÚ-ho. Entre la «ú» y la «o», ¿hay alguna letra muda en su escritura?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva una «h» intercalada entre las dos vocales",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, las vocales van seguidas sin «h»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en nuestro búho tutor: igual que «buhardilla» o «vehículo», lleva «h» escondida en medio."
+          }
+        ]
+      },
+      {
+        "id": "uh-09-s2",
+        "question": "¿La «h» intercalada borra la tilde del hiato en «bú-ho»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, si hay «h» ya no se pone tilde",
+            "isCorrect": false,
+            "gentleHint": "Como la «h» no suena, las vocales siguen formando hiato y la «ú» conserva la tilde."
+          },
+          {
+            "id": "b",
+            "text": "No, la «h» es muda y la «ú» mantiene su tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-09-s3",
+        "question": "Entonces, ¿cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "búo",
+            "isCorrect": false,
+            "gentleHint": "Le falta la «h» intercalada entre «ú» y «o»."
+          },
+          {
+            "id": "b",
+            "text": "búho",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "veículo",
+      "correctWord": "vehículo",
+      "tokens": [
+        { "text": "El" },
+        { "text": "autobús" },
+        { "text": "eléctrico" },
+        { "text": "es" },
+        { "text": "un" },
+        { "text": "veículo", "isErrorTarget": true, "correction": "vehículo" },
+        { "text": "muy" },
+        { "text": "silencioso", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "uh-10",
+    "moduleId": "uso-h",
+    "targetWord": "almohada",
+    "errorPattern": "H intercalada y palabras derivadas",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "almoada",
+      "correctWord": "almohada",
+      "tokens": [
+        { "text": "Apoyó" },
+        { "text": "la" },
+        { "text": "cabeza" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "almoada", "isErrorTarget": true, "correction": "almohada" },
+        { "text": "y" },
+        { "text": "se" },
+        { "text": "quedó" },
+        { "text": "dormido", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! «Almohada» (y su familia: almohadón, almohadilla) se escribe con «h» intercalada entre la «o» y la «a».",
+    "socraticTree": [
+      {
+        "id": "uh-10-s1",
+        "question": "Fíjate en la palabra «almohada». ¿Dónde aparece el encuentro de las vocales «o» y «a»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al final de la palabra",
+            "isCorrect": false,
+            "gentleHint": "Mira en el centro: al-mo-HA-da."
+          },
+          {
+            "id": "b",
+            "text": "En medio de la palabra: entre «mo» y «da»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "uh-10-s2",
+        "question": "Igual que «cohete» o «ahijado», ¿qué letra muda separa las vocales en «almohada»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una «h» intercalada: al-mo-ha-da",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No lleva ninguna «h»",
+            "isCorrect": false,
+            "gentleHint": "Es una palabra de origen árabe que siempre se escribe con «h» intercalada: «almohada»."
+          }
+        ]
+      },
+      {
+        "id": "uh-10-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "almoada",
+            "isCorrect": false,
+            "gentleHint": "Recuerda colocar la «h» intercalada entre «o» y «a»."
+          },
+          {
+            "id": "b",
+            "text": "almohada",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "despegó rumbo a la Estación Espacial Internacional.",
+      "options": ["cohete", "coete"],
+      "correctOption": "cohete"
+    }
+  }
+]

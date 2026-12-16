@@ -57,12 +57,12 @@
     "title": "Tilde Diacrítica",
     "subtitle": "Monosílabos que cambian de significado",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Acentuación avanzada",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "Type",
     "accentColor": "violet",
-    "description": "Aprende a distinguir tú/tu, él/el, mí/mi, sé/se, sí/si y té/te según su función en la oración.",
+    "description": "Aprende a distinguir tú/tu, él/el, mí/mi, sé/se, sí/si, té/te, más/mas y dé/de según su función en la oración.",
     "badgeName": "Maestro de Acentos",
-    "totalChallenges": 8
+    "totalChallenges": 10
   },
   {
     "id": "uso-h",
@@ -70,12 +70,12 @@
     "title": "Uso de H e H Intercalada",
     "subtitle": "Familias léxicas, prefijos y verbos clave",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Ortografía léxica",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "BookOpen",
     "accentColor": "amber",
-    "description": "Reconoce las pistas de hie-, hue-, hum- y palabras con h escondida en medio.",
+    "description": "Reconoce las pistas de hie-, hue-, hum-, verbos frecuentes y palabras con h escondida en medio.",
     "badgeName": "Guardián de la H",
-    "totalChallenges": 8
+    "totalChallenges": 10
   },
   {
     "id": "puntuacion",
@@ -83,12 +83,12 @@
     "title": "Signos de Puntuación",
     "subtitle": "Coma, punto y coma, y dos puntos",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Cohesión y sentido del texto",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "Quote",
     "accentColor": "rose",
-    "description": "Organiza enumeraciones, aclaraciones y diálogos para que tus textos respiren bien.",
+    "description": "Organiza enumeraciones, aclaraciones, diálogos y conectores para que tus textos respiren bien.",
     "badgeName": "Arquitecto del Texto",
-    "totalChallenges": 8
+    "totalChallenges": 10
   },
   {
     "id": "homofonas",
@@ -96,11 +96,11 @@
     "title": "Palabras Homófonas",
     "subtitle": "Suenan igual, pero se escriben distinto",
     "curriculumRef": "LOMLOE · 3.er Ciclo · Vocabulario y significado",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "Scale",
     "accentColor": "indigo",
-    "description": "Diferencia haber/a ver, hecho/echo, tuvo/tubo y vaya/valla usando pistas de sentido.",
+    "description": "Diferencia haber/a ver, hecho/echo, tuvo/tubo, vaya/valla, hay/ahí y más usando pistas de sentido.",
     "badgeName": "Sabio del Sentido",
-    "totalChallenges": 8
+    "totalChallenges": 10
   }
 ]

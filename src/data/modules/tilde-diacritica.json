@@ -1,0 +1,860 @@
+[
+  {
+    "id": "td-01",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "tú",
+    "errorPattern": "Tilde diacrítica: tú (pronombre) / tu (posesivo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Creo que",
+      "sentenceAfter": "puedes explicar muy bien el experimento a la clase.",
+      "options": ["tu", "tú"],
+      "correctOption": "tú"
+    },
+    "deducedRuleSummary": "¡Exacto! «Tú» lleva tilde cuando es pronombre personal y se refiere directamente a la persona con la que hablas (sin acompañar a un sustantivo).",
+    "socraticTree": [
+      {
+        "id": "td-01-s1",
+        "question": "Mira qué papel cumple la palabra en la oración: «Creo que ____ puedes explicar». ¿A qué se refiere?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Indica que algo pertenece a alguien (como «tu mochila»)",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en la palabra que viene después: «puedes» es un verbo, no un objeto que te pertenezca."
+          },
+          {
+            "id": "b",
+            "text": "Nombra a la persona con la que hablamos (pronombre personal)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-01-s2",
+        "question": "Cuando «tú» es pronombre personal y sustituye al nombre de la persona, ¿lleva tilde diacrítica?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva tilde para diferenciarse del posesivo «tu»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, los monosílabos nunca llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "La regla general es esa, pero la tilde diacrítica es una excepción para distinguir palabras iguales con distinto significado."
+          }
+        ]
+      },
+      {
+        "id": "td-01-s3",
+        "question": "Entonces, ¿cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tu",
+            "isCorrect": false,
+            "gentleHint": "Como se refiere a la persona que explica el experimento, necesita tilde."
+          },
+          {
+            "id": "b",
+            "text": "tú",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "tu",
+      "correctWord": "tú",
+      "tokens": [
+        { "text": "Si" },
+        { "text": "tu", "isErrorTarget": true, "correction": "tú" },
+        { "text": "traes" },
+        { "text": "las" },
+        { "text": "cartulinas," },
+        { "text": "yo" },
+        { "text": "preparo" },
+        { "text": "los" },
+        { "text": "rotuladores", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "td-02",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "tu",
+    "errorPattern": "Tilde diacrítica: tu (posesivo) / tú (pronombre)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "tú",
+      "correctWord": "tu",
+      "tokens": [
+        { "text": "Guarda" },
+        { "text": "tú", "isErrorTarget": true, "correction": "tu" },
+        { "text": "cuaderno" },
+        { "text": "de" },
+        { "text": "ciencias" },
+        { "text": "antes" },
+        { "text": "del" },
+        { "text": "recreo", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Tu» sin tilde es determinante posesivo y va siempre delante de un sustantivo («tu cuaderno», «tu chaqueta»).",
+    "socraticTree": [
+      {
+        "id": "td-02-s1",
+        "question": "Observa «____ cuaderno». ¿Qué indica esa palabra delante de «cuaderno»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Indica posesión: de quién es el cuaderno",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sustituye al nombre de una persona junto a un verbo",
+            "isCorrect": false,
+            "gentleHint": "Mira que va pegado al sustantivo «cuaderno» para decir que es tuyo."
+          }
+        ]
+      },
+      {
+        "id": "td-02-s2",
+        "question": "Los posesivos «tu» y «mi» cuando acompañan a un sustantivo, ¿llevan tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "La tilde se reserva para los pronombres personales «tú» y «mí»."
+          },
+          {
+            "id": "b",
+            "text": "No, los posesivos «tu» y «mi» se escriben sin tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-02-s3",
+        "question": "¿Cómo se escribe entonces correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tu cuaderno",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "tú cuaderno",
+            "isCorrect": false,
+            "gentleHint": "Al indicar posesión delante de «cuaderno», va sin tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "No olvides meter",
+      "sentenceAfter": "botella de agua en la mochila.",
+      "options": ["tu", "tú"],
+      "correctOption": "tu"
+    }
+  },
+  {
+    "id": "td-03",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "él",
+    "errorPattern": "Tilde diacrítica: él (pronombre) / el (artículo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El mapa de Europa lo dibujó",
+      "sentenceAfter": "con mucha paciencia.",
+      "options": ["él", "el"],
+      "correctOption": "él"
+    },
+    "deducedRuleSummary": "¡Estupendo! «Él» lleva tilde cuando es pronombre personal y se puede sustituir por el nombre de una persona (por ejemplo, «lo dibujó Marcos»).",
+    "socraticTree": [
+      {
+        "id": "td-03-s1",
+        "question": "Haz la prueba de cambiar la palabra por el nombre de un compañero: «El mapa lo dibujó Marcos». ¿Encaja perfectamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, tendría que acompañar a un sustantivo como «el mapa»",
+            "isCorrect": false,
+            "gentleHint": "Mira que después viene «con mucha paciencia», no un sustantivo al que presente."
+          },
+          {
+            "id": "b",
+            "text": "Sí, sustituye a una persona: es pronombre personal",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-03-s2",
+        "question": "Para distinguir el pronombre personal del artículo «el», ¿cuál de los dos lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El artículo lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «el mapa»: el artículo nunca lleva tilde; el pronombre personal sí."
+          },
+          {
+            "id": "b",
+            "text": "El pronombre personal «él» lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-03-s3",
+        "question": "Por tanto, ¿qué palabra completa la oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "él",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "el",
+            "isCorrect": false,
+            "gentleHint": "Como sustituye a la persona que dibujó el mapa, lleva tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "el",
+      "correctWord": "él",
+      "tokens": [
+        { "text": "Fuimos" },
+        { "text": "al" },
+        { "text": "museo" },
+        { "text": "con" },
+        { "text": "el", "isErrorTarget": true, "correction": "él" },
+        { "text": "y" },
+        { "text": "nos" },
+        { "text": "contó" },
+        { "text": "muchas" },
+        { "text": "curiosidades", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "td-04",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "el",
+    "errorPattern": "Tilde diacrítica: el (artículo) / él (pronombre)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "él",
+      "correctWord": "el",
+      "tokens": [
+        { "text": "Mañana" },
+        { "text": "visitaremos" },
+        { "text": "él", "isErrorTarget": true, "correction": "el" },
+        { "text": "observatorio" },
+        { "text": "astronómico" },
+        { "text": "con" },
+        { "text": "toda" },
+        { "text": "la" },
+        { "text": "clase", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Perfecto! «El» sin tilde es artículo determinado porque acompaña directamente al sustantivo «observatorio».",
+    "socraticTree": [
+      {
+        "id": "td-04-s1",
+        "question": "Fíjate en «____ observatorio». ¿Está acompañando a un sustantivo o sustituyendo a una persona?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sustituye a un chico o persona",
+            "isCorrect": false,
+            "gentleHint": "Justo detrás aparece el sustantivo «observatorio»."
+          },
+          {
+            "id": "b",
+            "text": "Acompaña al sustantivo «observatorio» (es un artículo)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-04-s2",
+        "question": "El artículo «el» delante de un sustantivo, ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, el artículo «el» nunca lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, siempre que la palabra siguiente sea larga",
+            "isCorrect": false,
+            "gentleHint": "La longitud de la palabra siguiente no importa: el artículo «el» jamás lleva tilde."
+          }
+        ]
+      },
+      {
+        "id": "td-04-s3",
+        "question": "¿Cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "él observatorio",
+            "isCorrect": false,
+            "gentleHint": "Sin tilde, porque es el artículo que presenta a «observatorio»."
+          },
+          {
+            "id": "b",
+            "text": "el observatorio",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Ya ha sonado",
+      "sentenceAfter": "timbre que anuncia el comienzo del recreo.",
+      "options": ["él", "el"],
+      "correctOption": "el"
+    }
+  },
+  {
+    "id": "td-05",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "mí",
+    "errorPattern": "Tilde diacrítica: mí (pronombre) / mi (posesivo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Ese libro de mitología es un regalo muy especial para",
+      "sentenceAfter": "porque me encantan las leyendas.",
+      "options": ["mi", "mí"],
+      "correctOption": "mí"
+    },
+    "deducedRuleSummary": "¡Genial! «Mí» lleva tilde cuando es pronombre personal (suele aparecer tras preposiciones como «para mí», «a mí», «de mí») y no acompaña a ningún sustantivo.",
+    "socraticTree": [
+      {
+        "id": "td-05-s1",
+        "question": "Observa «para ____». ¿A quién se refiere esta palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "A mí mismo (es pronombre personal, sin sustantivo detrás)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Acompaña a un sustantivo para indicar posesión (como «mi libro»)",
+            "isCorrect": false,
+            "gentleHint": "Mira lo que sigue: «porque me encantan...». No hay ningún sustantivo justo después."
+          }
+        ]
+      },
+      {
+        "id": "td-05-s2",
+        "question": "Para distinguir el pronombre personal del posesivo «mi» (y de la nota musical «mi»), ¿qué hacemos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No ponemos tilde a ninguno de los dos",
+            "isCorrect": false,
+            "gentleHint": "El pronombre personal sí lleva tilde diacrítica para diferenciarse del posesivo."
+          },
+          {
+            "id": "b",
+            "text": "Ponemos tilde al pronombre personal «mí»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-05-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mí",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "mi",
+            "isCorrect": false,
+            "gentleHint": "Después de «para», cuando te refieres a ti mismo, lleva tilde: «para mí»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "mi",
+      "correctWord": "mí",
+      "tokens": [
+        { "text": "A" },
+        { "text": "mi", "isErrorTarget": true, "correction": "mí" },
+        { "text": "me" },
+        { "text": "gusta" },
+        { "text": "resolver" },
+        { "text": "acertijos" },
+        { "text": "de" },
+        { "text": "lógica", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "td-06",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "sé",
+    "errorPattern": "Tilde diacrítica: sé (saber/ser) / se (pronombre)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "se",
+      "correctWord": "sé",
+      "tokens": [
+        { "text": "Todavía" },
+        { "text": "no" },
+        { "text": "se", "isErrorTarget": true, "correction": "sé" },
+        { "text": "tocar" },
+        { "text": "la" },
+        { "text": "canción" },
+        { "text": "entera" },
+        { "text": "con" },
+        { "text": "la" },
+        { "text": "flauta", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Sé» lleva tilde cuando es una forma del verbo «saber» («yo sé») o del verbo «ser» («sé amable»).",
+    "socraticTree": [
+      {
+        "id": "td-06-s1",
+        "question": "Fíjate en «Todavía no ____ tocar la canción». ¿De qué verbo viene esa palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No es un verbo, es solo un pronombre como en «se lava»",
+            "isCorrect": false,
+            "gentleHint": "Prueba a cambiarlo a pasado: «Todavía no sabía tocar». ¡Es una acción!"
+          },
+          {
+            "id": "b",
+            "text": "Viene del verbo «saber» (yo sé)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-06-s2",
+        "question": "Cuando «sé» pertenece a los verbos «saber» o «ser», ¿lleva tilde diacrítica?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, lleva tilde para diferenciarse del pronombre «se»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, nunca lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Recuerda el truco: «sé» de saber o ser siempre lleva tilde."
+          }
+        ]
+      },
+      {
+        "id": "td-06-s3",
+        "question": "Entonces, ¿cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "se",
+            "isCorrect": false,
+            "gentleHint": "Como significa «yo sé», necesita tilde."
+          },
+          {
+            "id": "b",
+            "text": "sé",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Ya me",
+      "sentenceAfter": "de memoria todos los ríos principales de España.",
+      "options": ["se", "sé"],
+      "correctOption": "sé"
+    }
+  },
+  {
+    "id": "td-07",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "sí",
+    "errorPattern": "Tilde diacrítica: sí (afirmación) / si (condición)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Le preguntamos si quería jugar al ajedrez y respondió que",
+      "sentenceAfter": "con una gran sonrisa.",
+      "options": ["sí", "si"],
+      "correctOption": "sí"
+    },
+    "deducedRuleSummary": "¡Bravo! «Sí» lleva tilde cuando afirma (lo contrario de «no») o cuando es pronombre personal («confía en sí mismo»). Sin tilde, «si» expresa condición.",
+    "socraticTree": [
+      {
+        "id": "td-07-s1",
+        "question": "En «respondió que ____», ¿está poniendo una condición o está afirmando?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Está poniendo una condición, como «si llueve»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate: la primera vez («si quería jugar») sí es condición/duda, pero «respondió que ____» es una afirmación."
+          },
+          {
+            "id": "b",
+            "text": "Está afirmando (es lo contrario de responder que «no»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-07-s2",
+        "question": "Cuando «sí» es un adverbio de afirmación, ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, va sin tilde como la nota musical «si»",
+            "isCorrect": false,
+            "gentleHint": "Justamente lleva tilde para distinguirse de la conjunción condicional «si» y de la nota musical."
+          },
+          {
+            "id": "b",
+            "text": "Sí, lleva tilde diacrítica",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-07-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "sí",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "si",
+            "isCorrect": false,
+            "gentleHint": "Al tratarse de una respuesta afirmativa, lleva tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "si",
+      "correctWord": "sí",
+      "tokens": [
+        { "text": "Claro" },
+        { "text": "que" },
+        { "text": "si", "isErrorTarget": true, "correction": "sí" },
+        { "text": "terminaremos" },
+        { "text": "el" },
+        { "text": "mural" },
+        { "text": "a" },
+        { "text": "tiempo", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "td-08",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "té",
+    "errorPattern": "Tilde diacrítica: té (infusión) / te (pronombre)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "te",
+      "correctWord": "té",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "abuelo" },
+        { "text": "prepara" },
+        { "text": "un" },
+        { "text": "te", "isErrorTarget": true, "correction": "té" },
+        { "text": "caliente" },
+        { "text": "con" },
+        { "text": "limón" },
+        { "text": "y" },
+        { "text": "miel", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! «Té» lleva tilde cuando se refiere a la planta o a la bebida (infusión). El pronombre «te» («te presto un lápiz») va siempre sin tilde.",
+    "socraticTree": [
+      {
+        "id": "td-08-s1",
+        "question": "Lee «prepara un ____ caliente con limón». ¿De qué estamos hablando?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De la bebida o infusión",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "De un pronombre que se refiere a ti (como en «te llamo»)",
+            "isCorrect": false,
+            "gentleHint": "Lleva delante el artículo «un» y detrás «caliente con limón»: es algo que se bebe."
+          }
+        ]
+      },
+      {
+        "id": "td-08-s2",
+        "question": "Para distinguir la bebida del pronombre «te», ¿cuál de los dos lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El pronombre «te» lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "El pronombre «te» («te ayudo») nunca lleva tilde; la bebida sí."
+          },
+          {
+            "id": "b",
+            "text": "El sustantivo «té» (la bebida) lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-08-s3",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "te",
+            "isCorrect": false,
+            "gentleHint": "Cuando te refieres a la infusión caliente, lleva tilde."
+          },
+          {
+            "id": "b",
+            "text": "té",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la merienda sirvieron galletas y una taza de",
+      "sentenceAfter": "con menta.",
+      "options": ["te", "té"],
+      "correctOption": "té"
+    }
+  },
+  {
+    "id": "td-09",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "más",
+    "errorPattern": "Tilde diacrítica: más (cantidad) / mas (pero)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Necesitamos",
+      "sentenceAfter": "tijeras para recortar todas las piezas del teatro.",
+      "options": ["mas", "más"],
+      "correctOption": "más"
+    },
+    "deducedRuleSummary": "¡Muy bien! «Más» lleva tilde cuando indica cantidad o comparación. «Mas» sin tilde significa «pero» (por ejemplo: «corrió mucho, mas no llegó a tiempo»).",
+    "socraticTree": [
+      {
+        "id": "td-09-s1",
+        "question": "Prueba a cambiar la palabra por «pero»: «Necesitamos pero tijeras». ¿Tiene sentido?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, significa exactamente lo mismo que «pero»",
+            "isCorrect": false,
+            "gentleHint": "«Necesitamos pero tijeras» no tiene sentido: aquí hablamos de mayor cantidad de tijeras."
+          },
+          {
+            "id": "b",
+            "text": "No, aquí expresa cantidad (una mayor cantidad de tijeras)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-09-s2",
+        "question": "Cuando «más» indica cantidad o comparación, ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, el adverbio de cantidad «más» siempre lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, «más» nunca lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Sin tilde solo va cuando equivale a «pero»; para cantidad siempre lleva tilde."
+          }
+        ]
+      },
+      {
+        "id": "td-09-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "más",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "mas",
+            "isCorrect": false,
+            "gentleHint": "Como expresa cantidad de tijeras, lleva tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "mas",
+      "correctWord": "más",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "hemos" },
+        { "text": "leído" },
+        { "text": "mas", "isErrorTarget": true, "correction": "más" },
+        { "text": "páginas" },
+        { "text": "que" },
+        { "text": "ayer", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "td-10",
+    "moduleId": "tilde-diacritica",
+    "targetWord": "dé",
+    "errorPattern": "Tilde diacrítica: dé (verbo dar) / de (preposición)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "de",
+      "correctWord": "dé",
+      "tokens": [
+        { "text": "Ojalá" },
+        { "text": "el" },
+        { "text": "entrenador" },
+        { "text": "nos" },
+        { "text": "de", "isErrorTarget": true, "correction": "dé" },
+        { "text": "cinco" },
+        { "text": "minutos" },
+        { "text": "para" },
+        { "text": "descansar", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! «Dé» lleva tilde cuando es una forma del verbo «dar». Cuando es preposición («mesa de madera»), se escribe «de» sin tilde.",
+    "socraticTree": [
+      {
+        "id": "td-10-s1",
+        "question": "Observa «nos ____ cinco minutos». ¿Qué función tiene esa palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es una preposición que une palabras, como «vaso de agua»",
+            "isCorrect": false,
+            "gentleHint": "Prueba a ponerlo en plural: «Ojalá los entrenadores nos DEN cinco minutos». ¡Es una acción!"
+          },
+          {
+            "id": "b",
+            "text": "Es una forma del verbo «dar»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "td-10-s2",
+        "question": "Para distinguir el verbo «dar» de la preposición «de», ¿cuál lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La forma del verbo «dar» lleva tilde: «dé»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La preposición «de» lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "La preposición «de» nunca lleva tilde; el verbo «dé» sí."
+          }
+        ]
+      },
+      {
+        "id": "td-10-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "de",
+            "isCorrect": false,
+            "gentleHint": "Como viene del verbo «dar», lleva tilde diacrítica."
+          },
+          {
+            "id": "b",
+            "text": "dé",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Dile a Hugo que te",
+      "sentenceAfter": "las instrucciones del juego de mesa.",
+      "options": ["dé", "de"],
+      "correctOption": "dé"
+    }
+  }
+]

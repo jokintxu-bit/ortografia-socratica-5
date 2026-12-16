@@ -27,6 +27,7 @@ import {
   POINTS_REINFORCEMENT_SOCRATIC,
   POINTS_SOCRATIC,
   scheduleReinforcementInQueue,
+  shuffleWithSeed,
 } from "@/lib/socratic-engine";
 import type {
   ActiveSessionTask,
@@ -151,6 +152,9 @@ function ActiveTrainerSession({
     updater: (prev: StudentProgressStore) => StudentProgressStore
   ) => void;
 }) {
+  const [sessionSeed, setSessionSeed] = useState<number>(() =>
+    Math.floor(Math.random() * 2_147_483_647)
+  );
   const [queue, setQueue] = useState<ActiveSessionTask[]>(() =>
     buildInitialSessionQueue(moduleId, store)
   );
@@ -176,6 +180,7 @@ function ActiveTrainerSession({
 
   const startNewRound = () => {
     const freshQueue = buildInitialSessionQueue(moduleId, store);
+    setSessionSeed(Math.floor(Math.random() * 2_147_483_647));
     setQueue(freshQueue);
     setCurrentIndex(0);
     setPhase("active");
@@ -301,6 +306,20 @@ function ActiveTrainerSession({
     : challenge.prompt;
   const progressPercent = Math.round(((currentIndex + 1) / queue.length) * 100);
   const currentSocraticStep = challenge.socraticTree[socraticStepIndex];
+  const promptSeedBase = `${sessionSeed}:${currentIndex}:${challenge.id}:${
+    isReinforcement ? "r" : "p"
+  }`;
+  const displayedChoiceOptions =
+    activePrompt.type === "choice-gap"
+      ? shuffleWithSeed(activePrompt.options, promptSeedBase)
+      : [];
+  const displayedSocraticOptions = currentSocraticStep
+    ? shuffleWithSeed(
+        currentSocraticStep.options,
+        `${promptSeedBase}:${currentSocraticStep.id}`
+      )
+    : [];
+  const isPunctuationModule = moduleId === "puntuacion";
 
   const handleDirectSuccess = () => {
     const earned = isReinforcement
@@ -489,7 +508,9 @@ function ActiveTrainerSession({
               <HelpCircle className="h-3.5 w-3.5 text-sky-600" />
               {activePrompt.type === "choice-gap"
                 ? "Elige la respuesta correcta"
-                : "Haz clic sobre la palabra mal escrita"}
+                : isPunctuationModule
+                  ? "Haz clic sobre la palabra con el signo incorrecto"
+                  : "Haz clic sobre la palabra mal escrita"}
             </span>
 
             {isReinforcement && (
@@ -523,7 +544,7 @@ function ActiveTrainerSession({
 
               {phase === "active" && (
                 <div className="mt-7 grid gap-4 sm:grid-cols-2">
-                  {activePrompt.options.map((option) => (
+                  {displayedChoiceOptions.map((option) => (
                     <button
                       key={option}
                       type="button"
@@ -539,8 +560,9 @@ function ActiveTrainerSession({
           ) : (
             <div>
               <p className="mb-3 text-sm font-bold text-slate-600">
-                Lee la oración con atención y pulsa directamente en la palabra
-                que necesita corrección:
+                {isPunctuationModule
+                  ? "Lee la oración con atención y pulsa directamente en la palabra cuyo signo de puntuación necesita corrección:"
+                  : "Lee la oración con atención y pulsa directamente en la palabra que necesita corrección:"}
               </p>
               <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-2 rounded-3xl border-2 border-sky-100 bg-[#F4FAFF] p-4 text-xl font-bold leading-relaxed text-slate-900 sm:p-5 sm:text-2xl">
                 {activePrompt.tokens.map((tok, idx) => {
@@ -655,8 +677,9 @@ function ActiveTrainerSession({
                 wrongSelection &&
                 socraticStepIndex === 0 && (
                   <p className="mt-3 rounded-2xl border border-amber-200 bg-white/90 px-4 py-2.5 text-xs font-bold text-amber-950">
-                    La palabra «{wrongSelection}» está bien escrita. Vamos a
-                    analizar juntos la palabra que necesita corrección:
+                    {isPunctuationModule
+                      ? `«${wrongSelection}» está bien escrito. Vamos a revisar juntos qué signo necesita corrección:`
+                      : `La palabra «${wrongSelection}» está bien escrita. Vamos a analizar juntos la palabra que necesita corrección:`}
                   </p>
                 )}
 
@@ -691,7 +714,7 @@ function ActiveTrainerSession({
                 )}
 
                 <div className="mt-4 grid gap-3">
-                  {currentSocraticStep.options.map((opt) => (
+                  {displayedSocraticOptions.map((opt) => (
                     <button
                       key={opt.id}
                       type="button"
